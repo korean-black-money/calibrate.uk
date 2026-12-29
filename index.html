@@ -4,20 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Calibrate - Precision Nutrition for Women</title>
-  <meta name="description" content="Calibrate helps women estimate calorie needs, macro targets, training direction, and nearby fitness venues in one practical planning workflow." />
-  <link rel="canonical" href="https://woojintest.pages.dev/" />
+  <meta name="description" content="Calibrate helps women estimate calorie needs and macro targets, then turns them into Korean recipe portions and a practical shopping list." />
+  <link rel="canonical" href="https://calibrate.uk/" />
   <meta name="google-site-verification" content="Pw6jfDKoh45p_fKoVXuOkFx8k0ZJpwUrtXsifxN08Ig" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Calibrate - Precision Nutrition &amp; Fitness Planning for Women" />
-  <meta property="og:description" content="Calibrate helps women estimate calorie needs, macro targets, training direction, and nearby fitness venues in one practical planning workflow." />
-  <meta property="og:url" content="https://woojintest.pages.dev/" />
+  <meta property="og:description" content="Calibrate helps women estimate calorie needs and macro targets, then turns them into Korean recipe portions and a practical shopping list." />
+  <meta property="og:url" content="https://calibrate.uk/" />
   <meta property="og:site_name" content="Calibrate" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Calibrate - Precision Nutrition &amp; Fitness Planning for Women" />
-  <meta name="twitter:description" content="Calibrate helps women estimate calorie needs, macro targets, training direction, and nearby fitness venues in one practical planning workflow." />
-  <meta name="google-adsense-account" content="ca-pub-9247222675222330" />
+  <meta name="twitter:description" content="Calibrate helps women estimate calorie needs and macro targets, then turns them into Korean recipe portions and a practical shopping list." />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9247222675222330" crossorigin="anonymous"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZL0KT039TB"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -284,6 +282,19 @@
     .nav-links { display: flex; gap: 22px; }
     .nav-links a { color: var(--text-mid); text-decoration: none; font-size: 13px; font-weight: 500; }
     .nav-links a:hover { color: var(--primary-dark); }
+
+    .calc-summary{margin:10px auto 0;max-width:560px;color:#6b5c54;font-size:14px;line-height:1.55}
+    .email-consent{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:#6b5c54;margin-top:10px;cursor:pointer}
+    .email-consent input{margin-top:2px}
+    .recipe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+    .recipe-card{border:1px solid #f0e2d8;border-radius:14px;padding:14px;background:#fffaf5}
+    .recipe-card h4{margin:0 0 6px;font-size:16px}
+    .recipe-card p{margin:0;color:#6b5c54;font-size:14px;line-height:1.55}
+    .shopping-title{margin:20px 0 6px;font-size:17px}
+    .shopping-note{margin:0 0 10px;color:#6b5c54;font-size:14px;line-height:1.55}
+    .shopping-list{margin:0;padding-left:20px;line-height:1.7;font-size:15px}
+    .shopping-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn-shop.secondary{background:#fff;color:#8a4b2a;border:1px solid #e8cdb8}
   </style>
   <script type="application/ld+json">
   {
@@ -292,14 +303,14 @@
       {
         "@type": "WebSite",
         "name": "Calibrate",
-        "url": "https://woojintest.pages.dev/",
-        "description": "Calibrate helps women estimate calorie needs, macro targets, training direction, and nearby fitness venues in one practical planning workflow.",
+        "url": "https://calibrate.uk/",
+        "description": "Calibrate helps women estimate calorie needs and macro targets, then turns them into Korean recipe portions and a practical shopping list.",
         "inLanguage": "en"
       },
       {
         "@type": "WebApplication",
         "name": "Calibrate Nutrition & Fitness Planner",
-        "url": "https://woojintest.pages.dev/",
+        "url": "https://calibrate.uk/",
         "applicationCategory": "HealthApplication",
         "operatingSystem": "Any",
         "description": "A free nutrition and fitness planning calculator for women. Estimates calorie targets, macro splits, training direction, and nearby fitness venue recommendations.",
@@ -308,7 +319,7 @@
       {
         "@type": "Organization",
         "name": "Calibrate",
-        "url": "https://woojintest.pages.dev/",
+        "url": "https://calibrate.uk/",
         "contactPoint": {
           "@type": "ContactPoint",
           "email": "eunalove1221@gmail.com",
@@ -345,7 +356,7 @@
     </div>
   </div>
   <h1>Your body,<br><em>precisely understood.</em></h1>
-  <p class="hero-sub">Get a personalised nutrition plan built around your body, lifestyle and goals - in under a minute.</p>
+  <p class="hero-sub">Get a personalised nutrition plan, Korean recipe portions and a shopping list built around your body, lifestyle and goals - in under a minute.</p>
   <div class="hero-pills">
     <span class="pill">✦ Science-backed</span>
     <span class="pill">✦ Built for busy women</span>
@@ -422,38 +433,53 @@
       <div class="form-group" style="margin-bottom:12px;">
         <label>Daily Activity Level</label>
         <select name="activity">
-          <option value="1">Sedentary - under 4,000 steps</option>
-          <option value="1.05">Lightly active - 4,000-6,000 steps</option>
-          <option value="1.1" selected>Moderately active - 6,000-10,000 steps</option>
-          <option value="1.125">Active - 10,000-15,000 steps</option>
-          <option value="1.15">Very active - 15,000+ steps</option>
-          <option value="1.35">High intensity training (amateur)</option>
-          <option value="1.4">Semi-professional athlete</option>
+          <option value="1.2">Sedentary - under 4,000 steps a day</option>
+          <option value="1.3">Lightly active - 4,000-6,000 steps a day</option>
+          <option value="1.45" selected>Moderately active - 6,000-10,000 steps a day</option>
+          <option value="1.6">Active - 10,000-15,000 steps a day</option>
+          <option value="1.75">Very active - 15,000+ steps a day</option>
         </select>
       </div>
       <div class="form-group" style="margin-bottom:12px;">
         <label>Your Goal</label>
         <select name="goal">
-          <option value="0.8">Aggressive fat loss</option>
-          <option value="0.866">Moderate fat loss</option>
-          <option value="0.9">Lean maintenance</option>
-          <option value="1" selected>Healthy balance</option>
-          <option value="1.066">Muscle building (lean bulk)</option>
-          <option value="1.133">Muscle &amp; mass gain</option>
-          <option value="1.2">Performance / athletic</option>
+          <option value="aggressive_fat_loss">Aggressive fat loss</option>
+          <option value="moderate_fat_loss">Moderate fat loss</option>
+          <option value="lean_maintenance">Lean maintenance</option>
+          <option value="healthy_balance" selected>Healthy balance</option>
+          <option value="lean_bulk">Muscle building (lean bulk)</option>
+          <option value="mass_gain">Muscle &amp; mass gain</option>
+          <option value="performance">Performance / athletic</option>
         </select>
       </div>
       <div class="form-group" style="margin-bottom:18px;">
         <label>Training Sessions per Week</label>
         <select name="trainingDays">
+          <option value="0">No structured training yet</option>
           <option value="1">1 session / week</option>
-          <option value="1.05">2 sessions / week</option>
-          <option value="1.1" selected>3 sessions / week</option>
-          <option value="1.2">4 sessions / week</option>
-          <option value="1.25">5 sessions / week</option>
-          <option value="1.3">6 sessions / week</option>
-          <option value="1.35">7 sessions / week</option>
-          <option value="1.42">7+ sessions / week</option>
+          <option value="2">2 sessions / week</option>
+          <option value="3" selected>3 sessions / week</option>
+          <option value="4">4 sessions / week</option>
+          <option value="5">5 sessions / week</option>
+          <option value="6">6 sessions / week</option>
+          <option value="7">7+ sessions / week</option>
+        </select>
+      </div>
+
+      <div class="form-group" style="margin-bottom:12px;">
+        <label>Korean Recipe Style</label>
+        <select name="mealStyle">
+          <option value="balanced" selected>Balanced Korean meals</option>
+          <option value="high_protein">High-protein Korean meals</option>
+          <option value="vegetarian">Vegetarian Korean meals</option>
+        </select>
+      </div>
+      <div class="form-group" style="margin-bottom:18px;">
+        <label>Spice Level</label>
+        <select name="spice">
+          <option value="mild">Mild</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hot">Hot</option>
         </select>
       </div>
       <div class="email-section">
@@ -461,7 +487,8 @@
         <div class="form-group">
           <input type="email" name="email" placeholder="your@email.com" />
         </div>
-        <p class="email-note">We'll send your full plan including nearby fitness venues, workout recommendations &amp; weekly routine - no spam, ever.</p>
+        <p class="email-note">We'll send your full plan including Korean recipe portions, your shopping list, nearby fitness venues &amp; weekly routine - no spam, ever.</p>
+        <label class="email-consent"><input type="checkbox" name="emailConsent" /> Email me my plan and occasional Calibrate coaching updates. I can unsubscribe at any time.</label>
       </div>
       <button type="button" class="btn-primary" id="calcBtn" onclick="calculateAndShow()">
         <span id="btnText">Calculate My Plan →</span>
@@ -469,10 +496,6 @@
     </form>
   </div>
 
-  <div style="margin-bottom:16px;">
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9247222675222330" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
 
   <!-- FITNESS VENUE CARD -->
   <div class="card" id="fitnessVenueSection">
@@ -520,10 +543,11 @@
 
     <div class="card">
       <div class="tdee-display">
-        <div class="tdee-label">Daily Calorie Target (TDEE)</div>
+        <div class="tdee-label">Daily Calorie Target</div>
         <div class="tdee-value" id="tdeeValue">-</div>
         <div class="tdee-unit">kcal / day</div>
         <div class="goal-tag" id="goalTag">Healthy balance</div>
+        <p class="calc-summary" id="calcSummary"></p>
       </div>
       <div class="macro-grid">
         <div class="macro-card protein"><div class="macro-icon">🥩</div><div class="macro-label">Protein</div><div class="macro-value" id="proteinValue">-</div><div class="macro-unit">g / day</div></div>
@@ -531,7 +555,7 @@
         <div class="macro-card carbs"><div class="macro-icon">🌾</div><div class="macro-label">Carbs</div><div class="macro-value" id="carbsValue">-</div><div class="macro-unit">g / day</div></div>
       </div>
       <div class="macro-bar-wrap">
-        <div class="macro-bar-label"><span>Protein 30%</span><span>Fats 25%</span><span>Carbs 45%</span></div>
+        <div class="macro-bar-label"><span id="proteinPct">Protein</span><span id="fatPct">Fats</span><span id="carbsPct">Carbs</span></div>
         <div class="macro-bar"><div class="macro-bar-fill" style="width:100%"></div></div>
       </div>
     </div>
@@ -544,11 +568,21 @@
       <div class="food-grid" id="foodGrid"></div>
     </div>
 
-    <div class="product-cta">
-      <div class="cta-icon">✨</div>
-      <h3>Products curated for your goal</h3>
-      <p>Our team has handpicked supplements and nutrition products that align with your specific targets - so you spend less time researching and more time progressing.</p>
-      <a href="#calculator" class="btn-shop">Browse Recommendations →</a>
+
+    <div class="card" id="recipeSection">
+      <div class="card-header">
+        <div class="card-icon">🍚</div>
+        <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions matched to your targets, with a 7-day shopping list</div></div>
+      </div>
+      <div id="recipeGrid" class="recipe-grid"></div>
+      <h4 class="shopping-title">7-day shopping list</h4>
+      <p class="shopping-note">Built around ingredients sold by H Mart and Korea Foods in the UK. Pack sizes, prices and stock are confirmed before any order is placed - nothing is charged here.</p>
+      <ul id="shoppingList" class="shopping-list"></ul>
+      <div class="shopping-actions">
+        <button type="button" class="btn-shop" onclick="copyShoppingList()">Copy shopping list</button>
+        <a class="btn-shop secondary" href="https://hmart.co.uk/" target="_blank" rel="noopener">H Mart UK</a>
+        <a class="btn-shop secondary" href="https://www.koreafoods.co.uk/" target="_blank" rel="noopener">Korea Foods</a>
+      </div>
     </div>
   </div>
 
@@ -563,7 +597,7 @@
         <div class="card-subtitle">What users can expect before and after they calculate a plan</div>
       </div>
     </div>
-    <p>Calibrate is designed to turn a few practical inputs into a clearer nutrition starting point. The calculator estimates calorie needs, highlights a macro split, and then pairs that plan with nearby training options based on your goal, activity level, and location.</p>
+    <p>Calibrate is designed to turn a few practical inputs into a clearer nutrition starting point. The calculator estimates calorie needs, highlights a macro split, and then turns that plan into Korean recipe portions, a shopping list, and nearby training options based on your goal, activity level, and location.</p>
     <div class="content-grid">
       <div class="info-panel">
         <h4>1. Personal inputs</h4>
@@ -607,8 +641,8 @@
         Recommendations are general wellness guidance only. Users with injuries, pregnancy, medical conditions, eating disorder history, or medication-related concerns should speak to a qualified clinician.
       </div>
       <div class="editorial-item">
-        <strong>Advertising balance</strong>
-        Advertising should support the site without getting in the way of the main experience. Core content and tools remain accessible whether or not ads are shown.
+        <strong>No ads, clear commerce</strong>
+        Calibrate does not run display ads. If shopping or coaching is offered, prices, substitutions and any service fee are shown before you pay.
       </div>
     </div>
   </div>
@@ -693,7 +727,7 @@
       </details>
       <details>
         <summary>What information is collected?</summary>
-        <p>The calculator uses what the user enters to generate an on-page result. Optional email delivery is only used to send the plan summary requested by the user.</p>
+        <p>The calculator uses what the user enters to generate an on-page result and saves the last plan in your browser. Optional email delivery is only used when you tick the consent box, to send the plan and coaching updates you asked for.</p>
       </details>
     </div>
   </div>
@@ -724,13 +758,13 @@ var CONFIG = {
 };
 
 var GOAL_LABELS = {
-  '0.8'  : 'Aggressive Fat Loss',
-  '0.866': 'Moderate Fat Loss',
-  '0.9'  : 'Lean Maintenance',
-  '1'    : 'Healthy Balance',
-  '1.066': 'Lean Muscle Build',
-  '1.133': 'Muscle & Mass Gain',
-  '1.2'  : 'Performance Mode',
+  'aggressive_fat_loss': 'Aggressive Fat Loss',
+  'moderate_fat_loss'  : 'Moderate Fat Loss',
+  'lean_maintenance'   : 'Lean Maintenance',
+  'healthy_balance'    : 'Healthy Balance',
+  'lean_bulk'          : 'Lean Muscle Build',
+  'mass_gain'          : 'Muscle & Mass Gain',
+  'performance'        : 'Performance Mode',
 };
 
 var FOOD_DB = {
@@ -779,9 +813,8 @@ function escapeHtml(v) {
 }
 
 function getFoodRecs(goalValue) {
-  var v = parseFloat(goalValue);
-  if (v < 0.95) return FOOD_DB.diet;
-  if (v <= 1.0)  return FOOD_DB.maintain;
+  if (goalValue === 'aggressive_fat_loss' || goalValue === 'moderate_fat_loss' || goalValue === 'lean_maintenance') return FOOD_DB.diet;
+  if (goalValue === 'healthy_balance') return FOOD_DB.maintain;
   return FOOD_DB.bulk;
 }
 
@@ -832,17 +865,12 @@ function fmtWeight(form) {
 /* ════════════════════════════════════════════
    WORKOUT RECOMMENDATION ENGINE
 ════════════════════════════════════════════ */
-function mapGoalToKey(goalValue) {
-  return {'0.8':'aggressive_fat_loss','0.866':'moderate_fat_loss','0.9':'lean_maintenance',
-          '1':'healthy_balance','1.066':'lean_bulk','1.133':'mass_gain','1.2':'performance'}[String(goalValue)] || 'healthy_balance';
-}
-function mapTrainingDays(v) {
-  return {'1':1,'1.05':2,'1.1':3,'1.2':4,'1.25':5,'1.3':6,'1.35':7,'1.42':7}[String(v)] || 3;
-}
+function mapGoalToKey(goalValue) { return GOAL_LABELS[goalValue] ? goalValue : 'healthy_balance'; }
+function mapTrainingDays(v) { var n = parseInt(v, 10); return isNaN(n) ? 3 : Math.max(0, Math.min(7, n)); }
 function mapActivityLevel(v) {
-  var n = Number(v||0);
-  if (n <= 1.05) return 'low';
-  if (n <= 1.15) return 'moderate';
+  var n = Number(v || 0);
+  if (n <= 1.3) return 'low';
+  if (n <= 1.5) return 'moderate';
   return 'high';
 }
 
@@ -1078,37 +1106,186 @@ function getFacilityRecommendationRanks(nearbyPlaces) {
 /* ════════════════════════════════════════════
    CALCULATE
 ════════════════════════════════════════════ */
+
+/* ════════════════════════════════════════════
+   CALCULATION ENGINE v2
+   BMR: Mifflin-St Jeor. Maintenance: step-based
+   activity + structured training, counted once.
+   Goal: weekly body-weight change rate with a
+   safety floor. Protein: grams per kg.
+════════════════════════════════════════════ */
+function calculatePlan(input) {
+  var bmr = input.gender === 'Male'
+    ? 10*input.weightKg + 6.25*input.heightCm - 5*input.age + 5
+    : 10*input.weightKg + 6.25*input.heightCm - 5*input.age - 161;
+  var pal = Math.min(2.05, input.activityPal + Math.min(7, input.trainingDays) * 0.035);
+  var maintenance = bmr * pal;
+  var w = input.weightKg;
+  var adjustments = {
+    aggressive_fat_loss: -Math.min(maintenance * 0.25, w * 8.25),
+    moderate_fat_loss:   -Math.min(maintenance * 0.18, w * 5.5),
+    lean_maintenance:    -w * 1.65,
+    healthy_balance:     0,
+    lean_bulk:           Math.min(maintenance * 0.10, Math.max(150, w * 2.75)),
+    mass_gain:           Math.min(maintenance * 0.15, Math.max(250, w * 4.4)),
+    performance:         maintenance * 0.05
+  };
+  var target = maintenance + (adjustments[input.goal] || 0);
+  var floor = input.gender === 'Male' ? 1500 : 1200;
+  var floored = target < floor;
+  if (floored) target = floor;
+  var proteinPerKg = {
+    aggressive_fat_loss: 2.2, moderate_fat_loss: 2.2, lean_maintenance: 2.0,
+    healthy_balance: 1.8, lean_bulk: 2.0, mass_gain: 1.9, performance: 1.8
+  }[input.goal] || 1.8;
+  var proteinG = Math.min(w * proteinPerKg, target * 0.35 / 4);
+  var fatG = Math.min(target * 0.35 / 9, Math.max(w * 0.8, target * 0.25 / 9));
+  var carbG = Math.max(0, (target - proteinG*4 - fatG*9) / 4);
+  return {
+    bmr: bmr, pal: pal, maintenance: maintenance, target: target, floored: floored,
+    proteinG: proteinG, fatG: fatG, carbG: carbG,
+    fibreG: target * 14 / 1000,
+    rangeLow: Math.round(target * 0.9 / 10) * 10,
+    rangeHigh: Math.round(target * 1.1 / 10) * 10
+  };
+}
+
+var KOREAN_MENU = [
+  { name: 'Chicken bibimbap bowl', protein: 'chicken breast', proteinPer100: 31, veg: 'spinach, carrot, mushrooms, bean sprouts', sauce: 'gochujang, sesame oil, garlic' },
+  { name: 'Tofu kimchi stew with rice', protein: 'firm tofu', proteinPer100: 8, veg: 'kimchi, courgette, spring onions', sauce: 'gochugaru, soy sauce, garlic' },
+  { name: 'Salmon seaweed rice bowl', protein: 'salmon fillet', proteinPer100: 20, veg: 'cucumber, seaweed, spring onions', sauce: 'soy sauce, sesame oil, rice vinegar' },
+  { name: 'Lean beef bulgogi bowl', protein: 'lean beef strips', proteinPer100: 26, veg: 'onion, carrot, mushrooms, lettuce', sauce: 'soy sauce, pear or apple, garlic, sesame oil' },
+  { name: 'Egg and vegetable kimbap plate', protein: 'eggs', proteinPer100: 13, veg: 'spinach, carrot, pickled radish, seaweed', sauce: 'sesame oil, salt' },
+  { name: 'Spicy chicken and cabbage stir-fry', protein: 'chicken thigh (skinless)', proteinPer100: 26, veg: 'cabbage, onion, spring onions', sauce: 'gochujang, gochugaru, garlic, soy sauce' },
+  { name: 'Mackerel and greens rice plate', protein: 'mackerel fillet', proteinPer100: 19, veg: 'spinach, kimchi, spring onions', sauce: 'soy sauce, sesame oil, lemon' }
+];
+var VEGETARIAN_MENU = [
+  { name: 'Tofu bibimbap bowl', protein: 'firm tofu', proteinPer100: 8, veg: 'spinach, carrot, mushrooms, bean sprouts', sauce: 'gochujang, sesame oil, garlic' },
+  { name: 'Tofu kimchi stew with rice', protein: 'firm tofu', proteinPer100: 8, veg: 'kimchi, courgette, spring onions', sauce: 'gochugaru, soy sauce, garlic' },
+  { name: 'Edamame seaweed rice bowl', protein: 'edamame (shelled)', proteinPer100: 11, veg: 'cucumber, seaweed, spring onions', sauce: 'soy sauce, sesame oil, rice vinegar' },
+  { name: 'Mushroom bulgogi-style bowl', protein: 'firm tofu', proteinPer100: 8, veg: 'mushrooms, onion, carrot, lettuce', sauce: 'soy sauce, pear or apple, garlic, sesame oil' },
+  { name: 'Egg and vegetable kimbap plate', protein: 'eggs', proteinPer100: 13, veg: 'spinach, carrot, pickled radish, seaweed', sauce: 'sesame oil, salt' },
+  { name: 'Spicy tofu and cabbage stir-fry', protein: 'firm tofu', proteinPer100: 8, veg: 'cabbage, onion, spring onions', sauce: 'gochujang, gochugaru, garlic, soy sauce' },
+  { name: 'Tempeh and greens rice plate', protein: 'tempeh', proteinPer100: 19, veg: 'spinach, kimchi, spring onions', sauce: 'soy sauce, sesame oil, lemon' }
+];
+
+function buildRecipePlan(plan, mealStyle, spice) {
+  var menu = mealStyle === 'vegetarian' ? VEGETARIAN_MENU : KOREAN_MENU;
+  var mealProtein = plan.proteinG * 0.30;            // lunch and dinner, each
+  var mealCarbs = plan.carbG * 0.35;
+  var cookedRiceG = Math.round(mealCarbs * 0.75 / 0.28 / 5) * 5;  // rice provides ~75% of meal carbs
+  var spiceNote = spice === 'mild' ? 'Keep gochujang/gochugaru light.' : spice === 'hot' ? 'Add extra gochugaru or fresh chilli.' : 'Medium heat as written.';
+  var totals = {};
+  function portion(item) {
+    var grams = Math.round(mealProtein / item.proteinPer100 * 100 / 5) * 5;
+    var capped = grams > 220;
+    if (capped) grams = 220;
+    totals[item.protein] = (totals[item.protein] || 0) + grams;
+    return grams + 'g ' + item.protein + (capped ? ' + 100g edamame or Greek yoghurt side' : '');
+  }
+  var days = menu.map(function(item, i) {
+    var dinner = menu[(i + 3) % menu.length];
+    return {
+      day: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i],
+      name: item.name + ' / ' + dinner.name,
+      detail: 'Lunch: ' + cookedRiceG + 'g cooked rice · ' + portion(item) +
+              ' · 150g vegetables (' + item.veg + ') · sauce: ' + item.sauce + '. ' +
+              'Dinner: ' + cookedRiceG + 'g cooked rice · ' + portion(dinner) +
+              ' · 150g vegetables (' + dinner.veg + ') · sauce: ' + dinner.sauce + '. ' + spiceNote
+    };
+  });
+  var dryRiceG = Math.round(cookedRiceG * 2 * 7 / 2.6 / 50) * 50;
+  var shopping = ['Short-grain rice — about ' + dryRiceG + 'g dry weight for the week'];
+  Object.keys(totals).forEach(function(k) { shopping.push(k.charAt(0).toUpperCase() + k.slice(1) + ' — about ' + totals[k] + 'g'); });
+  shopping.push('Edamame (shelled) or Greek yoghurt — 1 pack, for protein top-ups');
+  shopping.push('Kimchi — 1 large tub (about 700g)');
+  shopping.push('Mixed vegetables — spinach, carrots, mushrooms, cabbage, courgette, cucumber, bean sprouts, spring onions, onions, lettuce (about 2.1kg total)');
+  shopping.push('Seaweed sheets and pickled radish — 1 pack each');
+  shopping.push('Pantry: gochujang, gochugaru, soy sauce, sesame oil, garlic, rice vinegar — check what you already have first');
+  return { days: days, shopping: shopping, cookedRiceG: cookedRiceG };
+}
+
+var _lastShoppingList = [];
+function renderRecipePlan(plan, mealStyle, spice) {
+  var recipe = buildRecipePlan(plan, mealStyle, spice);
+  _lastShoppingList = recipe.shopping;
+  document.getElementById('recipeGrid').innerHTML = recipe.days.map(function(d) {
+    return '<div class="recipe-card"><h4>' + d.day + ' · ' + escapeHtml(d.name) + '</h4><p>' + escapeHtml(d.detail) + '</p></div>';
+  }).join('');
+  document.getElementById('shoppingList').innerHTML = recipe.shopping.map(function(i) {
+    return '<li>' + escapeHtml(i) + '</li>';
+  }).join('');
+  return recipe;
+}
+
+function copyShoppingList() {
+  var text = 'Calibrate 7-day Korean shopping list\n' + _lastShoppingList.map(function(i) { return '- ' + i; }).join('\n');
+  function done() { showToast('✓ Shopping list copied'); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(function() { showToast('Copy failed - select the list manually'); });
+  } else { showToast('Copy failed - select the list manually'); }
+  if (typeof gtag === 'function') gtag('event', 'shopping_list_copied');
+}
+
 function calculateAndShow() {
   var form         = document.forms['bmrForm'];
   var gender       = form.elements['gender'].value;
   var age          = parseInt(form.elements['age'].value, 10);
   var heightCm     = getHeightCm(form);
   var weightKg     = getWeightKg(form);
-  var activityMult = parseFloat(form.elements['activity'].value);
+  var activityPal  = parseFloat(form.elements['activity'].value);
   var goal         = form.elements['goal'].value;
-  var trainingMult = parseFloat(form.elements['trainingDays'].value);
+  var trainingDays = mapTrainingDays(form.elements['trainingDays'].value);
+  var mealStyle    = form.elements['mealStyle'] ? form.elements['mealStyle'].value : 'balanced';
+  var spice        = form.elements['spice'] ? form.elements['spice'].value : 'medium';
   var email        = form.elements['email'].value.trim();
+  var consent      = form.elements['emailConsent'] ? form.elements['emailConsent'].checked : false;
 
-  if (!age || heightCm < 100 || weightKg < 20) {
-    showToast('⚠️ Please fill in your age, height and weight');
+  if (!age || age < 16 || age > 100 || heightCm < 130 || heightCm > 220 || weightKg < 35 || weightKg > 250) {
+    showToast('⚠️ Please check your age, height and weight');
+    return;
+  }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showToast('⚠️ Please check your email address');
+    return;
+  }
+  if (email && !consent) {
+    showToast('⚠️ Tick the consent box so we can email your plan');
     return;
   }
 
-  var bmr = gender === 'Male'
-    ? 88.362 + (13.397*weightKg) + (4.799*heightCm) - (5.677*age)
-    : 447.593 + (9.247*weightKg) + (3.098*heightCm) - (4.330*age);
-
-  var tdee     = bmr * parseFloat(goal) * activityMult * trainingMult;
-  var proteinG = (tdee * 0.30) / 4;
-  var fatG     = (tdee * 0.25) / 9;
-  var carbG    = (tdee - proteinG*4 - fatG*9) / 4;
+  var plan = calculatePlan({
+    gender: gender, age: age, heightCm: heightCm, weightKg: weightKg,
+    activityPal: activityPal, goal: goal, trainingDays: trainingDays
+  });
+  var tdee = plan.target, proteinG = plan.proteinG, fatG = plan.fatG, carbG = plan.carbG;
 
   document.getElementById('tdeeValue').textContent    = Math.round(tdee).toLocaleString('en-GB');
   document.getElementById('proteinValue').textContent = Math.round(proteinG);
   document.getElementById('fatValue').textContent     = Math.round(fatG);
   document.getElementById('carbsValue').textContent   = Math.round(carbG);
   document.getElementById('goalTag').textContent      = GOAL_LABELS[goal] || 'Healthy Balance';
+  document.getElementById('calcSummary').textContent =
+    'Estimated maintenance: ' + Math.round(plan.maintenance).toLocaleString('en-GB') +
+    ' kcal/day (BMR ' + Math.round(plan.bmr).toLocaleString('en-GB') + '). ' +
+    'Treat the target as a starting range of ' + plan.rangeLow.toLocaleString('en-GB') + '-' +
+    plan.rangeHigh.toLocaleString('en-GB') + ' kcal and adjust after 2 weeks of weight trend. ' +
+    'Fibre aim: about ' + Math.round(plan.fibreG) + 'g/day.' +
+    (plan.floored ? ' Your target was raised to a safer minimum - speak to a clinician before eating less.' : '');
+  document.getElementById('proteinPct').textContent = 'Protein ' + Math.round(proteinG*4/tdee*100) + '%';
+  document.getElementById('fatPct').textContent     = 'Fats ' + Math.round(fatG*9/tdee*100) + '%';
+  document.getElementById('carbsPct').textContent   = 'Carbs ' + Math.round(carbG*4/tdee*100) + '%';
   renderFoodRecs(goal);
+  var recipe = renderRecipePlan(plan, mealStyle, spice);
+
+  try {
+    localStorage.setItem('calibrate_last_plan', JSON.stringify({
+      date: new Date().toISOString(), goal: goal, target: Math.round(tdee),
+      maintenance: Math.round(plan.maintenance), proteinG: Math.round(proteinG),
+      fatG: Math.round(fatG), carbG: Math.round(carbG), mealStyle: mealStyle
+    }));
+  } catch (e) {}
+  if (typeof gtag === 'function') gtag('event', 'calculator_completed', { goal: goal });
 
   document.getElementById('resultsSection').style.display      = 'block';
   document.getElementById('fitnessVenueSection').style.display = 'block';
@@ -1118,14 +1295,13 @@ function calculateAndShow() {
     document.getElementById('resultsSection').scrollIntoView({ behavior:'smooth', block:'start' });
   }, 60);
 
-  /* ─ Store email data; send AFTER gym data loads ─ */
   if (email) {
     _emailSent = false;
-    /* Capture recommendation NOW while form is definitely filled */
     var _rec = getRecommendation([]);
     _pendingEmailData = {
       email          : email,
       tdee           : tdee,
+      maintenance    : Math.round(plan.maintenance),
       proteinG       : proteinG,
       fatG           : fatG,
       carbG          : carbG,
@@ -1136,8 +1312,9 @@ function calculateAndShow() {
       weight         : fmtWeight(form),
       workout_types  : _rec ? _rec.workoutTypes.join(', ') : '',
       weekly_routine : _rec ? _rec.weeklyPlan.join('\n')   : '',
+      recipe_summary : recipe.days.map(function(d) { return d.day + ': ' + d.name + ' - ' + d.detail; }).join('\n'),
+      shopping_list  : recipe.shopping.join('\n')
     };
-    /* Fallback: send after 20 s even if GPS / gym search hasn't finished */
     clearTimeout(_emailFallbackTimer);
     _emailFallbackTimer = setTimeout(function() {
       if (!_emailSent && _pendingEmailData) {
@@ -1570,6 +1747,9 @@ function _dispatchEmail(data, topVenues) {
     venues_text    : venues_text,
     workout_types  : data.workout_types  || '',
     weekly_routine : data.weekly_routine || '',
+      maintenance    : data.maintenance || '',
+      recipe_summary : data.recipe_summary || '',
+      shopping_list  : data.shopping_list || '',
   });
 }
 
@@ -1596,6 +1776,9 @@ async function sendEmail(email, data) {
       venues         : data.venues_text    || '',
       workout_types  : data.workout_types  || '',
       weekly_routine : data.weekly_routine || '',
+      maintenance    : data.maintenance || '',
+      recipe_summary : data.recipe_summary || '',
+      shopping_list  : data.shopping_list || '',
     });
     document.getElementById('emailBannerText').textContent = 'Your plan has been sent to ' + email;
     document.getElementById('emailBanner').style.display = 'flex';
