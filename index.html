@@ -288,6 +288,8 @@
     .recipe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:14px;align-items:start}
     .day-card{border:1px solid #f0e2d8;border-radius:18px;padding:16px;background:#fffaf5}
     .day-card>h4{margin:0 0 12px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#b3402a}
+    .goal-menu-note{background:#eef6ee;border:1px solid #cfe3cf;color:#2f5d33;border-radius:14px;padding:12px 16px;font-size:14px;margin:0 0 16px}
+    .fit-chip{background:#eef6ee!important;color:#2f5d33!important;font-weight:700}
     .meal-card{background:#fff;border:1px solid #f0e2d8;border-radius:16px;overflow:hidden;margin-bottom:12px}
     .meal-card img{width:100%;height:150px;object-fit:cover;display:block}
     .meal-body{padding:14px}
@@ -700,7 +702,8 @@
         <div class="card-icon">🍚</div>
         <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions from 102 recipes including healthy low-sodium options, matched to your targets, with a 7-day shopping list</div></div>
       </div>
-      <div id="recipeGrid" class="recipe-grid"></div>
+      <p id="goalMenuNote" class="goal-menu-note"></p>
+        <div id="recipeGrid" class="recipe-grid"></div>
       <button type="button" class="show-more-btn" id="showAllDays" onclick="document.querySelectorAll('.day-hidden').forEach(function(e){e.classList.remove('day-hidden')});this.remove();">Show all 7 days</button>
       <details class="recipe-browse"><summary>Browse all 102 recipes</summary><ul id="recipeBrowseList"></ul><p><a href="recipes.html">Full recipes with sauce ratios and steps</a></p></details>
       <h4 class="shopping-title" id="shoppingSection">7-day shopping list</h4>
@@ -1409,12 +1412,52 @@ function productLine(key, gramsNeeded, note) {
   };
 }
 
-function buildRecipePlan(plan, mealStyle, spice) {
-  var pool = RECIPES50.filter(function(r) {
+
+/* Goal fit: which menus suit which goal.
+   Heavy = fried, sugary, fatty or very salty dishes that make a deficit harder.
+   Lean = soups, steamed, grilled, salads and high-protein low-sauce dishes. */
+var HEAVY_WORDS = ['tteokbokki','suyuk','mayo','fried rice','curry','jeyuk','dak-galbi','japchae','bibim-guksu','jumeokbap','tofu steak','sweet potato salad','lettuce ssam','cabbage ssam','pork cabbage stir-fry','spicy pork','pork kimchi stew','jjimdak','spicy chicken stew','spicy pork and potato','pork and kimchi stir-fry'];
+var LEAN_WORDS = ['seaweed soup','grilled mackerel','tofu kimchi','braised tofu','soft tofu stew','rolled omelette','steamed egg','vegetable bibimbap','bean sprout','doenjang','soy sauce egg','mushroom bulgogi','crumbled tofu','chicken bibimbap','beef radish soup','yukgaejang','jangjorim','beef and mushroom','salmon seaweed','tuna kimchi stew','pollock stew','salad','soup','steam','baeksuk','namul','porridge','shabu','bibimbap'];
+function goalFit(r, idx) {
+  var name = r.name.toLowerCase();
+  var heavy = HEAVY_WORDS.some(function(w){ return name.indexOf(w) >= 0; });
+  var lean = idx >= 50 || LEAN_WORDS.some(function(w){ return name.indexOf(w) >= 0; });
+  if (heavy) return 'treat';
+  if (lean && r.proteinPer100 >= 8) return 'lean';
+  return 'balanced';
+}
+function goalPool(goal) {
+  return RECIPES50.filter(function(r, idx) {
+    var fit = goalFit(r, idx);
+    if (goal === 'aggressive_fat_loss' || goal === 'moderate_fat_loss') return fit === 'lean';
+    if (goal === 'lean_maintenance') return fit !== 'treat';
+    return true;
+  });
+}
+var GOAL_MENU_NOTE = {
+  aggressive_fat_loss: 'Fat-loss menus: soups, steamed, grilled and salad dishes with high protein and light sauce. Fried, sugary and fatty dishes are left out.',
+  moderate_fat_loss: 'Fat-loss menus: soups, steamed, grilled and salad dishes with high protein and light sauce. Fried, sugary and fatty dishes are left out.',
+  lean_maintenance: 'Lean maintenance menus: everything except the heaviest fried and sugary dishes.',
+  healthy_balance: 'Balanced menus: the full range, portioned to your target.',
+  lean_bulk: 'Muscle-gain menus: higher-protein and carb-rich dishes first, portioned up to your target.',
+  mass_gain: 'Muscle-gain menus: higher-protein and carb-rich dishes first, portioned up to your target.',
+  performance: 'Performance menus: higher-protein and carb-rich dishes first for training fuel.'
+};
+
+function buildRecipePlan(plan, mealStyle, spice, goal) {
+  var pool = goalPool(goal || 'healthy_balance').filter(function(r) {
     if (mealStyle === 'vegetarian') return r.vegetarian;
     if (mealStyle === 'high_protein') return r.proteinPer100 >= 19;
     return true;
   });
+  if (pool.length < 14) pool = goalPool(goal || 'healthy_balance');
+  if (goal === 'lean_bulk' || goal === 'mass_gain' || goal === 'performance') {
+    pool = pool.slice().sort(function(a, b) {
+      var sa = a.proteinPer100 + (goalFit(a, RECIPES50.indexOf(a)) === 'treat' ? 12 : 0);
+      var sb = b.proteinPer100 + (goalFit(b, RECIPES50.indexOf(b)) === 'treat' ? 12 : 0);
+      return sb - sa;
+    }).slice(0, 60);
+  }
   var weekSeed = Math.floor(Date.now() / (7 * 24 * 3600 * 1000));
   var shuffled = pool.slice();
   var seed = weekSeed * 9301 + 49297;
@@ -1502,8 +1545,9 @@ function copyPlan() {
       .catch(function(){ showToast('Copy failed - select the plan manually'); });
   } else { showToast('Copy failed - select the plan manually'); }
 }
-function renderRecipePlan(plan, mealStyle, spice) {
-  var recipe = buildRecipePlan(plan, mealStyle, spice);
+function renderRecipePlan(plan, mealStyle, spice, goal) {
+  var recipe = buildRecipePlan(plan, mealStyle, spice, goal);
+  var noteEl = document.getElementById('goalMenuNote'); if (noteEl) noteEl.textContent = GOAL_MENU_NOTE[goal] || GOAL_MENU_NOTE.healthy_balance;
   _lastShoppingList = recipe.shopping;
   document.getElementById('recipeBrowseList').innerHTML = RECIPES50.map(function(r) {
     return '<li>' + escapeHtml(r.name) + ' · ' + r.minutes + ' min</li>';
@@ -1696,7 +1740,7 @@ function calculateAndShow() {
   document.getElementById('fatPct').textContent     = 'Fats ' + Math.round(fatG*9/tdee*100) + '%';
   document.getElementById('carbsPct').textContent   = 'Carbs ' + Math.round(carbG*4/tdee*100) + '%';
   renderFoodRecs(goal);
-  var recipe = renderRecipePlan(plan, mealStyle, spice);
+  var recipe = renderRecipePlan(plan, mealStyle, spice, goal);
   _lastPlanText = 'Calibrate plan\nDaily target: ' + Math.round(tdee) + ' kcal (maintenance ' +
     Math.round(plan.maintenance) + ')\nProtein ' + Math.round(proteinG) + 'g, fats ' + Math.round(fatG) +
     'g, carbs ' + Math.round(carbG) + 'g\n\n' +
