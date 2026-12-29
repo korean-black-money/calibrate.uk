@@ -413,6 +413,8 @@
     .content-section h3{font-family:'Fraunces',serif;font-size:20px}
     .gym-item{background:#fffaf5;border:1px solid #f3e3d5;border-radius:16px}
     @media (max-width:640px){.card{padding:22px 16px;border-radius:20px}.macro-grid{grid-template-columns:repeat(3,1fr)}.macro-value{font-size:21px}}
+
+    .shop-alt{color:#7a9b76;font-size:13px;line-height:1.45;margin-top:3px}
   </style>
   <script type="application/ld+json">
   {
@@ -1424,18 +1426,18 @@ function buildRecipePlan(plan, mealStyle, spice) {
   Object.keys(totals).forEach(function(k){
     shopItems.push({key:ingredientKey(k),label:k.charAt(0).toUpperCase()+k.slice(1),needG:totals[k],group:'Fresh protein'});
   });
-  shopItems.push({key:'kimchi',label:'Kimchi',needG:400,group:'Korean essentials'});
+  shopItems.push({key:'kimchi',label:'Kimchi',needG:400,group:'Korean essentials',alt:'No kimchi? Use sauerkraut with a pinch of chilli flakes'});
   shopItems.push({key:'veg',label:'Mixed vegetables (spinach, carrots, cabbage, courgette, cucumber, spring onions, onions)',needG:2100,group:'Vegetables'});
   shopItems.push({key:'spinach',label:'Spinach',needG:300,group:'Vegetables'});
-  shopItems.push({key:'beansprouts',label:'Bean sprouts',needG:300,group:'Vegetables'});
-  shopItems.push({key:'gochujang',label:'Gochujang',needG:170,group:'Korean essentials'});
-  shopItems.push({key:'gochugaru',label:'Gochugaru (Korean chilli flakes)',needG:227,group:'Korean essentials'});
+  shopItems.push({key:'beansprouts',label:'Bean sprouts',needG:300,group:'Vegetables',alt:'Hard to find? Use shredded cabbage or courgette'});
+  shopItems.push({key:'gochujang',label:'Gochujang',needG:170,group:'Korean essentials',alt:'No gochujang? Sriracha plus a little honey is a rough swap'});
+  shopItems.push({key:'gochugaru',label:'Gochugaru (Korean chilli flakes)',needG:227,group:'Korean essentials',alt:'No gochugaru? Chilli flakes plus sweet paprika is closest - heat differs'});
   shopItems.push({key:'soy',label:'Soy sauce',needG:250,group:'Pantry'});
   shopItems.push({key:'sesame',label:'Sesame oil',needG:250,group:'Pantry'});
-  shopItems.push({key:'seaweed',label:'Seaweed',needG:100,group:'Korean essentials'});
-  shopItems.push({key:'radish',label:'Pickled radish',needG:500,group:'Korean essentials'});
-  shopItems.push({key:'edamame',label:'Edamame (protein top-ups)',needG:400,group:'Fresh protein'});
-  shopItems.push({key:'mushrooms',label:'Dried mushrooms',needG:100,group:'Pantry'});
+  shopItems.push({key:'seaweed',label:'Seaweed',needG:100,group:'Korean essentials',alt:'Nori sushi sheets from the world-food aisle work too'});
+  shopItems.push({key:'radish',label:'Pickled radish',needG:500,group:'Korean essentials',alt:'Skip it, or use pickled cucumber / gherkins for crunch'});
+  shopItems.push({key:'edamame',label:'Edamame (protein top-ups)',needG:400,group:'Fresh protein',alt:'Frozen peas work as a top-up too'});
+  shopItems.push({key:'mushrooms',label:'Dried mushrooms',needG:100,group:'Pantry',alt:'Fresh chestnut mushrooms from any supermarket work fine'});
   return { days: days, shopping: shopping, cookedRiceG: cookedRiceG, shopItems: shopItems };
 }
 
@@ -1571,7 +1573,7 @@ function renderShopping(){
       html += '<div class="shop-item"><input type="checkbox" onchange="this.closest(\'.shop-item\').classList.toggle(\'done\',this.checked)">' +
         '<span class="shop-emoji">' + (SHOP_EMOJI[it.key]||SHOP_EMOJI.other) + '</span><span style="flex:1">' +
          '<span class="shop-name">' + escapeHtml(it.label) + '</span><span class="shop-qty">' + it.needG + 'g</span>' +
-        '<div class="shop-meta">for the week' + (best ? ' · from £' + best.price.toFixed(2) + ' at ' + best.store : '') + '</div>' +
+         (it.alt ? '<div class="shop-alt">↪ ' + escapeHtml(it.alt) + '</div>' : '') + '<div class="shop-meta">for the week' + (best ? ' · from £' + best.price.toFixed(2) + ' at ' + best.store : '') + '</div>' +
         (rows.length ? '<details class="shop-where"><summary>Where to buy</summary>' + rows.map(function(r){
           return '<div class="shop-row"><span><strong>' + r.store + '</strong> · ' + escapeHtml(r.name) + (r.packs>1?' × '+r.packs:'') + '</span><span>' + (r.price?'£'+r.price.toFixed(2):'in store') + ' <a class="shop-link" href="' + r.url + '" target="_blank" rel="noopener">View →</a></span></div>';
         }).join('') + '</details>' : '<div class="shop-meta">Any supermarket fresh section</div>') +
