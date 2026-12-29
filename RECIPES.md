@@ -557,23 +557,23 @@
   4. Dressing over vegetables and prawns
 - Tip: Do not skimp on pepper
 
-## 63. Blanched squid with chojang
-- Sauce: 250g squid. Blanching water: salt, 0.5 cup vinegar, 0.5 cup mirin. Chojang: 3 tbsp gochujang, 2 tbsp vinegar, 1 tbsp sugar, 1 tbsp coarse gochugaru
+## 63. Steamed egg custard
+- Sauce: 2 servings, 6 eggs: 1 tbsp salted shrimp or salt, 0.33-1 tsp sugar, 60ml water, 40g spring onion, 1 tbsp sesame oil, 1 tsp sesame
 - Steps:
-  1. Clean squid
-  2. Boil salt, vinegar, mirin water, squid in 1 minute until white and firm
-  3. Mix chojang
-  4. Body in 1cm slices, legs lengthwise, spring onion, garlic, chilli
-- Tip: One minute only or it toughens
+  1. Chop spring onion, mince salted shrimp
+  2. Eggs with shrimp and sugar, 60ml water mixed
+  3. Earthen pot, medium-low, stir as it sets softly
+  4. At 80 percent, spring onion, sesame oil, sesame, lid on low to steam
+- Tip: Egg mix fills pot 80-90 percent; a little sugar helps it puff
 
-## 64. Oyster soup
-- Sauce: 200g oysters, quarter radish: 1 spoon soup soy, 1 spoon salted shrimp, 1 spoon garlic. Stock with kelp, spring onion, salted shrimp, chilli
+## 64. Tofu egg steam
+- Sauce: 2 servings: 150g tofu, 3 eggs, 100ml water, 1 tsp salt, 1 tsp sesame oil, spring onion and carrot
 - Steps:
-  1. Make stock, remove kelp first, then rest
-  2. Thick radish, garlic, soup soy, skim
-  3. Oysters tossed in ginger juice go in last
-  4. Spring onion, salt to finish
-- Tip: Oysters last, one boil only
+  1. Press tofu dry in cloth
+  2. Crumbled tofu with egg, water, salt, chopped vegetables
+  3. Heatproof dish flat, wrap with fork holes
+  4. Microwave 4-5 minutes, turn out, bite-size
+- Tip: Dry tofu first or it goes watery
 
 ## 65. Cucumber seaweed cold soup
 - Sauce: 600ml water: 1 spoon salt, 4 spoons sugar, 6 spoons vinegar, 1 spoon sesame. 1 cucumber, 15-20g seaweed
@@ -637,23 +637,23 @@
   4. Sesame rice wrapped in cabbage, halved, ssamjang on top
 - Tip: Steam 9-10 minutes for softer leaves
 
-## 72. Acorn jelly salad
-- Sauce: Acorn jelly block: 3 spoons soy sauce, 1 spoon gochugaru, 0.5 spoon garlic, 0.66 spoon sugar, 1 spoon sesame oil, sesame
+## 72. Chicken seaweed soup
+- Sauce: 2-3 servings: 10g dried seaweed, 200g chicken breast, 2 tbsp perilla oil, 1 tbsp soup soy, 1 tbsp garlic, 1 tbsp tuna extract, 550ml water, salt
 - Steps:
-  1. Slice onion, cucumber, perilla, crown daisy bite-size
-  2. Jelly halved, 1cm slices
-  3. Blanch jelly 1 minute in boiling water
-  4. Sauce mixed, toss gently, sesame
-- Tip: One minute blanch makes it bouncier
+  1. Soak seaweed, wash, cut
+  2. Oil in pot, seaweed and chicken fried together
+  3. Water in, boil
+  4. Garlic, tuna extract, soup soy, more boil, salt finish
+- Tip: Chicken poaching water as stock keeps it clean
 
-## 73. Mung bean jelly salad
-- Sauce: 300g mung bean jelly: 1 tbsp soy sauce, 1 tbsp sugar, 1 tbsp vinegar, 1 tbsp sesame oil - equal parts. Seaweed flakes, egg strips
+## 73. Salmon cucumber salad
+- Sauce: 250g salmon, cucumber, avocado, lettuce, rocket. Dressing: 2 tbsp oil, 1 tbsp wholegrain mustard, 1 tsp honey, 1 tbsp soy sauce. Red onion pickled in vinegar, sugar, salt
 - Steps:
-  1. Egg strips thin
-  2. Jelly in long strips, blanch salted water 1-2 minutes until translucent
-  3. Rinse cold, drain
-  4. Sauce over, egg and seaweed, toss gently
-- Tip: Equal-parts sauce scales easily
+  1. Slice red onion thin, pickle in vinegar, sugar, salt
+  2. Cucumber striped, avocado and salmon bite-size
+  3. Leaves down, onion, avocado, cucumber, salmon in order
+  4. Black sesame, dressing over
+- Tip: Cut avocado right before serving
 
 ## 74. Braised burdock root
 - Sauce: 200g burdock: 1 paper cup water, 3 tbsp soy sauce, 1 tbsp brown sugar, 1 tbsp mirin, 2 tbsp syrup, sesame
@@ -797,14 +797,14 @@
   4. Chives, sesame, sesame oil
 - Tip: Add water gradually for texture
 
-## 90. Abalone porridge
-- Sauce: 6 abalone, 360g rice, 1.6L stock: 3 tbsp sesame oil, 3 tbsp soup soy, 1 tbsp mirin, 1 tbsp tuna extract, salt, carrot, spring onion
+## 90. Tuna cucumber bibimbap
+- Sauce: 1 serving: half bowl rice, tuna can, half cucumber, onion, egg. Sauce: 1 tbsp soy sauce, 0.66 tbsp allulose, 0.5 tbsp garlic, 1 tsp vinegar, 1 tbsp sesame oil, 1 tbsp ground sesame
 - Steps:
-  1. Soak rice 30 minutes, scrub abalone, separate flesh, innards, teeth
-  2. Minced innards mixed into rice; flesh fried first in 1 tbsp sesame oil, set aside
-  3. 2 tbsp sesame oil, innard rice fried 3 minutes, stock in stages
-  4. Most flesh, soup soy, mirin, tuna extract; vegetables and rest of soy last
-- Tip: Innards fried with rice in sesame oil
+  1. Drain tuna oil completely in sieve
+  2. Cucumber quartered lengthwise diced, onion in cold water then drained
+  3. Soft fried egg, sesame ground
+  4. Sauce over rice, cucumber, tuna, mix
+- Tip: Drain tuna fully for a clean taste
 
 ## 91. Beef vegetable porridge
 - Sauce: 2 servings, 1 cup rice, 150g minced beef: 2 tbsp soup soy, 2 tbsp sesame oil, 1 tbsp mirin, anchovy stock bag, 1L water
@@ -815,14 +815,14 @@
   4. Stock over, stir until rice breaks down, season
 - Tip: Half glutinous rice for softer texture
 
-## 92. Sweet pumpkin porridge
-- Sauce: 3 servings, 1 sweet pumpkin: 500ml water, 3 tbsp glutinous rice flour, 1 tbsp sugar, 0.5 tsp salt
+## 92. Cabbage egg stir-fry
+- Sauce: 150g cabbage, 3 eggs: 1 tbsp soy sauce, 1.5 tbsp oyster sauce, pepper, sesame
 - Steps:
-  1. Air-fry pumpkin 180C 15 minutes
-  2. Seeds out, peel, mash in pot
-  3. 500ml water, boil, stir so it does not catch
-  4. Rice flour slurry in, sugar and salt, one more boil
-- Tip: Slurry, never dry flour straight in
+  1. Shred cabbage
+  2. Scramble eggs first
+  3. Cabbage alongside, soy, oyster sauce, pepper
+  4. Toss-fry together, sesame finish
+- Tip: Both sauces salty - no extra salt, cut oyster sauce for low sodium
 
 ## 93. Sweet potato salad
 - Sauce: 3 steamed sweet potatoes: 2 spoons mayo, 2 spoons plain yoghurt, 3 spoons nuts, 1 spoon honey, salt
