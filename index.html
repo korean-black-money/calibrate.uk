@@ -482,10 +482,10 @@
       <p class="hero-sub">Tell us your body and goal. We turn it into daily calories, protein, and a week of simple Korean meals with exact grams and a shopping list.</p>
       <div class="hero-cta">
         <a class="cta-main" href="#calculator">Build my plan</a>
-        <a class="cta-ghost" href="/recipes.html">Browse 50 recipes</a>
+        <a class="cta-ghost" href="/recipes.html">Browse 102 recipes</a>
       </div>
       <div class="hero-pills">
-        <span class="pill">50 simple recipes</span>
+        <span class="pill">102 simple recipes</span>
         <span class="pill">Exact gram portions</span>
         <span class="pill">UK shopping list</span>
         <span class="pill">Free</span>
@@ -698,11 +698,11 @@
     <div class="card" id="recipeSection">
       <div class="card-header">
         <div class="card-icon">🍚</div>
-        <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions from 50 home-style recipes, matched to your targets, with a 7-day shopping list</div></div>
+        <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions from 102 recipes including healthy low-sodium options, matched to your targets, with a 7-day shopping list</div></div>
       </div>
       <div id="recipeGrid" class="recipe-grid"></div>
       <button type="button" class="show-more-btn" id="showAllDays" onclick="document.querySelectorAll('.day-hidden').forEach(function(e){e.classList.remove('day-hidden')});this.remove();">Show all 7 days</button>
-      <details class="recipe-browse"><summary>Browse all 50 home-style recipes</summary><ul id="recipeBrowseList"></ul><p><a href="recipes.html">Full recipes with sauce ratios and steps</a></p></details>
+      <details class="recipe-browse"><summary>Browse all 102 recipes</summary><ul id="recipeBrowseList"></ul><p><a href="recipes.html">Full recipes with sauce ratios and steps</a></p></details>
       <h4 class="shopping-title" id="shoppingSection">7-day shopping list</h4>
       <p class="shopping-note">Tap Where to buy on any ingredient to see which shops stock it and a simple price. Tesco and Waitrose stock kimchi and gochujang too, so most weeks need no Korean mart trip. Prices checked 29 Dec 2026 and can change.</p>
       <div id="shoppingList"></div>
@@ -1328,7 +1328,59 @@ var RECIPES50 = [
   { name: "Vegetable udon with tofu", protein: "firm tofu", proteinPer100: 8, veg: "mushrooms, spring onions, spinach, carrot", sauce: "soy sauce, garlic, sesame oil", minutes: 15, vegetarian: true },
   { name: "Tuna rice balls with kimchi (jumeokbap)", protein: "canned tuna (drained)", proteinPer100: 26, veg: "kimchi, seaweed, spring onions", sauce: "sesame oil, soy sauce, light mayonnaise", minutes: 15, vegetarian: false },
   { name: "Mushroom bulgogi-style bowl", protein: "firm tofu", proteinPer100: 8, veg: "mushrooms, onion, carrot, lettuce", sauce: "soy sauce, pear or apple, garlic, sesame oil", minutes: 20, vegetarian: true },
-  { name: "Crumbled tofu rice bowl (Baek style)", protein: "tofu", proteinPer100: 8, veg: "spring onions, chilli, kimchi", sauce: "fish sauce, vinegar, sugar", minutes: 15, vegetarian: true }
+  { name: "Crumbled tofu rice bowl (Baek style)", protein: "tofu", proteinPer100: 8, veg: "spring onions, chilli, kimchi", sauce: "fish sauce, vinegar, sugar", minutes: 15, vegetarian: true },
+  { name: "Chicken breast salad", protein: "chicken breast", proteinPer100: 31, veg: "cabbage, cucumber, egg", sauce: "soy sauce, vinegar, mustard, lemon", minutes: 20, vegetarian: false },
+  { name: "Chicken breast steak", protein: "chicken breast", proteinPer100: 31, veg: "tomato, paprika, garlic", sauce: "olive oil, garlic, thyme, capers", minutes: 25, vegetarian: false },
+  { name: "Chicken baeksuk soup", protein: "chicken thigh (skinless)", proteinPer100: 26, veg: "spring onions, chives, garlic", sauce: "gochugaru, soy sauce, vinegar, mustard", minutes: 50, vegetarian: false },
+  { name: "Chicken cucumber salad", protein: "chicken breast", proteinPer100: 31, veg: "cucumber, onion", sauce: "gochujang, gochugaru, lemon, sesame oil", minutes: 15, vegetarian: false },
+  { name: "Steamed chicken and cabbage", protein: "chicken thigh (skinless)", proteinPer100: 26, veg: "cabbage, potato, chives", sauce: "soy sauce, vinegar, gochugaru, garlic", minutes: 30, vegetarian: false },
+  { name: "Grilled chicken tenderloin", protein: "chicken breast", proteinPer100: 31, veg: "lemon, spring onions", sauce: "soy sauce, honey, lemon", minutes: 20, vegetarian: false },
+  { name: "Chicken mushroom stir-fry", protein: "chicken breast", proteinPer100: 31, veg: "oyster mushroom, shiitake, carrot, chilli", sauce: "soy sauce only, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Salmon steak", protein: "salmon", proteinPer100: 20, veg: "lemon, dill, garlic", sauce: "lemon, butter, dill, honey", minutes: 20, vegetarian: false },
+  { name: "Steamed cod", protein: "cod", proteinPer100: 18, veg: "bean sprouts, spring onions", sauce: "gochugaru, fish sauce, garlic", minutes: 30, vegetarian: false },
+  { name: "Grilled Spanish mackerel", protein: "mackerel", proteinPer100: 19, veg: "spring onions, lemon", sauce: "soy sauce, mirin, ginger", minutes: 20, vegetarian: false },
+  { name: "Tuna cabbage salad", protein: "canned tuna", proteinPer100: 26, veg: "cabbage, seaweed flakes", sauce: "tuna extract, perilla oil", minutes: 10, vegetarian: false },
+  { name: "Prawn salad", protein: "prawns", proteinPer100: 24, veg: "lettuce, green beans, chilli", sauce: "olive oil, soy sauce, honey", minutes: 20, vegetarian: false },
+  { name: "Blanched squid with chojang", protein: "squid", proteinPer100: 18, veg: "spring onions, garlic, chilli", sauce: "gochujang, vinegar, sugar, gochugaru", minutes: 15, vegetarian: false },
+  { name: "Oyster soup", protein: "oysters", proteinPer100: 9, veg: "radish, spring onions", sauce: "soup soy sauce, salted shrimp, garlic", minutes: 20, vegetarian: false },
+  { name: "Cucumber seaweed cold soup", protein: "eggs", proteinPer100: 13, veg: "cucumber, seaweed", sauce: "salt, sugar, vinegar, sesame", minutes: 10, vegetarian: true },
+  { name: "Tofu salad", protein: "tofu", proteinPer100: 8, veg: "salad leaves, tomato, paprika", sauce: "olive oil, soy sauce, vinegar, lemon", minutes: 15, vegetarian: true },
+  { name: "Tofu steak", protein: "tofu", proteinPer100: 8, veg: "onion, mushroom, walnut", sauce: "steak sauce, ketchup, oyster sauce", minutes: 30, vegetarian: true },
+  { name: "Silken tofu with sauce", protein: "tofu", proteinPer100: 5, veg: "spring onions", sauce: "soy sauce, mirin, sesame oil, gochugaru", minutes: 5, vegetarian: true },
+  { name: "Spinach bibimbap", protein: "eggs", proteinPer100: 13, veg: "spinach, bean sprouts, mushroom, radish", sauce: "gochujang, sesame oil, sugar", minutes: 25, vegetarian: true },
+  { name: "Grilled eggplant rice bowl", protein: "eggs", proteinPer100: 13, veg: "eggplant, spring onions", sauce: "soy sauce, oyster sauce, mirin, garlic", minutes: 15, vegetarian: true },
+  { name: "Cabbage ssam rice", protein: "canned tuna", proteinPer100: 26, veg: "cabbage, onion, chilli", sauce: "gochujang, doenjang, gochugaru", minutes: 25, vegetarian: false },
+  { name: "Acorn jelly salad", protein: "eggs", proteinPer100: 13, veg: "cucumber, onion, perilla leaves", sauce: "soy sauce, gochugaru, sesame oil", minutes: 15, vegetarian: true },
+  { name: "Mung bean jelly salad", protein: "eggs", proteinPer100: 13, veg: "seaweed flakes, spring onions", sauce: "soy sauce, sugar, vinegar, sesame oil", minutes: 15, vegetarian: true },
+  { name: "Braised burdock root", protein: "eggs", proteinPer100: 13, veg: "burdock root, sesame", sauce: "soy sauce, brown sugar, mirin, syrup", minutes: 25, vegetarian: true },
+  { name: "Braised lotus root", protein: "eggs", proteinPer100: 13, veg: "lotus root, chilli", sauce: "soy sauce, brown sugar, mirin, syrup", minutes: 30, vegetarian: true },
+  { name: "Broccoli tofu salad", protein: "tofu", proteinPer100: 8, veg: "broccoli, sesame", sauce: "soup soy sauce, fish sauce, perilla oil, sesame", minutes: 15, vegetarian: true },
+  { name: "Hijiki tofu salad", protein: "tofu", proteinPer100: 8, veg: "hijiki seaweed, garlic", sauce: "sesame, sesame oil, soup soy sauce, fish sauce", minutes: 20, vegetarian: true },
+  { name: "Cabbage doenjang soup", protein: "tofu", proteinPer100: 8, veg: "cabbage, spring onions, chilli", sauce: "doenjang, garlic, soup soy sauce", minutes: 20, vegetarian: true },
+  { name: "Bean sprout soup", protein: "eggs", proteinPer100: 13, veg: "bean sprouts, spring onions, chilli", sauce: "soup soy sauce, garlic, salt", minutes: 15, vegetarian: true },
+  { name: "Dried pollock soup", protein: "dried pollock", proteinPer100: 20, veg: "radish, egg, spring onions", sauce: "sesame oil, soup soy sauce, garlic", minutes: 20, vegetarian: false },
+  { name: "Hwangtae soup", protein: "dried pollock", proteinPer100: 20, veg: "radish, egg, spring onions", sauce: "perilla oil, soup soy sauce, tuna extract", minutes: 20, vegetarian: false },
+  { name: "Perilla seaweed soup", protein: "lean beef", proteinPer100: 26, veg: "seaweed, garlic", sauce: "perilla oil, soup soy sauce, perilla powder", minutes: 20, vegetarian: false },
+  { name: "Mushroom perilla soup", protein: "lean beef", proteinPer100: 26, veg: "oyster mushroom, shiitake, radish, onion", sauce: "perilla powder, soup soy sauce, garlic", minutes: 25, vegetarian: false },
+  { name: "Soft tofu egg soup", protein: "tofu", proteinPer100: 5, veg: "egg, spring onions", sauce: "soup soy sauce, fish sauce, garlic", minutes: 15, vegetarian: true },
+  { name: "Tomato egg soup", protein: "eggs", proteinPer100: 13, veg: "tomato, spring onions", sauce: "chicken stock, salt, pepper, sesame oil", minutes: 15, vegetarian: true },
+  { name: "Konjac bibim noodles", protein: "eggs", proteinPer100: 13, veg: "paprika, cucumber, perilla leaves, bean sprouts", sauce: "gochujang, gochugaru, vinegar, soy sauce", minutes: 15, vegetarian: true },
+  { name: "Cold buckwheat noodles", protein: "eggs", proteinPer100: 13, veg: "radish, spring onions, seaweed", sauce: "tsuyu, water, sugar", minutes: 15, vegetarian: true },
+  { name: "Kongguksu soy noodles", protein: "tofu", proteinPer100: 8, veg: "cucumber, sesame", sauce: "tofu, peanut butter, sesame, sugar, salt", minutes: 15, vegetarian: true },
+  { name: "Chicken porridge", protein: "chicken breast", proteinPer100: 31, veg: "carrot, onion, radish, chives", sauce: "sesame oil, salt, soy sauce", minutes: 40, vegetarian: false },
+  { name: "Abalone porridge", protein: "abalone", proteinPer100: 17, veg: "carrot, spring onions", sauce: "sesame oil, soup soy sauce, mirin, tuna extract", minutes: 45, vegetarian: false },
+  { name: "Beef vegetable porridge", protein: "lean beef", proteinPer100: 26, veg: "carrot, onion, courgette", sauce: "soup soy sauce, sesame oil, mirin", minutes: 40, vegetarian: false },
+  { name: "Sweet pumpkin porridge", protein: "eggs", proteinPer100: 13, veg: "sweet pumpkin", sauce: "glutinous rice flour, sugar, salt", minutes: 30, vegetarian: true },
+  { name: "Sweet potato salad", protein: "eggs", proteinPer100: 13, veg: "sweet potato, nuts", sauce: "mayonnaise, yoghurt, honey", minutes: 20, vegetarian: true },
+  { name: "Beef shabu shabu", protein: "lean beef", proteinPer100: 26, veg: "cabbage, spring onions, mushroom", sauce: "soy sauce, sugar, ginger, vinegar", minutes: 30, vegetarian: false },
+  { name: "Grilled pork tenderloin", protein: "pork tenderloin", proteinPer100: 26, veg: "garlic, spring onions, salad", sauce: "salt, pepper, butter", minutes: 25, vegetarian: false },
+  { name: "Steamed beef and vegetables", protein: "lean beef", proteinPer100: 26, veg: "cabbage, chives, tofu", sauce: "soy sauce, vinegar, lemon, allulose, sesame", minutes: 20, vegetarian: false },
+  { name: "Pork cabbage steam", protein: "lean pork loin", proteinPer100: 27, veg: "cabbage, onion, shiitake, paprika", sauce: "doenjang, salted shrimp, garlic", minutes: 40, vegetarian: false },
+  { name: "Brown rice chicken bowl", protein: "chicken breast", proteinPer100: 31, veg: "cabbage, onion, courgette, carrot", sauce: "oyster sauce, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Quinoa bibimbap", protein: "eggs", proteinPer100: 13, veg: "spinach, carrot, bracken, greens", sauce: "gochujang, sesame oil, agave, vinegar", minutes: 25, vegetarian: true },
+  { name: "Mushroom salad", protein: "eggs", proteinPer100: 13, veg: "mushrooms, salad leaves, cheese", sauce: "olive oil, balsamic vinegar, honey, soy sauce", minutes: 15, vegetarian: true },
+  { name: "Lettuce ssam rice", protein: "lean pork loin", proteinPer100: 27, veg: "lettuce, onion", sauce: "ssamjang, gochujang, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Bean sprout namul bowl", protein: "eggs", proteinPer100: 13, veg: "bean sprouts, carrot, spring onions", sauce: "soup soy sauce, salt, sugar, sesame oil, garlic", minutes: 15, vegetarian: true },
 ];
 
 /* Real products checked 29 Dec 2026 at Korea Foods and H Mart UK.
@@ -1466,10 +1518,10 @@ function renderRecipePlan(plan, mealStyle, spice) {
         '<details><summary>View recipe</summary><div class="meal-detail">' +
         '<p><strong>Ingredients:</strong> ' + m.riceG + 'g cooked rice, ' + escapeHtml(m.portionText) + ', 150g vegetables (' + escapeHtml(r.veg) + ')</p>' +
         (function(){ var s=(window.SOURCED_RECIPES||[])[m.idx]; if(!s) return '<p><strong>Sauce:</strong> ' + escapeHtml(r.sauce) + '</p>';
-          return '<p><strong>Sauce (source ratio):</strong> ' + escapeHtml(s[2]) + '</p>' +
+          return '<p><strong>Sauce:</strong> ' + escapeHtml(s[2]) + '</p>' +
           '<ol>' + s[3].map(function(st){return '<li>'+escapeHtml(st)+'</li>';}).join('') + '</ol>' +
           '<p><strong>Tip:</strong> ' + escapeHtml(s[4]) + '</p>' +
-          '<p>Source: <a href="' + s[1] + '" target="_blank" rel="noopener">' + escapeHtml(s[0]) + '</a></p>'; })() +
+          ''; })() +
         '</div></details></div></article>';
     }).join('');
     return '<section class="day-card' + (di>=3?' day-hidden':'') + '"><h4>' + d.day + '</h4>' + meals + '</section>';
@@ -2182,6 +2234,9 @@ function showToast(msg) {
 <script src="dish-images-1.js" defer></script>
 <script src="dish-images-2.js" defer></script>
 <script src="dish-images-3.js" defer></script>
+<script src="dish-images-4.js" defer></script>
+<script src="dish-images-5.js" defer></script>
+<script src="dish-images-6.js" defer></script>
 <script>document.querySelectorAll('img[data-food]').forEach(function(im){im.src=(window.FOOD_IMAGES||{})[im.dataset.food]||'';});</script>
 <script>
 (function(){
