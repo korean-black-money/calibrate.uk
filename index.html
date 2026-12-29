@@ -1465,9 +1465,11 @@ function renderRecipePlan(plan, mealStyle, spice) {
         '<div class="chips"><span class="chip">Rice ' + m.riceG + 'g</span><span class="chip">' + escapeHtml(m.portionText) + '</span><span class="chip">Veg 150g</span><span class="chip">' + r.minutes + ' min</span></div>' +
         '<details><summary>View recipe</summary><div class="meal-detail">' +
         '<p><strong>Ingredients:</strong> ' + m.riceG + 'g cooked rice, ' + escapeHtml(m.portionText) + ', 150g vegetables (' + escapeHtml(r.veg) + ')</p>' +
-        '<p><strong>Sauce:</strong> ' + escapeHtml(r.sauce) + '</p>' +
-        '<ol><li>Prepare the protein and vegetables.</li><li>Cook the protein first, then add vegetables and sauce.</li><li>Finish with sesame oil and spring onions.</li><li>Serve with the rice.</li></ol>' +
-        '<p><a href="recipes.html#recipe-' + (m.idx+1) + '">Full recipe with sauce ratios</a></p>' +
+        (function(){ var s=(window.SOURCED_RECIPES||[])[m.idx]; if(!s) return '<p><strong>Sauce:</strong> ' + escapeHtml(r.sauce) + '</p>';
+          return '<p><strong>Sauce (source ratio):</strong> ' + escapeHtml(s[2]) + '</p>' +
+          '<ol>' + s[3].map(function(st){return '<li>'+escapeHtml(st)+'</li>';}).join('') + '</ol>' +
+          '<p><strong>Tip:</strong> ' + escapeHtml(s[4]) + '</p>' +
+          '<p>Source: <a href="' + s[1] + '" target="_blank" rel="noopener">' + escapeHtml(s[0]) + '</a></p>'; })() +
         '</div></details></div></article>';
     }).join('');
     return '<section class="day-card' + (di>=3?' day-hidden':'') + '"><h4>' + d.day + '</h4>' + meals + '</section>';
@@ -2176,6 +2178,7 @@ function showToast(msg) {
 }
 </script>
 <script src="food-images.js"></script>
+<script src="recipes-sourced.js"></script>
 <script src="dish-images-1.js" defer></script>
 <script src="dish-images-2.js" defer></script>
 <script src="dish-images-3.js" defer></script>

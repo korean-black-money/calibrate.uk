@@ -1,576 +1,501 @@
-# Calibrate 집밥 레시피 50
-유튜브에서 반응 좋은 간단 집밥 영상의 공통 패턴을 바탕으로 정리한 1인분 기준 레시피입니다. 특정 영상을 그대로 옮긴 것이 아니라, 인기 영상의 공통 양념 비율을 단순화하고 건강 타깃에 맞춰 설탕을 절반 수준으로 줄였습니다.
-## 만능 양념 3종
-- **빨간 양념** (제육·닭갈비·오징어볶음·떡볶이): 고추장·고춧가루·진간장·설탕·맛술·다진 마늘을 같은 비율로 섞는 방식이 널리 쓰입니다. 1인분 즉석 버전은 고추장 1큰술, 고춧가루 1큰술, 진간장 1큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술.
-- **간장 양념** (볶음·조림·덮밥): 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름은 마지막에. 간장:설탕 ≈ 2:1이 공통 골격입니다.
-- **양념간장** (국수·두부·계란찜): 진간장 2큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 대파 다진 것, 참기름 0.5큰술, 깨 약간.
+# Calibrate recipes - sourced versions
 
-공통 요령: 양념은 3~5개로 압축하고, 참치액·굴소스 같은 감칠맛 액체 하나를 더하면 맛이 삽니다. 채소는 늦게, 참기름은 마지막에 넣습니다.
+Each recipe follows a popular YouTube or 10000recipe source. Ratios and order are from the source; wording is summarised, not copied.
 
-## 닭고기
+## 1. Spicy chicken stir-fry (dak-galbi style)
+- Source: [10000recipe - Chuncheon dak-galbi](https://www.10000recipe.com/recipe/6883990)
+- Sauce (source ratio): For 500g chicken (3 servings): 3 spoons gochujang, 2 spoons gochugaru, 3 spoons soy sauce, 1 spoon sugar, 2 spoons oligosaccharide, 4 spoons mirin, 1 spoon minced garlic, 1 spoon curry powder, 1 spoon sesame oil
+- Steps:
+  1. Soak chicken in milk 10 minutes, rinse, cut bite-size
+  2. Mix sauce, coat chicken, marinate 20-30 minutes
+  3. Stir-fry chicken and sweet potato first
+  4. Add rice cakes, cabbage, onion, then spring onion and perilla briefly
+- Tip: Milk soak removes chicken smell
 
-### 1. Spicy chicken stir-fry (dak-galbi style)
-- 시간: 약 25분
-- 재료 (1인분): chicken thigh (skinless) (목표 단백질에 맞춰 그램수 조정), 채소 150g (cabbage, sweet potato, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1큰술, 고춧가루 1큰술, 진간장 1큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 양배추를 넉넉히 넣고 한 번에 버무려 볶으면 간단하다. 카레가루 한 꼬집이 닭갈비 향을 만든다.
+## 2. Soy garlic chicken bowl
+- Source: [1minute cook - soy butter chicken bowl (YouTube summary)](https://cookbrief.com/r/vkqudb/ganjangbeoteo-dakdarisal-deopbap)
+- Sauce (source ratio): 300g chicken: season with 2 tbsp cheongju, 1/3 tbsp salt, pepper, 0.5 tbsp garlic. Glaze: 2 tbsp soy sauce, 1 tbsp oyster sauce, 0.5 tbsp sugar, 15g butter
+- Steps:
+  1. Season chicken pieces first
+  2. Grill chicken with onion
+  3. Add glaze and reduce until glossy
+  4. Serve over rice with butter and spring onion
+- Tip: Garlic goes in the marinade, not the sauce
 
-### 2. Soy garlic chicken bowl
-- 시간: 약 20분
-- 재료 (1인분): chicken breast (목표 단백질에 맞춰 그램수 조정), 채소 150g (broccoli, carrot, onion), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 고기를 먼저 볶아 물기를 날리고 간장은 팬 빈자리에서 끓여 섞으면 풍미가 산다.
+## 3. Chicken bibimbap bowl
+- Source: [10000recipe - smoked chicken breast bibimbap](http://www.10000recipe.com/recipe/6833313)
+- Sauce (source ratio): Sauce: 3 gochujang, 1 sugar, 1 plum syrup, 1 oligosaccharide, 1 sesame, 1 gochugaru, 1 garlic, 5 tbsp cider (units as listed in source)
+- Steps:
+  1. Blanch bean sprouts, stir-fry vegetables separately
+  2. Mix bibim sauce
+  3. Arrange vegetables and chicken over rice
+  4. Top with fried egg and sauce
+- Tip: Stir-fry mushrooms fast on high heat and drain any liquid
 
-### 3. Chicken bibimbap bowl
-- 시간: 약 25분
-- 재료 (1인분): chicken breast (목표 단백질에 맞춰 그램수 조정), 채소 150g (spinach, carrot, mushrooms, bean sprouts), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1.5큰술, 식초 1.5큰술, 설탕 1큰술, 진간장 0.5큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 채소를 가늘게 썰면 따로 볶지 않아도 된다. 양념장은 미리 섞어둔다.
+## 4. Korean chicken curry rice
+- Source: [Jachi cooking god - chicken curry (YouTube summary)](https://www.recipio.kr/recipes/0J31GvBM)
+- Sauce (source ratio): 400g chicken (2 servings): 2 blocks curry roux, 2 tbsp ketchup, 0.5 tbsp gochugaru, 0.25 tbsp chicken stock, 1 slice cheddar, 2 cups milk
+- Steps:
+  1. Sear chicken to render its fat, cut bite-size
+  2. Fry onion in chicken fat until deep brown
+  3. Add curry, seasonings, cheese and milk, melt on low
+  4. Pour over rice
+- Tip: Brown onion in chicken fat is the sweetness
 
-### 4. Korean chicken curry rice
-- 시간: 약 30분
-- 재료 (1인분): chicken thigh (skinless) (목표 단백질에 맞춰 그램수 조정), 채소 150g (potato, carrot, onion), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 한국식 카레가루 2큰술, 물 250ml, 다진 마늘 0.5큰술
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 감자·당근을 먼저 익히고 카레는 마지막에 풀어야 향이 산다.
+## 5. Braised chicken with vegetables (jjimdak style)
+- Source: [10000recipe - Andong jjimdak](https://m.10000recipe.com/recipe/6834413)
+- Sauce (source ratio): 4 servings: 0.5 cup soy sauce, 2 tbsp oyster sauce, 2 tbsp garlic, 2 tbsp cheongju, 2 tbsp brown sugar, 2 tbsp syrup, 1 tbsp ginger juice, 2 cups water
+- Steps:
+  1. Briefly blanch chicken with cheongju and peppercorns
+  2. Cut vegetables large, soak glass noodles
+  3. Simmer chicken in sauce, add vegetables
+  4. Add noodles and spring onion at the end
+- Tip: Brown sugar gives the deep colour and shine
 
-### 5. Braised chicken with vegetables (jjimdak style)
-- 시간: 약 35분
-- 재료 (1인분): chicken thigh (skinless) (목표 단백질에 맞춰 그램수 조정), 채소 150g (potato, carrot, onion, mushrooms), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 2큰술, 물 6큰술, 설탕 1큰술, 맛술 1큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 재료를 썬다.
-2. 팬이나 냄비에 재료와 양념, 물을 한 번에 넣는다.
-3. 중불에서 졸이며 가끔 뒤집는다.
-4. 윤기가 나면 참기름을 두르고 밥과 낸다.
-- 요령: 닭을 살짝 데쳐 잡내를 빼고 양념과 물을 한 번에 부어 끓인다. 간장은 2/3만 먼저 넣고 졸인 뒤 간을 본다.
+## 6. Spicy chicken stew with rice
+- Source: [10000recipe - Baek Jong-won dakbokkeumtang](http://www.10000recipe.com/recipe/6830433)
+- Sauce (source ratio): 1kg chicken, 1L water (2 servings): 2.5 spoons sugar, 1 spoon garlic, 2 spoons mirin, 7 spoons soy sauce, 5 spoons gochugaru. No gochujang
+- Steps:
+  1. Rinse chicken, boil in water and skim
+  2. Add sugar first, then garlic, soy, mirin, gochugaru separately
+  3. Boil hard 5 minutes, add vegetables and potato
+  4. Add chilli and spring onion late
+- Tip: Never mix the sauce - sugar goes in first, alone
 
-### 6. Spicy chicken stew with rice
-- 시간: 약 35분
-- 재료 (1인분): chicken thigh (skinless) (목표 단백질에 맞춰 그램수 조정), 채소 150g (potato, carrot, onion, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고춧가루 1큰술, 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 고추장 없이 고춧가루 중심으로 가면 국물이 깔끔하다. 설탕을 먼저 넣는 순서가 인기 패턴이다.
+## 7. Chicken kimchi fried rice
+- Source: [Khin's Kitchen - kimchi fried rice with chicken](https://khinskitchen.com/kimchi-fried-rice/)
+- Sauce (source ratio): 2 servings: 1 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp sugar, 1 tbsp kimchi juice, 2 tbsp oil, 1 tsp salt, 1 tsp sesame oil
+- Steps:
+  1. Squeeze kimchi dry, keep the juice
+  2. Fry onion, cook chicken, add kimchi and spices briefly
+  3. Add rice on high heat, season with kimchi juice, sugar, salt, sesame oil
+  4. Fry 1-2 minutes, top with fried egg
+- Tip: Squeezed kimchi keeps rice from going soggy
 
-### 7. Chicken kimchi fried rice
-- 시간: 약 20분
-- 재료 (1인분): chicken breast (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, spring onions, peas), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 0.5큰술, 고춧가루 0.5큰술, 설탕 0.5작은술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 김치와 채소를 잘게 썬다.
-2. 파기름을 내고 주재료와 김치를 볶아 수분을 날린다.
-3. 찬밥을 넣고 양념과 함께 볶는다.
-4. 참기름과 김가루, 계란으로 마무리한다.
-- 요령: 김치를 충분히 볶아 수분을 날린 뒤 찬밥을 넣어야 고슬고슬하다.
+## 8. Chicken seaweed soup with rice
+- Source: [10000recipe - chicken seaweed soup](http://www.10000recipe.com/recipe/6857434)
+- Sauce (source ratio): 4 servings: 2 spoons sesame oil, 2 spoons anchovy fish sauce total (1 to fry, 1 in soup), soaked seaweed, 500ml + 800ml water
+- Steps:
+  1. Soak seaweed
+  2. Fry seaweed in sesame oil and half the fish sauce, add chicken
+  3. Add 500ml water, simmer 10 minutes
+  4. Add 800ml water and rest of fish sauce, simmer 15-20 minutes
+- Tip: Fish sauce can be swapped for soup soy sauce
 
-### 8. Chicken seaweed soup with rice
-- 시간: 약 25분
-- 재료 (1인분): chicken breast (목표 단백질에 맞춰 그램수 조정), 채소 150g (seaweed, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 재료를 썰고 필요한 재료는 불려둔다.
-2. 참기름에 주재료를 볶은 뒤 물을 붓는다.
-3. 양념을 넣고 10분 끓이며 간을 본다.
-4. 대파를 넣고 밥과 낸다.
-- 요령: 참기름에 미역과 고기를 볶은 뒤 물을 붓는다. 국간장은 색을 보며 나눠 넣는다.
+## 9. Spicy pork stir-fry (jeyuk-bokkeum)
+- Source: [10000recipe - Baek Jong-won jeyuk bokkeum (2.52M views)](https://www.10000recipe.com/recipe/6841008)
+- Sauce (source ratio): 600g pork (4 servings): 2 spoons sugar (separate), 2 spoons gochujang, 2 spoons soy sauce, 2 spoons gochugaru, 1 spoon garlic, 1 spoon oyster sauce, 1 spoon oligosaccharide
+- Steps:
+  1. Mix sauce without the sugar
+  2. Stir-fry pork first, add sugar as it cooks
+  3. Add vegetables and sauce
+  4. Stir-fry together to finish
+- Tip: Sugar on the meat first is the whole point
 
-## 돼지고기
+## 10. Pork kimchi stew with rice
+- Source: [10000recipe - Baek Jong-won kimchi stew](https://m.10000recipe.com/recipe/6862039)
+- Sauce (source ratio): 4 servings: 1 spoon sugar, 0.5 spoon doenjang, 2.5 spoons soy sauce, 2 spoons salted shrimp, 2.5 spoons gochugaru, 8 paper cups water
+- Steps:
+  1. Drain pork, cut aged kimchi
+  2. Fry kimchi in perilla oil with garlic and sugar, add water
+  3. Add pork and doenjang
+  4. Add vegetables, soy, shrimp, gochugaru, simmer long, spring onion last
+- Tip: Half a spoon of doenjang removes pork smell
 
-### 9. Spicy pork stir-fry (jeyuk-bokkeum)
-- 시간: 약 20분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (onion, cabbage, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1큰술, 고춧가루 1큰술, 진간장 1큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 재우지 않아도 된다. 고기를 센 불에 먼저 볶고 설탕을 먼저, 간장은 팬 빈자리에서 끓여 섞는다. 채소는 마지막에 넣어 아삭함을 남긴다.
+## 11. Pork and kimchi stir-fry
+- Source: [10000recipe - pork kimchi duruchigi (Baek style)](https://m.10000recipe.com/recipe/7023219)
+- Sauce (source ratio): Sauce: 1 heaped tbsp gochujang, 2 tbsp soy sauce, 1 tbsp garlic, ginger, 0.5 cup water. While frying: 1.5-2 tbsp sugar, 1 tbsp gochugaru, 0.5 tbsp sesame oil, 3 tbsp oil
+- Steps:
+  1. Mix sauce ahead
+  2. Make spring-onion oil, stir-fry pork
+  3. When surface cooks, add sugar, then kimchi
+  4. Reduce, add gochugaru, onion, spring onion, chilli, sesame oil
+- Tip: Sugar hitting the meat first gives wok flavour
 
-### 10. Pork kimchi stew with rice
-- 시간: 약 30분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, onion, spring onions, tofu), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 350ml, 김칫국물 2큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 설탕 0.5작은술(신맛 조절)
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 고기와 김치를 먼저 볶아 기름과 감칠맛을 낸 뒤 물을 붓는다. 두부와 대파는 마지막 5분.
+## 12. Soy pork bulgogi bowl
+- Source: [10000recipe - pork bulgogi](https://www.10000recipe.com/recipe/6900042)
+- Sauce (source ratio): 1kg pork: 0.25 paper cup soy sauce, 0.25 cup mirin, 0.25 cup sugar, 1 spoon garlic, 0.5 spoon ginger, 1 cup grated pear, 3 spoons sesame oil, pepper
+- Steps:
+  1. Mix all marinade ingredients
+  2. Coat pork in marinade
+  3. Grill in a hot pan
+- Tip: Pear juice or pear drink works instead of grated pear
 
-### 11. Pork and kimchi stir-fry
-- 시간: 약 20분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, onion, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고춧가루 1큰술, 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 김치 기름에 고기를 볶으면 양념이 적어도 맛이 진하다.
+## 13. Pork soybean paste stew with rice
+- Source: [10000recipe - restaurant-style doenjang stew](https://m.10000recipe.com/recipe/7064802)
+- Sauce (source ratio): 4 servings, 520ml stock: 2 tbsp doenjang, 1 tbsp ssamjang, 0.5 tbsp gochugaru, 0.5 tbsp tuna extract, 1 tbsp garlic
+- Steps:
+  1. Make anchovy stock
+  2. Fry pork with garlic, no oil, to 80% cooked
+  3. Add stock, doenjang, ssamjang, gochugaru, tuna extract
+  4. Courgette and onion 3-4 minutes, mushrooms, tofu and spring onion last
+- Tip: Ssamjang is the restaurant flavour
 
-### 12. Soy pork bulgogi bowl
-- 시간: 약 20분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (onion, carrot, mushrooms, lettuce), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 배즙이나 양파즙 1큰술을 더하면 연육과 단맛이 한 번에 해결된다.
+## 14. Boiled pork slices with kimchi (suyuk plate)
+- Source: [10000recipe - Baek Jong-won suyuk](https://m.10000recipe.com/recipe/6915139)
+- Sauce (source ratio): 300g pork: 2 tbsp doenjang, 3 tbsp mirin, 0.5 onion, 0.5 spring onion, 8 garlic cloves, 3 bay leaves, 8 peppercorns
+- Steps:
+  1. Soak pork 30 minutes, score it
+  2. Boil aromatics and doenjang first
+  3. Add pork skin-side first into boiling water
+  4. High 20 min, medium 20, low 25, slice thick
+- Tip: Boiling water, lid open - juice stays, smell leaves
 
-### 13. Pork soybean paste stew with rice
-- 시간: 약 30분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (courgette, potato, onion, mushrooms), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 300ml, 된장 1큰술, 쌈장 0.5큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 된장과 쌈장 2:1 조합이 최근 인기 패턴이다. 재료를 작게 썰수록 빨리 익는다.
+## 15. Pork and bean sprout stir-fry
+- Source: [10000recipe - pork bean sprout stir-fry](https://www.10000recipe.com/recipe/6990931)
+- Sauce (source ratio): 350g pork (2 servings): 1 spoon soy sauce, 1.5 spoons oyster sauce, 1 spoon Worcestershire sauce, 1 tsp garlic, 1 spoon sugar. Marinade: 1 spoon mirin, pepper
+- Steps:
+  1. Cut spring onion, chilli, pork
+  2. Sear pork hard in dry pan, add garlic
+  3. Add sauce, stir lightly, add bean sprouts
+  4. Keep sprouts crunchy, turn off heat
+- Tip: Thin pork absorbs sauce fast - go easy
 
-### 14. Boiled pork slices with kimchi (suyuk plate)
-- 시간: 약 40분
-- 재료 (1인분): pork belly (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, lettuce, garlic, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 소금 약간, 맛술 1작은술(밑간), 레몬즙 약간
-- 만드는 법:
-1. 재료를 썬다.
-2. 팬이나 냄비에 재료와 양념, 물을 한 번에 넣는다.
-3. 중불에서 졸이며 가끔 뒤집는다.
-4. 윤기가 나면 참기름을 두르고 밥과 낸다.
-- 요령: 고기를 삶아 얇게 썰고 김치·쌈채소와 낸다. 남은 삶은 물은 국물 요리에 쓴다.
+## 16. Spicy pork and potato stew
+- Source: [Baek Jong-won gochujang stew (YouTube summary)](https://0327history.tistory.com/390)
+- Sauce (source ratio): 300g pork, 3 potatoes (3 servings): fry with 2 spoons oil, 1 spoon salted shrimp, 1.33 spoons gochujang, 2 spoons gochugaru. Then 1L water, 1 spoon soup soy, 1 spoon garlic
+- Steps:
+  1. Cut potato, onion, courgette large
+  2. Fry pork, fry salted shrimp in pork fat
+  3. Fry gochujang and gochugaru in the oil
+  4. Add water and potato, soup soy and garlic 8-10 min, vegetables 5 min hard
+- Tip: Frying gochujang in oil first is the core
 
-### 15. Pork and bean sprout stir-fry
-- 시간: 약 15분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (bean sprouts, onion, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 숙주는 마지막 1분만 볶아야 아삭하다.
+## 17. Beef bulgogi bowl
+- Source: [10000recipe - beef bulgogi golden ratio](https://m.10000recipe.com/recipe/7074806)
+- Sauce (source ratio): 700g beef: 75ml soy sauce, 6 tbsp sugar, 3 tbsp garlic, 4 tbsp mirin, 0.5 onion blended with 150ml pear drink. Finish 1 tbsp sesame, 1 tbsp sesame oil
+- Steps:
+  1. Pat beef dry
+  2. Mix marinade with blended onion and pear
+  3. Marinate at least 30 minutes, 1-2 hours better
+  4. Stir-fry with vegetables, finish sesame and sesame oil
+- Tip: Adjust sugar to taste
 
-### 16. Spicy pork and potato stew
-- 시간: 약 30분
-- 재료 (1인분): lean pork loin (목표 단백질에 맞춰 그램수 조정), 채소 150g (potato, onion, courgette, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고춧가루 1큰술, 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 감자가 익을 때까지 자작하게 끓이고 대파는 마지막에 넣는다.
+## 18. Beef seaweed soup with rice
+- Source: [Baek Jong-won seaweed soup (YouTube summary)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EB%AF%B8%EC%97%AD%EA%B5%AD-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): 100g beef, 10g dried seaweed, 1.3L water: 2 tbsp sesame oil, 3 tbsp soup soy sauce, 0.66 tbsp garlic, 1.5 tbsp anchovy fish sauce
+- Steps:
+  1. Soak seaweed
+  2. Fry beef in sesame oil on medium-low
+  3. Add seaweed, fry with soup soy, add water
+  4. Garlic in, finish seasoning with fish sauce
+- Tip: Soup soy while frying, fish sauce to finish
 
-## 소고기
+## 19. Beef radish soup with rice
+- Source: [10000recipe - beef radish soup](http://www.10000recipe.com/recipe/6863592)
+- Sauce (source ratio): 200g beef, 200g radish, 1L kelp stock (4 servings): 1 tbsp sesame oil, 1 tbsp garlic, 1 tbsp soup soy, 1 tbsp cheongju, salt, pepper
+- Steps:
+  1. Season beef with cheongju, garlic, soup soy
+  2. Slice radish, chop spring onion
+  3. Fry beef in sesame oil, add radish and fry more
+  4. Add stock, skim, season, spring onion last
+- Tip: Seasoning and frying beef first deepens broth
 
-### 17. Beef bulgogi bowl
-- 시간: 약 20분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (onion, carrot, mushrooms, lettuce), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 설탕과 마늘로 먼저 재워 단맛을 입힌 뒤 간장을 넣는다. 센 불에 빠르게 볶아야 질기지 않다.
+## 20. Spicy beef soup with rice (yukgaejang style)
+- Source: [1minute cook yukgaejang (YouTube summary)](https://cookbrief.com/r/cvjscs/yukgaejang)
+- Sauce (source ratio): 1.2kg beef (10 servings): 250ml beef fat, 50g hot gochugaru, 90g gochugaru, 50ml soup soy, 50ml soy sauce, 50g beef stock powder, 50g garlic, 0.5 tbsp salt, 0.5 tbsp pepper, 4L beef stock + 500ml bone broth
+- Steps:
+  1. Boil beef 1 hour, shred by hand, keep stock
+  2. Fry radish, spring onion, both gochugaru in beef fat for chilli oil
+  3. Add stock, bone broth, beef, vegetables, seasonings, 20 minutes
+  4. Add bean sprouts, adjust salt
+- Tip: Chilli oil first, never gochugaru straight into stock
 
-### 18. Beef seaweed soup with rice
-- 시간: 약 25분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (seaweed, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 재료를 썰고 필요한 재료는 불려둔다.
-2. 참기름에 주재료를 볶은 뒤 물을 붓는다.
-3. 양념을 넣고 10분 끓이며 간을 본다.
-4. 대파를 넣고 밥과 낸다.
-- 요령: 참기름에 고기와 불린 미역을 볶은 뒤 물을 붓는다. 액젓 0.5큰술을 더하면 깊어진다.
+## 21. Soy braised beef plate (jangjorim style)
+- Source: [10000recipe - Baek Jong-won jangjorim](https://www.10000recipe.com/recipe/6979693)
+- Sauce (source ratio): 250g beef + 270g quail eggs: 1.8L water, 200g soy sauce, 75g sugar, 25g mirin, 10-15 garlic cloves, 3-5 hot chillies
+- Steps:
+  1. Boil beef chunks 10 minutes, rinse
+  2. Simmer in water, soy, sugar, mirin 50-60 minutes medium-low
+  3. When liquid halves, shred beef along grain
+  4. Return with eggs, garlic, chilli, boil once, cool
+- Tip: Beef plus eggs about 500g fits this sauce amount
 
-### 19. Beef radish soup with rice
-- 시간: 약 30분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (radish, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 재료를 썰고 필요한 재료는 불려둔다.
-2. 참기름에 주재료를 볶은 뒤 물을 붓는다.
-3. 양념을 넣고 10분 끓이며 간을 본다.
-4. 대파를 넣고 밥과 낸다.
-- 요령: 무를 먼저 볶으면 단맛이 올라온다. 국간장은 나눠 넣는다.
+## 22. Beef and mushroom stir-fry
+- Source: [10000recipe - beef mushroom stir-fry](https://www.10000recipe.com/recipe/6935482)
+- Sauce (source ratio): 300g beef (3 servings): 6 tbsp soy sauce, 2 tbsp mirin, 2 tbsp plum syrup, 2 tbsp garlic, 0.5 tbsp ginger juice, 1 tbsp sesame oil, pepper, sesame
+- Steps:
+  1. Season beef with mirin, plum syrup, ginger, part of soy
+  2. Stir-fry carrot first on high, then mushroom and onion
+  3. Add garlic, rest of soy and plum syrup
+  4. Off heat: sesame oil, pepper, sesame
+- Tip: Separate stuck beef pieces while frying
 
-### 20. Spicy beef soup with rice (yukgaejang style)
-- 시간: 약 35분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (bean sprouts, spring onions, mushrooms), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 450ml, 고춧가루 1큰술, 국간장 1큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 재료를 썰고 필요한 재료는 불려둔다.
-2. 참기름에 주재료를 볶은 뒤 물을 붓는다.
-3. 양념을 넣고 10분 끓이며 간을 본다.
-4. 대파를 넣고 밥과 낸다.
-- 요령: 대파를 기름에 먼저 볶고 고춧가루를 약불에서 볶아 고추기름을 낸 뒤 물을 부으면 20분에도 진하다.
+## 23. Beef bean sprout rice bowl
+- Source: [1minute cook beef bean sprout bowl (YouTube summary)](https://cookbrief.com/r/am2cdt/sogogi-sukjudeopbap)
+- Sauce (source ratio): 300g beef, 100g sprouts: sauce 3 tbsp water, 3 tbsp cheongju, 3 tbsp soy sauce, 1 tbsp sugar. Beef seasoned salt and pepper
+- Steps:
+  1. Grill seasoned beef, slice
+  2. Stir-fry sprouts fast, just wilted
+  3. Rice, beef, sprouts on top
+  4. Reduce sauce in the beef pan, pour over, egg yolk and spring onion
+- Tip: Sauce reduced in the beef pan carries the flavour
 
-### 21. Soy braised beef plate (jangjorim style)
-- 시간: 약 35분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (eggs, peppers, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 2큰술, 물 6큰술, 설탕 1큰술, 맛술 1큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 재료를 썬다.
-2. 팬이나 냄비에 재료와 양념, 물을 한 번에 넣는다.
-3. 중불에서 졸이며 가끔 뒤집는다.
-4. 윤기가 나면 참기름을 두르고 밥과 낸다.
-- 요령: 양념에 졸여 윤기가 나면 불을 끈다. 계란은 삶아서 함께 졸인다.
+## 24. Grilled mackerel rice plate
+- Source: [Lee man's cook - grilled mackerel (YouTube summary)](https://recicook.com/mackerel-recipes/)
+- Sauce (source ratio): Salt only. Rice-washing water to soak, thin flour coating, oil, baking paper (1 mackerel)
+- Steps:
+  1. Remove fins, innards, peel transparent membrane off skin
+  2. Soak in rice water 15 minutes if needed
+  3. Pat dry, salt 10 minutes, thin flour coat
+  4. Grill skin-side first on baking paper
+- Tip: The transparent skin membrane is the fishy smell
 
-### 22. Beef and mushroom stir-fry
-- 시간: 약 15분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (mushrooms, onion, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 버섯은 물이 나오니 센 불에서 짧게 볶는다.
+## 25. Salmon seaweed rice bowl
+- Source: [10000recipe - salmon rice bowl](https://www.10000recipe.com/recipe/6851534)
+- Sauce (source ratio): Sauce for 2: 5 tsp soy sauce, 3 tsp mirin, 2 tsp water, 2 tsp sugar, 0.25 onion, 3 garlic cloves. Smoked salmon used in source
+- Steps:
+  1. Simmer onion, garlic and sauce, strain
+  2. Sauce over rice, sliced onion, salmon pieces
+  3. Finish with sprouts and wasabi
+- Tip: Source has no seaweed - add seaweed flakes if you want them
 
-### 23. Beef bean sprout rice bowl
-- 시간: 약 20분
-- 재료 (1인분): lean beef strips (목표 단백질에 맞춰 그램수 조정), 채소 150g (bean sprouts, spring onions, carrot), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 숙주를 데쳐 밥 위에 올리고 고기를 볶아 얹는다. 양념간장을 곁들여도 좋다.
+## 26. Tuna kimchi stew with rice
+- Source: [10000recipe - tuna kimchi stew (3.33M views)](https://m.10000recipe.com/recipe/6864674)
+- Sauce (source ratio): 2 servings: bowl of aged kimchi, 1 can tuna, 3 tbsp oil, 1 tbsp gochugaru, 3 tbsp kimchi juice, 400ml water, 1 spring onion
+- Steps:
+  1. Fry kimchi in oil on medium-low
+  2. Add tuna with its oil, fry together
+  3. Add water and kimchi juice, boil hard
+  4. Spring onion and gochugaru, boil once more
+- Tip: Tuna can oil is not drained - it fries the kimchi
 
-## 해산물
+## 27. Spicy squid stir-fry
+- Source: [10000recipe - Baek Jong-won squid stir-fry (5.49M views)](https://www.10000recipe.com/recipe/6903507)
+- Sauce (source ratio): 4 servings, rice-spoon measures: 3 tbsp oil, 1 tbsp sugar, 1 tbsp garlic, 1 tbsp gochujang, 5 tbsp soy sauce, 3 tbsp gochugaru, sesame oil and sesame to finish
+- Steps:
+  1. Make plenty of spring-onion oil
+  2. Squid and sugar in, short hard fry
+  3. Garlic and gochujang, then soy and gochugaru
+  4. Vegetables briefly so they stay crisp, sesame oil
+- Tip: Rice-spoon measures - measuring spoons make it saltier
 
-### 24. Grilled mackerel rice plate
-- 시간: 약 20분
-- 재료 (1인분): mackerel fillet (목표 단백질에 맞춰 그램수 조정), 채소 150g (spinach, kimchi, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 소금 약간, 맛술 1작은술(밑간), 레몬즙 약간
-- 만드는 법:
-1. 재료의 물기를 닦고 밑간한다.
-2. 팬이나 에어프라이어에서 껍질 쪽부터 굽는다.
-3. 한 번 뒤집어 마저 익힌다.
-4. 밥과 채소를 곁들여 낸다.
-- 요령: 물기를 완전히 닦고 껍질 쪽부터 굽는다. 양념구이는 거의 익은 뒤 양념을 발라야 타지 않는다.
+## 28. Prawn fried rice
+- Source: [10000recipe - prawn fried rice (Baek egg fried rice base)](https://www.10000recipe.com/recipe/6925286)
+- Sauce (source ratio): 2 servings: 1 tbsp soy sauce, pinch of salt, 0.5 tbsp sesame oil. Prawns seasoned mirin and pepper, plenty of spring onion
+- Steps:
+  1. Fry spring onion in oil, add soy for flavour
+  2. Fry prawns and carrot
+  3. Push aside, scramble 2 eggs in empty space, mix
+  4. Rice and salt, high heat, sesame oil finish
+- Tip: High heat start to finish or it tastes greasy
 
-### 25. Salmon seaweed rice bowl
-- 시간: 약 15분
-- 재료 (1인분): salmon fillet (목표 단백질에 맞춰 그램수 조정), 채소 150g (cucumber, seaweed, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 연어는 굽거나 생으로 올리고 간장·참기름 소스를 뿌린다.
+## 29. Spicy pollock stew with rice
+- Source: [Dongtae stew (10000recipe-based summary)](https://mwomeokji.net/dish/kr_dongtae.html)
+- Sauce (source ratio): 360g pollock, 800ml water: 1 tbsp doenjang, 1 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp garlic, ginger, 1 tsp soup soy, 2 pinches salt, 120g radish, 120g tofu
+- Steps:
+  1. Clean pollock, remove black membrane
+  2. Dissolve doenjang and gochujang, boil radish 5 minutes
+  3. Pollock in at full boil, medium 6 minutes
+  4. Garlic, ginger, gochugaru, onion 3 min, tofu, spring onion, chilli 1 min
+- Tip: Do not stir the fish - spoon broth over it
 
-### 26. Tuna kimchi stew with rice
-- 시간: 약 20분
-- 재료 (1인분): canned tuna (drained) (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, onion, spring onions, tofu), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 350ml, 김칫국물 2큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 설탕 0.5작은술(신맛 조절)
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 참치캔 기름으로 김치를 먼저 볶는 게 핵심이다. 참치 살은 마지막에 넣고 젓지 않는다.
+## 30. Tuna mayo rice bowl (light)
+- Source: [10000recipe - tuna mayo rice bowl](http://www.10000recipe.com/recipe/6900955)
+- Sauce (source ratio): 1 serving: tuna 100g with 3 spoons mayo, 1 spoon minced onion, salt, pepper. Onion sauce: 2 spoons soy, 2 spoons oligosaccharide, 2 spoons mirin. 2 eggs scrambled
+- Steps:
+  1. Mix drained tuna with tuna seasoning
+  2. Scramble eggs
+  3. Fry sliced onion until clear, add onion sauce
+  4. Rice, egg, onion, tuna, mayo and chives on top
+- Tip: Soy, syrup, mirin equal parts under the onion
 
-### 27. Spicy squid stir-fry
-- 시간: 약 20분
-- 재료 (1인분): squid (목표 단백질에 맞춰 그램수 조정), 채소 150g (cabbage, onion, carrot, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1큰술, 고춧가루 1큰술, 진간장 1큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 고춧가루를 고추장보다 많이 써야 텁텁하지 않다. 오징어는 센 불에 짧게 볶아야 질기지 않다.
+## 31. Tofu kimchi plate with rice
+- Source: [Baek Jong-won tofu kimchi (YouTube)](https://www.youtube.com/embed/5eQ1rf642QI)
+- Sauce (source ratio): 300g tofu, 160g pork belly, 200g kimchi: 0.5 tbsp sugar, 3 tbsp soy sauce, 1.5 tbsp coarse gochugaru, 1 tbsp garlic, 2 tbsp sesame oil, 0.5 tbsp sesame, 0.5 cup water
+- Steps:
+  1. Grill pork with sugar until golden
+  2. Add water, gochugaru, garlic, soy, boil, add kimchi and fry
+  3. Onion, carrot briefly, chilli and spring onion, heat off
+  4. Blanch tofu whole in sesame-oil water, slice, serve alongside
+- Tip: Salty kimchi? Start with 2 tbsp soy only
 
-### 28. Prawn fried rice
-- 시간: 약 15분
-- 재료 (1인분): prawns (목표 단백질에 맞춰 그램수 조정), 채소 150g (peas, carrot, spring onions, egg), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 0.5큰술, 고춧가루 0.5큰술, 설탕 0.5작은술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 김치와 채소를 잘게 썬다.
-2. 파기름을 내고 주재료와 김치를 볶아 수분을 날린다.
-3. 찬밥을 넣고 양념과 함께 볶는다.
-4. 참기름과 김가루, 계란으로 마무리한다.
-- 요령: 파기름을 먼저 내고 계란은 따로 스크램블해 마지막에 합친다. 간장은 팬 빈 곳에 부어 살짝 태우듯 볶는다.
+## 32. Braised tofu rice plate (dubu-jorim)
+- Source: [Baek Jong-won braised tofu (YouTube, 5.46M views)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): 290g tofu: 1 tbsp salted shrimp, 2 tbsp coarse gochugaru, 2 tbsp soy sauce, 0.33 tbsp sugar, 0.5 tbsp garlic, 1 cup water, 1 tbsp perilla oil
+- Steps:
+  1. Slice tofu 1cm, lay flat in pan
+  2. Water to half-cover tofu
+  3. Shrimp, gochugaru, soy, sugar, garlic, spring onion, chilli, reduce
+  4. When half reduced, perilla oil, finish glossy
+- Tip: Bland? More salted shrimp, not soy
 
-### 29. Spicy pollock stew with rice
-- 시간: 약 25분
-- 재료 (1인분): pollock fillet (목표 단백질에 맞춰 그램수 조정), 채소 150g (radish, courgette, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 450ml, 고춧가루 1큰술, 국간장 1큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 재료를 썰고 필요한 재료는 불려둔다.
-2. 참기름에 주재료를 볶은 뒤 물을 붓는다.
-3. 양념을 넣고 10분 끓이며 간을 본다.
-4. 대파를 넣고 밥과 낸다.
-- 요령: 무를 먼저 끓여 단맛을 내고 생선은 마지막에 넣어 부서지지 않게 한다.
+## 33. Soft tofu stew with rice (sundubu style)
+- Source: [Baek Jong-won sundubu stew (YouTube)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): 1-serving version: 2 tbsp oil, 1 tbsp sesame oil, 1 tbsp soup soy, 2 tbsp gochugaru, 1 tbsp garlic, 1 tsp sugar, 0.5 tsp salt
+- Steps:
+  1. Fry spring onion, onion, minced pork in sesame oil
+  2. Heat off, mix gochugaru for chilli oil
+  3. Water, soy, sugar, clams, boil
+  4. Soft tofu in chunks, break with spoon, egg in at boil, heat off
+- Tip: Gochugaru in residual heat so it never burns
 
-### 30. Tuna mayo rice bowl (light)
-- 시간: 약 10분
-- 재료 (1인분): canned tuna (drained) (목표 단백질에 맞춰 그램수 조정), 채소 150g (cucumber, seaweed, spring onions, egg), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 라이트 마요네즈 1큰술, 진간장 0.5큰술, 설탕 0.5작은술, 후추 약간
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 참치 기름을 꼭 빼야 속이 묽어지지 않는다. 김가루와 계란을 올린다.
+## 34. Rolled omelette rice plate (gyeran-mari)
+- Source: [Kkomssi kitchen rolled omelette (YouTube)](https://recicook.com/egg-recipes/)
+- Sauce (source ratio): 6 eggs: 1 tbsp tuna extract, 1 tbsp mirin, finely chopped chives and carrot
+- Steps:
+  1. Mix vegetables, tuna extract, mirin into eggs
+  2. Thin layer in oiled pan on low heat
+  3. Roll as edges set, re-oil, pour more, repeat
+  4. Press corners, cool, slice diagonally
+- Tip: Slice after cooling or it breaks
 
-## 두부·계란·채식
+## 35. Steamed egg rice plate (gyeran-jjim)
+- Source: [10000recipe - microwave steamed egg](http://www.10000recipe.com/recipe/6882547)
+- Sauce (source ratio): 3 eggs (2 servings): 0.66 paper cup water, 1 tbsp mirin, salt, spring onion, carrot
+- Steps:
+  1. Chop carrot and spring onion fine
+  2. Eggs, water, mirin, vegetables, salt in microwave bowl
+  3. Wrap, poke holes
+  4. Microwave 5-7 minutes
+- Tip: Holes in wrap stop it bursting
 
-### 31. Tofu kimchi plate with rice
-- 시간: 약 15분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 2큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 대파 다진 것, 참기름 0.5큰술, 깨 약간
-- 만드는 법:
-1. 재료를 준비한다.
-2. 주재료를 데치거나 굽는다.
-3. 곁들일 채소를 볶거나 무친다.
-4. 양념을 뿌려 밥과 낸다.
-- 요령: 두부는 데치거나 굽고 볶은 김치를 곁들인다. 양념간장을 뿌린다.
+## 36. Egg kimchi fried rice
+- Source: [10000recipe - Baek kimchi fried rice with egg](https://m.10000recipe.com/recipe/6876755)
+- Sauce (source ratio): 1 serving: 1 tbsp gochugaru, 1 tbsp soy sauce, 0.5 tbsp sesame oil, 2 tbsp oil. Egg: pinch salt, 0.5 tbsp mirin
+- Steps:
+  1. Spring-onion oil, fry kimchi
+  2. Gochugaru in, soy into empty pan spot to boil, mix
+  3. Cold rice in, fold through, sesame oil
+  4. Mould rice, flip into pan, egg around the edge
+- Tip: Eat while egg is still slightly soft
 
-### 32. Braised tofu rice plate (dubu-jorim)
-- 시간: 약 20분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (spring onions, onion, peppers), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 2큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 대파 다진 것, 참기름 0.5큰술, 깨 약간
-- 만드는 법:
-1. 재료를 썬다.
-2. 팬이나 냄비에 재료와 양념, 물을 한 번에 넣는다.
-3. 중불에서 졸이며 가끔 뒤집는다.
-4. 윤기가 나면 참기름을 두르고 밥과 낸다.
-- 요령: 두부를 먼저 굽지 않고 팬에 깔아 양념물과 함께 졸이는 원팬 방식이 인기 패턴이다.
+## 37. Vegetable bibimbap bowl
+- Source: [Baek Jong-won microwave bibimbap (YouTube)](https://www.tubecookbook.com/recipe/NEvFwzLsn6M)
+- Sauce (source ratio): 1 serving, 200g rice: 2 tbsp gochujang, 1 tbsp soy sauce, 1 tbsp sesame oil
+- Steps:
+  1. Slice radish, carrot, courgette, shiitake very thin
+  2. Rice in bowl, vegetables and sprouts on top, soy around, wrap, microwave 3 minutes
+  3. Fry egg meanwhile
+  4. Gochujang, sesame oil, egg on top, mix
+- Tip: Hard vegetables must be paper-thin; shiitake replaces meat flavour
 
-### 33. Soft tofu stew with rice (sundubu style)
-- 시간: 약 20분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (courgette, mushrooms, spring onions, egg), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 450ml, 고춧가루 1큰술, 국간장 1큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 기름에 대파와 고춧가루를 약불로 볶아 고추기름부터 낸다. 순두부는 큼직하게 떠 넣고 계란은 마지막.
+## 38. Vegetable japchae with rice
+- Source: [Baek Jong-won japchae (YouTube, 6.67M views)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EC%9E%A1%EC%B1%84-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): 250g glass noodles: 4 tbsp soy sauce, 2 tbsp sugar, 4 tbsp sesame oil, 0.5 tbsp garlic, 0.33 tbsp salt, 0.5 tbsp sesame, pepper
+- Steps:
+  1. Soak noodles 30 minutes cold
+  2. Fry pork, vegetables, wood ear separately, blanch spinach
+  3. Noodles with fried ingredients and garlic
+  4. Sugar, soy, salt to taste, sesame oil, pepper, sesame
+- Tip: Wood ear mushroom cannot be swapped for texture
 
-### 34. Rolled omelette rice plate (gyeran-mari)
-- 시간: 약 20분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (carrot, spring onions, spinach, kimchi), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 소금 2꼬집, 참치액 또는 쯔유 0.5큰술
-- 만드는 법:
-1. 계란을 풀고 채소를 잘게 썬다.
-2. 약불 팬에 기름을 두르고 계란물을 붓는다.
-3. 덜 익었을 때 말거나 뚜껑을 덮어 익힌다.
-4. 밥과 김치를 곁들여 낸다.
-- 요령: 약불을 유지하고 계란물이 덜 익었을 때 말기 시작해야 층이 붙는다.
+## 39. Spicy rice cakes with egg (tteokbokki style)
+- Source: [Baek Jong-won tteokbokki (YouTube, 14.5M views)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EB%96%A1%EB%B3%B6%EC%9D%98-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): 1L water, 800g rice cakes, 3 boiled eggs: 0.33 cup gochujang, 0.33 cup soy sauce, 0.33 cup fine gochugaru, 0.33 cup coarse gochugaru, 0.33 cup sugar
+- Steps:
+  1. Cut spring onion, cabbage, fish cake
+  2. Water, soy, sugar, gochujang, gochugaru, spring onion, cabbage all in, boil
+  3. Rice cakes, fish cake, boiled eggs in
+  4. Boil until sauce thickens
+- Tip: Half rice cakes, half wheat cakes for both textures
 
-### 35. Steamed egg rice plate (gyeran-jjim)
-- 시간: 약 15분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (spring onions, kimchi, spinach), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 소금 2꼬집, 참치액 또는 쯔유 0.5큰술
-- 만드는 법:
-1. 계란을 풀고 채소를 잘게 썬다.
-2. 약불 팬에 기름을 두르고 계란물을 붓는다.
-3. 덜 익었을 때 말거나 뚜껑을 덮어 익힌다.
-4. 밥과 김치를 곁들여 낸다.
-- 요령: 물을 섞어 약불에서 천천히 익히면 부드럽다. 양념간장을 곁들인다.
+## 40. Bean sprout soup rice bowl (kongnamul-gukbap)
+- Source: [10000recipe - bean sprout soup rice](https://www.10000recipe.com/recipe/6956084)
+- Sauce (source ratio): 1 serving: 1 tbsp salted shrimp, 0.5 tbsp garlic, 1 hot chilli. Stock: 5 kelp, 8 anchovies, 1 dried pollock head, 1 bag sprouts, 1 bowl rice
+- Steps:
+  1. Boil kelp, anchovy, pollock stock, skim
+  2. Garlic, chilli, salted shrimp to season
+  3. Sprouts in, lid on, boil
+  4. Rice in bowl, sprouts on top, stock over, kimchi garnish
+- Tip: Kimchi goes on later, so broth can be mild
 
-### 36. Egg kimchi fried rice
-- 시간: 약 15분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, spring onions, peas), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 0.5큰술, 고춧가루 0.5큰술, 설탕 0.5작은술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 김치와 채소를 잘게 썬다.
-2. 파기름을 내고 주재료와 김치를 볶아 수분을 날린다.
-3. 찬밥을 넣고 양념과 함께 볶는다.
-4. 참기름과 김가루, 계란으로 마무리한다.
-- 요령: 김치를 충분히 볶고 찬밥을 넣는다. 계란프라이로 마무리한다.
+## 41. Soybean paste stew with rice (doenjang-jjigae)
+- Source: [10000recipe - doenjang stew (Mangaebaekgwa)](https://www.10000recipe.com/recipe/6977004)
+- Sauce (source ratio): 2 servings: 2 tbsp doenjang, 1 tbsp garlic, 1 tbsp gochugaru, 800ml anchovy-kelp-dried shrimp stock
+- Steps:
+  1. Make stock, remove kelp at 10 minutes
+  2. Strain doenjang through sieve into stock
+  3. Potato first, then courgette, onion, mushroom
+  4. Garlic, gochugaru, spring onion, chilli, tofu, one boil
+- Tip: Sieved doenjang keeps broth clean
 
-### 37. Vegetable bibimbap bowl
-- 시간: 약 25분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (spinach, carrot, mushrooms, bean sprouts, egg), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1.5큰술, 식초 1.5큰술, 설탕 1큰술, 진간장 0.5큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 나물을 따로 볶지 않고 있는 채소를 활용한다. 양념장이 맛을 결정한다.
+## 42. Edamame seaweed rice bowl
+- Source: [Japanese cooking channel edamame rice (no Korean popular source found)](https://recicue.com/recipes/zBB9Zwo5kHU)
+- Sauce (source ratio): 1 tbsp sake, 1 tbsp mirin, 1 tbsp soy sauce, 1 tsp oyster sauce, 2 tsp sugar, 0.5 tsp kelp powder, 70g edamame mixed after cooking
+- Steps:
+  1. Season rice with sauce ingredients
+  2. Cook rice
+  3. Mix edamame through hot rice
+  4. Serve with seaweed flakes
+- Tip: Flagged: no Korean YouTube/10000recipe version found for this menu
 
-### 38. Vegetable japchae with rice
-- 시간: 약 30분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (spinach, carrot, onion, mushrooms, peppers), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 따로 볶지 않는 원팬이 대세다. 불린 당면에 기름을 먼저 코팅하면 불지 않고, 잎채소는 잔열로 익힌다.
+## 43. Kimchi fried rice with egg
+- Source: [Baek Jong-won kimchi fried rice (YouTube)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EA%B9%80%EC%B9%98%EB%B3%B6%EC%9D%8C%EB%B0%A5-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): 1 serving: 0.5 tbsp soy sauce, 0.33 tbsp fine gochugaru, 0.33 tbsp sugar, 3 tbsp oil, 160g aged kimchi, 1 instant rice, 1 egg
+- Steps:
+  1. Fry spring onion and sausage golden
+  2. Sugar in to caramelise, soy to cook off moisture
+  3. Kimchi on low heat, gochugaru mixed
+  4. Heat off, loosen rice with ladle, fry again, fried egg on top
+- Tip: Aged kimchi only; kimchi juice makes rice soggy
 
-### 39. Spicy rice cakes with egg (tteokbokki style)
-- 시간: 약 20분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (cabbage, spring onions, fish cake alternative tofu), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1큰술, 고춧가루 1큰술, 진간장 1큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 육수 없이 물과 양념으로 끓인다. 단맛이 생각보다 들어가야 분식집 맛이 난다. 양념을 먼저 끓인 뒤 떡을 넣는다.
+## 44. Spicy cold noodles with egg (bibim-guksu)
+- Source: [10000recipe YouTube - bibim guksu golden sauce](https://www.recipio.kr/recipes/KBpoqOwN)
+- Sauce (source ratio): 2 servings, 200g somyeon: 2 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp sugar, 1 tbsp oligosaccharide, 1 tbsp mirin, 0.5 tbsp garlic, 1 tbsp soy, 1 tbsp vinegar, 1 tbsp plum syrup, 1 tbsp sesame oil, 1 tbsp sesame
+- Steps:
+  1. Boil somyeon, add cold water each time it boils up
+  2. Rinse cold to remove starch
+  3. Mix all sauce ingredients
+  4. Toss noodles in sauce, cucumber on top
+- Tip: Cold water shocks keep noodles chewy
 
-### 40. Bean sprout soup rice bowl (kongnamul-gukbap)
-- 시간: 약 20분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (bean sprouts, spring onions, kimchi), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 재료를 썰고 필요한 재료는 불려둔다.
-2. 참기름에 주재료를 볶은 뒤 물을 붓는다.
-3. 양념을 넣고 10분 끓이며 간을 본다.
-4. 대파를 넣고 밥과 낸다.
-- 요령: 숙주는 오래 끓이지 않는다. 양념간장을 한 숟갈씩 얹어 간을 조절한다.
+## 45. Anchovy noodle soup with egg (janchi-guksu style)
+- Source: [Haru hankki janchi guksu (YouTube, 2.39M views)](https://cook.summari.net/entry/%ED%95%98%EB%A3%A8%ED%95%9C%EB%81%BC%EC%9D%98-%EC%9E%94%EC%B9%98%EA%B5%AD%EC%88%98-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
+- Sauce (source ratio): Sauce: 1 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tbsp garlic, 0.5 tbsp sesame oil, sesame, spring onion. Stock: handful anchovies, 2 kelp
+- Steps:
+  1. Stir-fry toppings separately, make egg strips
+  2. Anchovy-kelp stock, kelp out first, 15 more minutes, season
+  3. Somyeon: cold water added 3 times as it boils, off at fourth
+  4. Noodles, toppings, stock over, sauce alongside
+- Tip: Three cold-water shocks are the noodle texture
 
-### 41. Soybean paste stew with rice (doenjang-jjigae)
-- 시간: 약 25분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (courgette, potato, onion, mushrooms), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 300ml, 된장 1큰술, 쌈장 0.5큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술
-- 만드는 법:
-1. 재료를 한입 크기로 썬다.
-2. 냄비에 기름 1작은술을 두르고 주재료를 먼저 볶아 향을 낸다.
-3. 물과 양념을 넣고 10~15분 끓인다.
-4. 대파를 넣고 1분 더 끓여 밥과 낸다.
-- 요령: 된장·쌈장 2:1이 인기 패턴이다. 된장을 살짝 볶으면 구수함이 올라간다.
+## 46. Chicken noodle soup (kalguksu style)
+- Source: [10000recipe - chicken kalguksu](https://www.10000recipe.com/recipe/6893943)
+- Sauce (source ratio): 3 servings: 3 tbsp oil, 0.5 tbsp salt, 0.33 paper cup fish sauce, 1 tbsp garlic, pepper, 1 whole chicken, 9 + 6 paper cups water
+- Steps:
+  1. Fry chicken in oil with onion
+  2. When golden, water, salt, fish sauce, boil
+  3. Potato in, then more water and garlic
+  4. Rinsed kalguksu noodles in, spring onion and pepper
+- Tip: Frying chicken first makes the milky broth
 
-### 42. Edamame seaweed rice bowl
-- 시간: 약 10분 · 채식
-- 재료 (1인분): edamame (shelled) (목표 단백질에 맞춰 그램수 조정), 채소 150g (cucumber, seaweed, spring onions, carrot), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 에다마메는 데쳐서 올리고 간장·참기름 소스를 뿌린다.
+## 47. Vegetable udon with tofu
+- Source: [10000recipe - tsuyu udon](https://m.10000recipe.com/recipe/7039730)
+- Sauce (source ratio): 1 serving: 350ml water, 1 stock coin, 1 tbsp anchovy fish sauce, 4 tbsp tsuyu, 0.5 tbsp garlic, salt if needed
+- Steps:
+  1. Boil water with stock coin
+  2. Cut spring onion and crown daisy, thaw udon
+  3. Season with fish sauce and tsuyu, noodles in
+  4. Spring onion, crown daisy, gochugaru, pepper
+- Tip: Frozen udon only needs thawing before the broth
 
-## 밥·면
+## 48. Tuna rice balls with kimchi (jumeokbap)
+- Source: [Haru hankki tuna jumeokbap (YouTube)](https://www.recipio.kr/recipes/lw03D0xJ)
+- Sauce (source ratio): 1 serving: rice with 1 tbsp sesame oil, tuna can with 2 tbsp mayo and chopped hot chilli
+- Steps:
+  1. Mix sesame oil through rice
+  2. Drained tuna with mayo and chilli for filling
+  3. Flatten rice, filling in centre, wrap and shape round
+  4. Roll in crushed seaweed
+- Tip: Hot chilli cuts the mayo richness
 
-### 43. Kimchi fried rice with egg
-- 시간: 약 15분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, spring onions, peas), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 0.5큰술, 고춧가루 0.5큰술, 설탕 0.5작은술, 참기름 1작은술(마무리)
-- 만드는 법:
-1. 김치와 채소를 잘게 썬다.
-2. 파기름을 내고 주재료와 김치를 볶아 수분을 날린다.
-3. 찬밥을 넣고 양념과 함께 볶는다.
-4. 참기름과 김가루, 계란으로 마무리한다.
-- 요령: 파기름 먼저, 김치 수분 날리기, 찬밥 순서가 공통 패턴이다.
+## 49. Mushroom bulgogi-style bowl
+- Source: [10000recipe - spicy mushroom rice bowl](http://www.10000recipe.com/recipe/6862610)
+- Sauce (source ratio): 2 servings, 200g oyster mushrooms: 2 tbsp gochujang, 1 tbsp soy, 1 tbsp mirin, 0.5 tbsp sugar, 0.5 tbsp garlic, 3 tbsp water, 0.5 tbsp sesame oil and sesame to finish
+- Steps:
+  1. Tear mushrooms, cut spring onion
+  2. Mix sauce, coat mushroom and spring onion, rest briefly
+  3. Stir-fry in hot pan
+  4. Heat off, sesame oil and sesame, over rice with fried egg
+- Tip: Sesame oil off the heat keeps its aroma
 
-### 44. Spicy cold noodles with egg (bibim-guksu)
-- 시간: 약 15분 · 채식
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (cucumber, kimchi, lettuce), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 고추장 1.5큰술, 식초 1.5큰술, 설탕 1큰술, 진간장 0.5큰술, 고춧가루 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술
-- 만드는 법:
-1. 채소를 썰고 양념을 섞어둔다.
-2. 면을 삶아 찬물에 헹구거나, 국물에 면을 넣고 익힌다.
-3. 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리거나 곁들여 낸다.
-- 요령: 면은 찬물에 빨듯이 헹궈 전분을 빼고 물기를 완전히 빼야 양념이 묽어지지 않는다.
-
-### 45. Anchovy noodle soup with egg (janchi-guksu style)
-- 시간: 약 20분
-- 재료 (1인분): eggs (목표 단백질에 맞춰 그램수 조정), 채소 150g (courgette, carrot, spring onions, seaweed), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 채소를 썰고 양념을 섞어둔다.
-2. 면을 삶아 찬물에 헹구거나, 국물에 면을 넣고 익힌다.
-3. 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리거나 곁들여 낸다.
-- 요령: 채소는 오래 끓이지 않고 계란은 풀어 넣고 한 번만 저은 뒤 불을 끈다. 양념간장은 따로 낸다.
-
-### 46. Chicken noodle soup (kalguksu style)
-- 시간: 약 30분
-- 재료 (1인분): chicken breast (목표 단백질에 맞춰 그램수 조정), 채소 150g (courgette, carrot, spring onions, mushrooms), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 채소를 썰고 양념을 섞어둔다.
-2. 면을 삶아 찬물에 헹구거나, 국물에 면을 넣고 익힌다.
-3. 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리거나 곁들여 낸다.
-- 요령: 면을 헹궈 전분을 빼면 국물이 탁해지지 않는다. 감자 먼저, 애호박 나중 순서로 익힌다.
-
-### 47. Vegetable udon with tofu
-- 시간: 약 15분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (mushrooms, spring onions, spinach, carrot), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 물 550ml, 국간장 1큰술, 다진 마늘 0.5작은술, 참기름 1작은술, 소금으로 간 조절
-- 만드는 법:
-1. 채소를 썰고 양념을 섞어둔다.
-2. 면을 삶아 찬물에 헹구거나, 국물에 면을 넣고 익힌다.
-3. 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리거나 곁들여 낸다.
-- 요령: 채소와 두부를 넣고 간장으로 간한다. 면은 마지막에 넣어 퍼지지 않게 한다.
-
-### 48. Tuna rice balls with kimchi (jumeokbap)
-- 시간: 약 15분
-- 재료 (1인분): canned tuna (drained) (목표 단백질에 맞춰 그램수 조정), 채소 150g (kimchi, seaweed, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 라이트 마요네즈 1큰술, 진간장 0.5큰술, 설탕 0.5작은술, 후추 약간
-- 만드는 법:
-1. 채소를 가늘게 썰고 단백질 재료를 준비한다.
-2. 단백질 재료를 굽거나 볶는다.
-3. 밥 위에 채소와 단백질 재료를 올린다.
-4. 양념을 뿌리고 참기름으로 마무리한다.
-- 요령: 밥에 참기름·소금·깨로 밑간하고 랩으로 감싸 뭉치면 안 부서진다. 단무지를 다져 넣으면 식감이 산다.
-
-### 49. Mushroom bulgogi-style bowl
-- 시간: 약 20분 · 채식
-- 재료 (1인분): firm tofu (목표 단백질에 맞춰 그램수 조정), 채소 150g (mushrooms, onion, carrot, lettuce), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 버섯을 고기처럼 볶아 불고기 양념을 입힌다.
-
-### 50. Tempeh and greens rice plate
-- 시간: 약 15분 · 채식
-- 재료 (1인분): tempeh (목표 단백질에 맞춰 그램수 조정), 채소 150g (spinach, kimchi, spring onions), 밥 175g 안팎 (목표에 맞춰 조정)
-- 양념: 진간장 1.5큰술, 설탕 0.5큰술, 다진 마늘 0.5큰술, 참기름 1작은술(마무리), 후추 약간
-- 만드는 법:
-1. 단백질 재료를 한입 크기로 썰고 채소를 썬다.
-2. 팬을 달구고 기름 1작은술을 두른 뒤 단백질 재료를 센 불에서 볶는다.
-3. 양념을 넣고 채소를 넣어 3~4분 더 볶는다.
-4. 참기름과 대파로 마무리해 밥과 낸다.
-- 요령: 템페는 노릇하게 구운 뒤 간장 양념을 입힌다.
-
-## 참고한 인기 채널 패턴
-- 백종원 PAIK JONG WON: 만능양념장 1:1 비율, 설탕 먼저 넣기, 간장을 팬 빈자리에서 끓이기
-- 하루한끼 one meal a day, 쿡피아: 김치찌개·순두부찌개의 고추기름과 재료 순서
-- 전국집밥자랑: 계란말이·원팬 잡채의 단순화
-- 이 남자의 cook, 요리왕비룡: 오징어볶음·육개장의 고춧가루 중심 양념
+## 50. Tempeh and greens rice plate
+- Source: [Korean-style gochujang tempeh bowls (no Korean popular source found)](https://veganrecipeoftheday.com/articles/korean-style-gochujang-tempeh-bowls/)
+- Sauce (source ratio): 454g tempeh (4 servings): 3 tbsp gochujang, 2 tbsp soy sauce, 2 tbsp maple syrup, 1 tbsp rice vinegar, 1 tbsp sesame oil, garlic, ginger
+- Steps:
+  1. Simmer tempeh 10 minutes, pat dry
+  2. Mix sauce
+  3. Grill tempeh golden in oil
+  4. Low heat, sauce in, reduce 1-2 minutes to coat, over rice and vegetables
+- Tip: Gochujang sauce burns fast - low and short
