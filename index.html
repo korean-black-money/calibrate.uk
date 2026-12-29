@@ -1426,12 +1426,12 @@ function buildRecipePlan(plan, mealStyle, spice) {
   Object.keys(totals).forEach(function(k){
     shopItems.push({key:ingredientKey(k),label:k.charAt(0).toUpperCase()+k.slice(1),needG:totals[k],group:'Fresh protein'});
   });
-  shopItems.push({key:'kimchi',label:'Kimchi',needG:400,group:'Korean essentials',alt:'No kimchi? Use sauerkraut with a pinch of chilli flakes'});
+  shopItems.push({key:'kimchi',label:'Kimchi',needG:400,group:'Korean essentials'});
   shopItems.push({key:'veg',label:'Mixed vegetables (spinach, carrots, cabbage, courgette, cucumber, spring onions, onions)',needG:2100,group:'Vegetables'});
   shopItems.push({key:'spinach',label:'Spinach',needG:300,group:'Vegetables'});
   shopItems.push({key:'beansprouts',label:'Bean sprouts',needG:300,group:'Vegetables',alt:'Hard to find? Use shredded cabbage or courgette'});
-  shopItems.push({key:'gochujang',label:'Gochujang',needG:170,group:'Korean essentials',alt:'No gochujang? Sriracha plus a little honey is a rough swap'});
-  shopItems.push({key:'gochugaru',label:'Gochugaru (Korean chilli flakes)',needG:227,group:'Korean essentials',alt:'No gochugaru? Chilli flakes plus sweet paprika is closest - heat differs'});
+  shopItems.push({key:'gochujang',label:'Gochujang',needG:170,group:'Korean essentials'});
+  shopItems.push({key:'gochugaru',label:'Gochugaru (Korean chilli flakes)',needG:227,group:'Korean essentials'});
   shopItems.push({key:'soy',label:'Soy sauce',needG:250,group:'Pantry'});
   shopItems.push({key:'sesame',label:'Sesame oil',needG:250,group:'Pantry'});
   shopItems.push({key:'seaweed',label:'Seaweed',needG:100,group:'Korean essentials',alt:'Nori sushi sheets from the world-food aisle work too'});
