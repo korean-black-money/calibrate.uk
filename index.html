@@ -1380,7 +1380,7 @@ function buildRecipePlan(plan, mealStyle, spice) {
   Object.keys(totals).forEach(function(k){
     shopItems.push({key:ingredientKey(k),label:k.charAt(0).toUpperCase()+k.slice(1),needG:totals[k],group:'Fresh protein'});
   });
-  shopItems.push({key:'kimchi',label:'Kimchi',needG:700,group:'Korean essentials'});
+  shopItems.push({key:'kimchi',label:'Kimchi',needG:400,group:'Korean essentials'});
   shopItems.push({key:'veg',label:'Mixed vegetables (spinach, carrots, cabbage, courgette, cucumber, spring onions, onions)',needG:2100,group:'Vegetables'});
   shopItems.push({key:'spinach',label:'Spinach',needG:300,group:'Vegetables'});
   shopItems.push({key:'beansprouts',label:'Bean sprouts',needG:300,group:'Vegetables'});
