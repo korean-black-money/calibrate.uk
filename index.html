@@ -1558,7 +1558,7 @@ function renderRecipePlan(plan, mealStyle, spice, goal) {
       var r = m.item;
       return '<article class="meal-card"><img src="' + catImg(m.idx) + '" alt="' + escapeHtml(r.name) + '" loading="lazy">' +
         '<div class="meal-body"><div class="meal-label">' + m.label + '</div><h5>' + escapeHtml(r.name) + '</h5>' +
-        '<div class="chips"><span class="chip">Rice ' + m.riceG + 'g</span><span class="chip">' + escapeHtml(m.portionText) + '</span><span class="chip">Veg 150g</span><span class="chip">' + r.minutes + ' min</span></div>' +
+        '<div class="chips"><span class="chip fit-chip">' + (goalFit(r, m.idx) === 'lean' ? 'Good for fat loss' : goalFit(r, m.idx) === 'treat' ? 'Treat dish' : 'Balanced') + '</span><span class="chip">Rice ' + m.riceG + 'g</span><span class="chip">' + escapeHtml(m.portionText) + '</span><span class="chip">Veg 150g</span><span class="chip">' + r.minutes + ' min</span></div>' +
         '<details><summary>View recipe</summary><div class="meal-detail">' +
         '<p><strong>Ingredients:</strong> ' + m.riceG + 'g cooked rice, ' + escapeHtml(m.portionText) + ', 150g vegetables (' + escapeHtml(r.veg) + ')</p>' +
         (function(){ var s=(window.SOURCED_RECIPES||[])[m.idx]; if(!s) return '<p><strong>Sauce:</strong> ' + escapeHtml(r.sauce) + '</p>';
