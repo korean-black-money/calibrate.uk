@@ -290,6 +290,10 @@
     .recipe-card h4{margin:0 0 6px;font-size:16px}
     .recipe-card p{margin:0;color:#6b5c54;font-size:14px;line-height:1.55}
     .shopping-title{margin:20px 0 6px;font-size:17px}
+    .recipe-browse{margin-top:16px;font-size:15px}
+    .recipe-browse summary{cursor:pointer;font-weight:600}
+    .recipe-browse ul{columns:2;column-gap:28px;line-height:1.7;padding-left:20px}
+    @media (max-width:640px){.recipe-browse ul{columns:1}}
     .shopping-note{margin:0 0 10px;color:#6b5c54;font-size:14px;line-height:1.55}
     .shopping-list{margin:0;padding-left:20px;line-height:1.7;font-size:15px}
     .shopping-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
@@ -571,9 +575,10 @@
     <div class="card" id="recipeSection">
       <div class="card-header">
         <div class="card-icon">🍚</div>
-        <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions matched to your targets, with a 7-day shopping list</div></div>
+        <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions from 50 home-style recipes, matched to your targets, with a 7-day shopping list</div></div>
       </div>
       <div id="recipeGrid" class="recipe-grid"></div>
+      <details class="recipe-browse"><summary>Browse all 50 home-style recipes</summary><ul id="recipeBrowseList"></ul></details>
       <h4 class="shopping-title">7-day shopping list</h4>
       <p class="shopping-note">Real products and prices checked at H Mart and Korea Foods on 29 Dec 2026. Fresh protein and vegetables are not listed online at either store, so buy those locally. Prices and stock can change - nothing is charged here.</p>
       <ul id="shoppingList" class="shopping-list"></ul>
@@ -1147,25 +1152,59 @@ function calculatePlan(input) {
   };
 }
 
-var KOREAN_MENU = [
-  { name: 'Chicken bibimbap bowl', protein: 'chicken breast', proteinPer100: 31, veg: 'spinach, carrot, mushrooms, bean sprouts', sauce: 'gochujang, sesame oil, garlic' },
-  { name: 'Tofu kimchi stew with rice', protein: 'firm tofu', proteinPer100: 8, veg: 'kimchi, courgette, spring onions', sauce: 'gochugaru, soy sauce, garlic' },
-  { name: 'Salmon seaweed rice bowl', protein: 'salmon fillet', proteinPer100: 20, veg: 'cucumber, seaweed, spring onions', sauce: 'soy sauce, sesame oil, rice vinegar' },
-  { name: 'Lean beef bulgogi bowl', protein: 'lean beef strips', proteinPer100: 26, veg: 'onion, carrot, mushrooms, lettuce', sauce: 'soy sauce, pear or apple, garlic, sesame oil' },
-  { name: 'Egg and vegetable kimbap plate', protein: 'eggs', proteinPer100: 13, veg: 'spinach, carrot, pickled radish, seaweed', sauce: 'sesame oil, salt' },
-  { name: 'Spicy chicken and cabbage stir-fry', protein: 'chicken thigh (skinless)', proteinPer100: 26, veg: 'cabbage, onion, spring onions', sauce: 'gochujang, gochugaru, garlic, soy sauce' },
-  { name: 'Mackerel and greens rice plate', protein: 'mackerel fillet', proteinPer100: 19, veg: 'spinach, kimchi, spring onions', sauce: 'soy sauce, sesame oil, lemon' }
+/* 50 easy home-style Korean recipes. Portions scale to the user's targets. */
+var RECIPES50 = [
+  { name: "Spicy chicken stir-fry (dak-galbi style)", protein: "chicken thigh (skinless)", proteinPer100: 26, veg: "cabbage, sweet potato, spring onions", sauce: "gochujang, gochugaru, garlic, soy sauce", minutes: 25, vegetarian: false },
+  { name: "Soy garlic chicken bowl", protein: "chicken breast", proteinPer100: 31, veg: "broccoli, carrot, onion", sauce: "soy sauce, garlic, honey or sugar, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Chicken bibimbap bowl", protein: "chicken breast", proteinPer100: 31, veg: "spinach, carrot, mushrooms, bean sprouts", sauce: "gochujang, sesame oil, garlic", minutes: 25, vegetarian: false },
+  { name: "Korean chicken curry rice", protein: "chicken thigh (skinless)", proteinPer100: 26, veg: "potato, carrot, onion", sauce: "Korean curry powder, garlic", minutes: 30, vegetarian: false },
+  { name: "Braised chicken with vegetables (jjimdak style)", protein: "chicken thigh (skinless)", proteinPer100: 26, veg: "potato, carrot, onion, mushrooms", sauce: "soy sauce, garlic, sesame oil, black pepper", minutes: 35, vegetarian: false },
+  { name: "Spicy chicken stew with rice", protein: "chicken thigh (skinless)", proteinPer100: 26, veg: "potato, carrot, onion, spring onions", sauce: "gochugaru, gochujang, garlic, soy sauce", minutes: 35, vegetarian: false },
+  { name: "Chicken kimchi fried rice", protein: "chicken breast", proteinPer100: 31, veg: "kimchi, spring onions, peas", sauce: "soy sauce, sesame oil, gochugaru", minutes: 20, vegetarian: false },
+  { name: "Chicken seaweed soup with rice", protein: "chicken breast", proteinPer100: 31, veg: "seaweed, spring onions", sauce: "soy sauce, garlic, sesame oil", minutes: 25, vegetarian: false },
+  { name: "Spicy pork stir-fry (jeyuk-bokkeum)", protein: "lean pork loin", proteinPer100: 27, veg: "onion, cabbage, spring onions", sauce: "gochujang, gochugaru, garlic, soy sauce", minutes: 20, vegetarian: false },
+  { name: "Pork kimchi stew with rice", protein: "lean pork loin", proteinPer100: 27, veg: "kimchi, onion, spring onions, tofu", sauce: "gochugaru, garlic, soy sauce", minutes: 30, vegetarian: false },
+  { name: "Pork and kimchi stir-fry", protein: "lean pork loin", proteinPer100: 27, veg: "kimchi, onion, spring onions", sauce: "gochugaru, garlic, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Soy pork bulgogi bowl", protein: "lean pork loin", proteinPer100: 27, veg: "onion, carrot, mushrooms, lettuce", sauce: "soy sauce, pear or apple, garlic, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Pork soybean paste stew with rice", protein: "lean pork loin", proteinPer100: 27, veg: "courgette, potato, onion, mushrooms", sauce: "doenjang, garlic, gochugaru", minutes: 30, vegetarian: false },
+  { name: "Boiled pork slices with kimchi (suyuk plate)", protein: "pork belly", proteinPer100: 17, veg: "kimchi, lettuce, garlic, spring onions", sauce: "ssamjang or salted shrimp sauce", minutes: 40, vegetarian: false },
+  { name: "Pork and bean sprout stir-fry", protein: "lean pork loin", proteinPer100: 27, veg: "bean sprouts, onion, spring onions", sauce: "soy sauce, garlic, sesame oil, black pepper", minutes: 15, vegetarian: false },
+  { name: "Spicy pork and potato stew", protein: "lean pork loin", proteinPer100: 27, veg: "potato, onion, courgette, spring onions", sauce: "gochujang, gochugaru, garlic", minutes: 30, vegetarian: false },
+  { name: "Beef bulgogi bowl", protein: "lean beef strips", proteinPer100: 26, veg: "onion, carrot, mushrooms, lettuce", sauce: "soy sauce, pear or apple, garlic, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Beef seaweed soup with rice", protein: "lean beef strips", proteinPer100: 26, veg: "seaweed, spring onions", sauce: "soy sauce, garlic, sesame oil", minutes: 25, vegetarian: false },
+  { name: "Beef radish soup with rice", protein: "lean beef strips", proteinPer100: 26, veg: "radish, spring onions", sauce: "soy sauce, garlic, black pepper", minutes: 30, vegetarian: false },
+  { name: "Spicy beef soup with rice (yukgaejang style)", protein: "lean beef strips", proteinPer100: 26, veg: "bean sprouts, spring onions, mushrooms", sauce: "gochugaru, garlic, soy sauce, sesame oil", minutes: 35, vegetarian: false },
+  { name: "Soy braised beef plate (jangjorim style)", protein: "lean beef strips", proteinPer100: 26, veg: "eggs, peppers, spring onions", sauce: "soy sauce, garlic, sugar", minutes: 35, vegetarian: false },
+  { name: "Beef and mushroom stir-fry", protein: "lean beef strips", proteinPer100: 26, veg: "mushrooms, onion, spring onions", sauce: "soy sauce, garlic, sesame oil", minutes: 15, vegetarian: false },
+  { name: "Beef bean sprout rice bowl", protein: "lean beef strips", proteinPer100: 26, veg: "bean sprouts, spring onions, carrot", sauce: "soy sauce, garlic, sesame oil, gochugaru", minutes: 20, vegetarian: false },
+  { name: "Grilled mackerel rice plate", protein: "mackerel fillet", proteinPer100: 19, veg: "spinach, kimchi, spring onions", sauce: "soy sauce, sesame oil, lemon", minutes: 20, vegetarian: false },
+  { name: "Salmon seaweed rice bowl", protein: "salmon fillet", proteinPer100: 20, veg: "cucumber, seaweed, spring onions", sauce: "soy sauce, sesame oil, rice vinegar", minutes: 15, vegetarian: false },
+  { name: "Tuna kimchi stew with rice", protein: "canned tuna (drained)", proteinPer100: 26, veg: "kimchi, onion, spring onions, tofu", sauce: "gochugaru, garlic, soy sauce", minutes: 20, vegetarian: false },
+  { name: "Spicy squid stir-fry", protein: "squid", proteinPer100: 16, veg: "cabbage, onion, carrot, spring onions", sauce: "gochujang, gochugaru, garlic, soy sauce", minutes: 20, vegetarian: false },
+  { name: "Prawn fried rice", protein: "prawns", proteinPer100: 24, veg: "peas, carrot, spring onions, egg", sauce: "soy sauce, garlic, sesame oil", minutes: 15, vegetarian: false },
+  { name: "Spicy pollock stew with rice", protein: "pollock fillet", proteinPer100: 19, veg: "radish, courgette, spring onions", sauce: "gochugaru, garlic, soy sauce", minutes: 25, vegetarian: false },
+  { name: "Tuna mayo rice bowl (light)", protein: "canned tuna (drained)", proteinPer100: 26, veg: "cucumber, seaweed, spring onions, egg", sauce: "light mayonnaise, soy sauce, sesame oil", minutes: 10, vegetarian: false },
+  { name: "Tofu kimchi plate with rice", protein: "firm tofu", proteinPer100: 8, veg: "kimchi, spring onions", sauce: "sesame oil, gochugaru, garlic", minutes: 15, vegetarian: true },
+  { name: "Braised tofu rice plate (dubu-jorim)", protein: "firm tofu", proteinPer100: 8, veg: "spring onions, onion, peppers", sauce: "soy sauce, gochugaru, garlic, sesame oil", minutes: 20, vegetarian: true },
+  { name: "Soft tofu stew with rice (sundubu style)", protein: "firm tofu", proteinPer100: 8, veg: "courgette, mushrooms, spring onions, egg", sauce: "gochugaru, garlic, soy sauce", minutes: 20, vegetarian: true },
+  { name: "Rolled omelette rice plate (gyeran-mari)", protein: "eggs", proteinPer100: 13, veg: "carrot, spring onions, spinach, kimchi", sauce: "salt, sesame oil", minutes: 20, vegetarian: true },
+  { name: "Steamed egg rice plate (gyeran-jjim)", protein: "eggs", proteinPer100: 13, veg: "spring onions, kimchi, spinach", sauce: "salt, sesame oil, soy sauce", minutes: 15, vegetarian: true },
+  { name: "Egg kimchi fried rice", protein: "eggs", proteinPer100: 13, veg: "kimchi, spring onions, peas", sauce: "soy sauce, sesame oil, gochugaru", minutes: 15, vegetarian: true },
+  { name: "Vegetable bibimbap bowl", protein: "firm tofu", proteinPer100: 8, veg: "spinach, carrot, mushrooms, bean sprouts, egg", sauce: "gochujang, sesame oil, garlic", minutes: 25, vegetarian: true },
+  { name: "Vegetable japchae with rice", protein: "firm tofu", proteinPer100: 8, veg: "spinach, carrot, onion, mushrooms, peppers", sauce: "soy sauce, garlic, sesame oil, sugar", minutes: 30, vegetarian: true },
+  { name: "Spicy rice cakes with egg (tteokbokki style)", protein: "eggs", proteinPer100: 13, veg: "cabbage, spring onions, fish cake alternative tofu", sauce: "gochujang, gochugaru, garlic, sugar", minutes: 20, vegetarian: true },
+  { name: "Bean sprout soup rice bowl (kongnamul-gukbap)", protein: "eggs", proteinPer100: 13, veg: "bean sprouts, spring onions, kimchi", sauce: "soy sauce, garlic, gochugaru, sesame oil", minutes: 20, vegetarian: true },
+  { name: "Soybean paste stew with rice (doenjang-jjigae)", protein: "firm tofu", proteinPer100: 8, veg: "courgette, potato, onion, mushrooms", sauce: "doenjang, garlic, gochugaru", minutes: 25, vegetarian: true },
+  { name: "Edamame seaweed rice bowl", protein: "edamame (shelled)", proteinPer100: 11, veg: "cucumber, seaweed, spring onions, carrot", sauce: "soy sauce, sesame oil, rice vinegar", minutes: 10, vegetarian: true },
+  { name: "Kimchi fried rice with egg", protein: "eggs", proteinPer100: 13, veg: "kimchi, spring onions, peas", sauce: "soy sauce, sesame oil, gochugaru", minutes: 15, vegetarian: true },
+  { name: "Spicy cold noodles with egg (bibim-guksu)", protein: "eggs", proteinPer100: 13, veg: "cucumber, kimchi, lettuce", sauce: "gochujang, vinegar, sugar, sesame oil", minutes: 15, vegetarian: true },
+  { name: "Anchovy noodle soup with egg (janchi-guksu style)", protein: "eggs", proteinPer100: 13, veg: "courgette, carrot, spring onions, seaweed", sauce: "soy sauce, garlic, sesame oil", minutes: 20, vegetarian: false },
+  { name: "Chicken noodle soup (kalguksu style)", protein: "chicken breast", proteinPer100: 31, veg: "courgette, carrot, spring onions, mushrooms", sauce: "soy sauce, garlic, black pepper", minutes: 30, vegetarian: false },
+  { name: "Vegetable udon with tofu", protein: "firm tofu", proteinPer100: 8, veg: "mushrooms, spring onions, spinach, carrot", sauce: "soy sauce, garlic, sesame oil", minutes: 15, vegetarian: true },
+  { name: "Tuna rice balls with kimchi (jumeokbap)", protein: "canned tuna (drained)", proteinPer100: 26, veg: "kimchi, seaweed, spring onions", sauce: "sesame oil, soy sauce, light mayonnaise", minutes: 15, vegetarian: false },
+  { name: "Mushroom bulgogi-style bowl", protein: "firm tofu", proteinPer100: 8, veg: "mushrooms, onion, carrot, lettuce", sauce: "soy sauce, pear or apple, garlic, sesame oil", minutes: 20, vegetarian: true },
+  { name: "Tempeh and greens rice plate", protein: "tempeh", proteinPer100: 19, veg: "spinach, kimchi, spring onions", sauce: "soy sauce, sesame oil, lemon", minutes: 15, vegetarian: true }
 ];
-var VEGETARIAN_MENU = [
-  { name: 'Tofu bibimbap bowl', protein: 'firm tofu', proteinPer100: 8, veg: 'spinach, carrot, mushrooms, bean sprouts', sauce: 'gochujang, sesame oil, garlic' },
-  { name: 'Tofu kimchi stew with rice', protein: 'firm tofu', proteinPer100: 8, veg: 'kimchi, courgette, spring onions', sauce: 'gochugaru, soy sauce, garlic' },
-  { name: 'Edamame seaweed rice bowl', protein: 'edamame (shelled)', proteinPer100: 11, veg: 'cucumber, seaweed, spring onions', sauce: 'soy sauce, sesame oil, rice vinegar' },
-  { name: 'Mushroom bulgogi-style bowl', protein: 'firm tofu', proteinPer100: 8, veg: 'mushrooms, onion, carrot, lettuce', sauce: 'soy sauce, pear or apple, garlic, sesame oil' },
-  { name: 'Egg and vegetable kimbap plate', protein: 'eggs', proteinPer100: 13, veg: 'spinach, carrot, pickled radish, seaweed', sauce: 'sesame oil, salt' },
-  { name: 'Spicy tofu and cabbage stir-fry', protein: 'firm tofu', proteinPer100: 8, veg: 'cabbage, onion, spring onions', sauce: 'gochujang, gochugaru, garlic, soy sauce' },
-  { name: 'Tempeh and greens rice plate', protein: 'tempeh', proteinPer100: 19, veg: 'spinach, kimchi, spring onions', sauce: 'soy sauce, sesame oil, lemon' }
-];
-
 
 /* Real products checked 29 Dec 2026 at Korea Foods and H Mart UK.
    Fresh protein and vegetables were not listed online at either store,
@@ -1194,7 +1233,21 @@ function productLine(key, gramsNeeded, note) {
 }
 
 function buildRecipePlan(plan, mealStyle, spice) {
-  var menu = mealStyle === 'vegetarian' ? VEGETARIAN_MENU : KOREAN_MENU;
+  var pool = RECIPES50.filter(function(r) {
+    if (mealStyle === 'vegetarian') return r.vegetarian;
+    if (mealStyle === 'high_protein') return r.proteinPer100 >= 19;
+    return true;
+  });
+  var weekSeed = Math.floor(Date.now() / (7 * 24 * 3600 * 1000));
+  var shuffled = pool.slice();
+  var seed = weekSeed * 9301 + 49297;
+  for (var i = shuffled.length - 1; i > 0; i--) {
+    seed = (seed * 9301 + 49297) % 233280;
+    var j = Math.floor(seed / 233280 * (i + 1));
+    var tmp = shuffled[i]; shuffled[i] = shuffled[j]; shuffled[j] = tmp;
+  }
+  var menu = shuffled.slice(0, 7);
+  var dinners = shuffled.slice(7, 14);
   var mealProtein = plan.proteinG * 0.30;            // lunch and dinner, each
   var mealCarbs = plan.carbG * 0.35;
   var cookedRiceG = Math.round(mealCarbs * 0.75 / 0.28 / 5) * 5;  // rice provides ~75% of meal carbs
@@ -1208,14 +1261,14 @@ function buildRecipePlan(plan, mealStyle, spice) {
     return grams + 'g ' + item.protein + (capped ? ' + 100g edamame or Greek yoghurt side' : '');
   }
   var days = menu.map(function(item, i) {
-    var dinner = menu[(i + 3) % menu.length];
+    var dinner = dinners[i % dinners.length];
     return {
       day: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i],
       name: item.name + ' / ' + dinner.name,
       detail: 'Lunch: ' + cookedRiceG + 'g cooked rice · ' + portion(item) +
-              ' · 150g vegetables (' + item.veg + ') · sauce: ' + item.sauce + '. ' +
+              ' · 150g vegetables (' + item.veg + ') · sauce: ' + item.sauce + ' · about ' + item.minutes + ' min. ' +
               'Dinner: ' + cookedRiceG + 'g cooked rice · ' + portion(dinner) +
-              ' · 150g vegetables (' + dinner.veg + ') · sauce: ' + dinner.sauce + '. ' + spiceNote
+              ' · 150g vegetables (' + dinner.veg + ') · sauce: ' + dinner.sauce + ' · about ' + dinner.minutes + ' min. ' + spiceNote
     };
   });
   var dryRiceG = Math.round(cookedRiceG * 2 * 7 / 2.6 / 50) * 50;
@@ -1254,6 +1307,9 @@ function copyPlan() {
 function renderRecipePlan(plan, mealStyle, spice) {
   var recipe = buildRecipePlan(plan, mealStyle, spice);
   _lastShoppingList = recipe.shopping;
+  document.getElementById('recipeBrowseList').innerHTML = RECIPES50.map(function(r) {
+    return '<li>' + escapeHtml(r.name) + ' · ' + r.minutes + ' min</li>';
+  }).join('');
   document.getElementById('recipeGrid').innerHTML = recipe.days.map(function(d) {
     return '<div class="recipe-card"><h4>' + d.day + ' · ' + escapeHtml(d.name) + '</h4><p>' + escapeHtml(d.detail) + '</p></div>';
   }).join('');
