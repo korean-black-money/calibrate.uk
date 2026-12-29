@@ -234,14 +234,14 @@
   4. Spring onion and gochugaru, boil once more
 - Tip: Tuna can oil is not drained - it fries the kimchi
 
-## 27. Spicy squid stir-fry
-- Sauce: 4 servings, rice-spoon measures: 3 tbsp oil, 1 tbsp sugar, 1 tbsp garlic, 1 tbsp gochujang, 5 tbsp soy sauce, 3 tbsp gochugaru, sesame oil and sesame to finish
+## 27. Pork cabbage stir-fry
+- Sauce: 4 servings, 300g pork, 100g cabbage, 1 onion: 1 tbsp gochujang, 4 tbsp gochugaru, 1 tbsp soy sauce, 1 tbsp sugar, 1 tsp sesame oil, 0.5 cup water
 - Steps:
-  1. Make plenty of spring-onion oil
-  2. Squid and sugar in, short hard fry
-  3. Garlic and gochujang, then soy and gochugaru
-  4. Vegetables briefly so they stay crisp, sesame oil
-- Tip: Rice-spoon measures - measuring spoons make it saltier
+  1. Grill pork both sides in hot pan
+  2. Spring onion and 1 tbsp sugar in, fry, cheongju and water
+  3. Sauce mixed in, low heat until coated
+  4. Carrot, onion, then cabbage; paprika, broccoli, sesame oil, sesame
+- Tip: Sugar on meat first
 
 ## 28. Prawn fried rice
 - Sauce: 2 servings: 1 tbsp soy sauce, pinch of salt, 0.5 tbsp sesame oil. Prawns seasoned mirin and pepper, plenty of spring onion
@@ -655,22 +655,23 @@
   4. Black sesame, dressing over
 - Tip: Cut avocado right before serving
 
-## 74. Braised burdock root
-- Sauce: 200g burdock: 1 paper cup water, 3 tbsp soy sauce, 1 tbsp brown sugar, 1 tbsp mirin, 2 tbsp syrup, sesame
+## 74. Carrot egg stir-fry
+- Sauce: 3 eggs with pinch salt, 270g carrot: oil 2 tbsp twice, 1 tbsp garlic, 1.5 tbsp oyster sauce, pepper, mirin, sesame
 - Steps:
-  1. Slice burdock, blanch 3 minutes in vinegar water
-  2. Burdock and all seasoning in pan together, boil
-  3. When liquid reduces, sesame, finish
-- Tip: Vinegar blanch removes bitterness and browning
+  1. Eggs pushed softly in oil, set aside
+  2. Oil, spring onion, garlic, chilli, carrot fried
+  3. Oyster sauce, pepper, eggs back in
+  4. Splash of mirin, finish
+- Tip: Push eggs, do not beat them in pan
 
-## 75. Braised lotus root
-- Sauce: 520g lotus root: 4 tbsp soy sauce, 2 tbsp brown sugar, 2 tbsp mirin, 4 tbsp syrup total, 0.33 tbsp gochugaru, 1 tbsp sesame oil, 140ml water, kelp, ginger
+## 75. Broccoli steamed egg
+- Sauce: 3 eggs, 50g broccoli, 100g prawns: 1 tbsp mirin, 0.5 tbsp salt, 1 tbsp sesame oil, 200ml kelp water
 - Steps:
-  1. 5mm slices, boil 5 minutes in vinegar water, rinse cold
-  2. Coat-fry lotus, ginger, kelp in oil, 140ml water
-  3. Brown sugar, soy, mirin, first syrup, medium 10 minutes
-  4. Second syrup for shine, gochugaru, chilli, sesame oil
-- Tip: Syrup in two additions is the shine
+  1. Kelp in 200ml lukewarm water 30 minutes
+  2. Broccoli 10 seconds salted water, prawns 20 seconds same water
+  3. Eggs without foam, salt, mirin, kelp water; prawns, broccoli, egg in dish
+  4. Wrap with holes, steamer medium 20 minutes, sesame oil
+- Tip: Wrap stops lid drips ruining it
 
 ## 76. Broccoli tofu salad
 - Sauce: 0.5 tbsp soup soy on broccoli, 1 tbsp fish sauce, 2 tbsp perilla oil, 5 tbsp ground sesame, salt, pepper
@@ -681,14 +682,14 @@
   4. Crumbled tofu with fish sauce, crushed sesame, perilla oil, salt, pepper
 - Tip: Crushed sesame, not whole
 
-## 77. Hijiki tofu salad
-- Sauce: 220g hijiki, 380g tofu: 1.5 tbsp ground sesame, 1.5 tbsp sesame oil, 1 tbsp soup soy, 0.66 tbsp garlic, 0.5 tbsp fish sauce, 0.33 tbsp salt
+## 77. Spinach egg soup
+- Sauce: 2 servings, 80g spinach, 2 eggs, 800ml water: 0.5 tbsp garlic, 1 tbsp soup soy, salt, 1 tsp sesame oil, pepper
 - Steps:
-  1. Rub hijiki with salt, wash, blanch 1 minute salted water, rinse cold, drain fully
-  2. Remove tough stems, cut bite-size
-  3. Crumble tofu, squeeze in cloth
-  4. All seasoning in, toss
-- Tip: Dry both well or it goes bland
+  1. Spinach cut 4-5cm, beat eggs
+  2. Garlic in water to boil, soup soy base
+  3. Hard boil: egg around, wait 5 seconds, one big stir
+  4. Egg floats: spinach and spring onion in briefly, season
+- Tip: Do not stir egg straight away
 
 ## 78. Cabbage doenjang soup
 - Sauce: 4 servings, 4 cabbage leaves, 1L anchovy-kelp stock: 2 tbsp doenjang, 1 tbsp garlic, 1 tbsp soup soy
@@ -708,41 +709,41 @@
   4. Spring onion and chilli, 1 minute
 - Tip: Store broth and sprouts apart for crunch
 
-## 80. Dried pollock soup
-- Sauce: 2 servings, handful dried pollock, 10 cups water: 1 tbsp sesame oil, 1 tbsp soup soy, 0.5 tbsp garlic, 0.33 tsp salt, pepper
+## 80. Mushroom egg rice bowl
+- Sauce: 2 servings, 200g mushrooms, 3 eggs, 1 cup kelp stock: 1 tbsp garlic, 2 tbsp soy, 1 tbsp oyster sauce, 1 tbsp sugar, 1 tbsp mirin, 1 tsp salt, pepper, 1 tbsp sesame oil, 2 tbsp starch
 - Steps:
-  1. Soak pollock 5 minutes, squeeze, toss in sesame oil, soup soy, garlic
-  2. Fry pollock separately dry pan; radish cooks in stock meanwhile
-  3. Radish done: pollock in, egg around, skim
-  4. 3 minutes, spring onion, salt, pepper
-- Tip: Frying pollock separately keeps it firm
+  1. Egg with salt and chives ready
+  2. Garlic, onion, carrot, mushrooms fried, stock in
+  3. Soy, oyster sauce, mirin, sugar, salt, pepper, starch slurry, sesame oil
+  4. Soft scrambled egg and mushrooms over rice
+- Tip: Any UK supermarket mushrooms work
 
-## 81. Hwangtae soup
-- Sauce: 4 servings, 30g hwangtae, 180g radish, 2 eggs, 600ml water: 1 tbsp perilla oil, 1 tbsp soup soy, 1 tbsp tuna extract, 1 tbsp garlic, 1 tsp salt, pepper
+## 81. Salmon seaweed soup
+- Sauce: Dried seaweed, 1.5L water, 2 fish stock cubes, 2 tbsp soy sauce, 200g frozen salmon
 - Steps:
-  1. Rinse and cut hwangtae, prepare radish, spring onion, chilli, egg
-  2. Fry hwangtae in perilla oil, radish and soup soy to season through
-  3. Part of water first for milky broth, tuna extract, skim
-  4. Rest of water, spring onion, chilli, egg around, salt, pepper
-- Tip: Part water first makes it milky
+  1. Seaweed and 1.5L water soak 5 minutes in pot
+  2. Heat on, stock cubes and soy sauce in
+  3. Salmon 200g in, lid, 20 minutes
+  4. Cut salmon in pot with scissors, serve over rice with soup
+- Tip: Frozen salmon fillets as they are
 
-## 82. Perilla seaweed soup
-- Sauce: 1 serving: spoon of dried seaweed, half cup beef, 500ml water: 1 tbsp perilla oil, 0.5 tbsp garlic, 1 tbsp soup soy, salt, 2 tbsp perilla powder
+## 82. Tuna cabbage rice bowl
+- Sauce: 1 serving: 150g cabbage, 80g drained tuna, 1 egg, soy sauce, vinegar, allulose, sesame oil, sesame
 - Steps:
-  1. Fry beef in perilla oil medium
-  2. Seaweed in, fry together, 500ml water, hard boil
-  3. Garlic, soup soy, salt
-  4. Perilla powder stirred in
-- Tip: Soup soy for aroma, salt for actual seasoning
+  1. Shredded cabbage fried in oil
+  2. Tuna in, egg cracked in, scramble together
+  3. Soy, vinegar, allulose to season, over rice
+  4. Sesame oil and sesame
+- Tip: Drain tuna oil for clean taste
 
-## 83. Mushroom perilla soup
-- Sauce: 2 servings, mushrooms, 30g beef, 500ml stock: 1 tbsp sesame oil, 4 tbsp perilla powder, 1 tbsp soup soy, 0.5 tbsp garlic, salt
+## 83. Braised tofu with mushrooms
+- Sauce: 4 servings, tofu block, 3 shiitake, half onion, 1 cup water: 1 tbsp soy, 1 tbsp fish sauce, 2 tbsp gochugaru, 1 tbsp plum syrup, 1 tbsp mirin, 1 tbsp garlic, 0.5 tbsp sugar, pepper, sesame oil, sesame
 - Steps:
-  1. Cut mushrooms, radish, onion, beef
-  2. Garlic and spring onion in sesame oil, beef, radish, onion, soup soy
-  3. Stock in, one boil, mushrooms in
-  4. Perilla powder mixed with water, strained in, salt, one boil
-- Tip: Strained perilla powder, no lumps
+  1. Tofu thick slices patted dry, onion, shiitake, chilli sliced
+  2. Mix sauce
+  3. Onion and mushroom fried, pushed aside, tofu in, vegetables on tofu
+  4. Sauce over, 1 cup water around edge, medium, spoon broth over, low 10 minutes, sesame oil, sesame
+- Tip: Braised without frying tofu - less oil
 
 ## 84. Soft tofu egg soup
 - Sauce: 2-3 servings, 600ml water, 350g soft tofu, 3 eggs: 1 tbsp soup soy, 1 tbsp fish sauce, 0.5 tbsp garlic, 2 stock coins, pepper, sesame oil drops in egg
@@ -761,23 +762,23 @@
   4. Pepper, spring onion green, sesame oil
 - Tip: Wait before stirring or broth clouds
 
-## 86. Konjac bibim noodles
-- Sauce: 2 servings, 400g konjac noodles: 2 spoons gochujang, 1 spoon gochugaru, 0.5 spoon garlic, 1.5 spoons sugar, 2 spoons vinegar, 2 spoons soy sauce, sesame oil, sesame
+## 86. Courgette egg stir-fry
+- Sauce: 3 servings, courgette, 2 eggs, salt, garlic, oil
 - Steps:
-  1. Slice paprika, cucumber, perilla, mix sauce
-  2. Sprouts blanched 3 minutes, drained
-  3. Konjac blanched 1 minute, rinsed cold, drained
-  4. Noodles, vegetables, sprouts, boiled egg, sauce alongside
-- Tip: Short blanch and cold rinse remove konjac smell
+  1. Oil in pan, flat-sliced courgette with salt, fry
+  2. Garlic in, fry until courgette cooked
+  3. 2 eggs in, stir with spoon as they set
+  4. Plate, seeds on top if you like
+- Tip: Courgette is the UK equivalent
 
-## 87. Cold buckwheat noodles
-- Sauce: 1 serving, 100g buckwheat noodles: 90ml tsuyu, 400ml water, 0.5 spoon sugar
+## 87. Potato egg soup
+- Sauce: 4 servings, 4 potatoes, 2 eggs, rice water, 1 tbsp tuna extract, salt, pepper, spring onion
 - Steps:
-  1. Tsuyu, water, sugar mixed, freeze-chill
-  2. Grate radish, chop spring onion, wash sprouts
-  3. Noodles 4-5 minutes, rinse cold, drain
-  4. Broth over, radish, sprouts, spring onion, wasabi, seaweed
-- Tip: Nearly icy broth stays seasoned
+  1. Potatoes thick slices
+  2. Rice water with 1 tbsp tuna extract to boil
+  3. Salted egg poured carefully, never stir
+  4. Egg floats: spring onion, skim, salt, pepper
+- Tip: Tuna extract and salt only, no soup soy - broth stays clear
 
 ## 88. Kongguksu soy noodles
 - Sauce: 1 serving: 100g somyeon, 150g tofu, 1 heaped tbsp peanut butter, 2.5 tbsp sesame, 1 tbsp sugar, 0.33 tbsp salt, 300ml water
