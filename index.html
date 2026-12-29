@@ -359,6 +359,11 @@
     .shop-price{font-weight:800;color:var(--primary-dark);font-size:14px;margin-top:4px}
     .shop-link{font-size:13px;font-weight:700;color:var(--primary);text-decoration:none}
     .shop-total{margin-top:14px;background:#fdf0e6;border:1px solid #f0ddd0;border-radius:14px;padding:14px 16px;font-size:14.5px}
+
+    .shop-where{margin-top:6px}
+    .shop-where summary{cursor:pointer;font-weight:700;color:var(--primary);font-size:13.5px}
+    .shop-row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid #f5e8dc;font-size:13px;line-height:1.45}
+    .shop-row span:last-child{white-space:nowrap;font-weight:700}
   </style>
   <script type="application/ld+json">
   {
@@ -657,8 +662,7 @@
       <button type="button" class="show-more-btn" id="showAllDays" onclick="document.querySelectorAll('.day-hidden').forEach(function(e){e.classList.remove('day-hidden')});this.remove();">Show all 7 days</button>
       <details class="recipe-browse"><summary>Browse all 50 home-style recipes</summary><ul id="recipeBrowseList"></ul><p><a href="recipes.html">Full recipes with sauce ratios and steps</a></p></details>
       <h4 class="shopping-title" id="shoppingSection">7-day shopping list</h4>
-      <p class="shopping-note">Pick the shop near you. Tesco and Waitrose now stock kimchi and gochujang too, so most weeks need no Korean mart trip. Prices checked 29 Dec 2026 and can change - nothing is charged here. Tick items off as you shop.</p>
-      <div class="store-tabs" id="storeTabs"></div>
+      <p class="shopping-note">Tap Where to buy on any ingredient to see which shops stock it and a simple price. Tesco and Waitrose stock kimchi and gochujang too, so most weeks need no Korean mart trip. Prices checked 29 Dec 2026 and can change.</p>
       <div id="shoppingList"></div>
       <div class="shopping-actions">
         <button type="button" class="btn-shop" onclick="copyShoppingList()">Copy shopping list</button>
@@ -1427,7 +1431,7 @@ function renderRecipePlan(plan, mealStyle, spice) {
     return '<section class="day-card' + (di>=3?' day-hidden':'') + '"><h4>' + d.day + '</h4>' + meals + '</section>';
   }).join('');
   _shopItems = recipe.shopItems || [];
-  renderShopping(_shopStore);
+  renderShopping();
   return recipe;
 }
 
@@ -1500,34 +1504,33 @@ function ingredientKey(proteinName){
   return null;
 }
 var SHOP_EMOJI = {chicken:'🍗',pork:'🥩',beef:'🥩',salmon:'🐟',mackerel:'🐟',eggs:'🥚',tofu:'⬜',rice:'🍚',kimchi:'🥬',gochujang:'🌶️',gochugaru:'🌶️',soy:'🍶',sesame:'🫗',spinach:'🥬',beansprouts:'🌱',veg:'🥕',seaweed:'🌿',radish:'🟡',edamame:'🫛',mushrooms:'🍄',other:'🛒'};
-function renderShopping(storeKey){
-  _shopStore = storeKey;
-  var store = STORE_PRODUCTS[storeKey];
-  document.getElementById('storeTabs').innerHTML = Object.keys(STORE_PRODUCTS).map(function(k){
-    return '<button type="button" class="store-tab' + (k===storeKey?' active':'') + '" onclick="renderShopping(\'' + k + '\')">' + STORE_PRODUCTS[k].label + '</button>';
-  }).join('');
+function renderShopping(){
   var groups = {}, order = [];
   _shopItems.forEach(function(it){ if(!groups[it.group]){groups[it.group]=[];order.push(it.group);} groups[it.group].push(it); });
-  var total = 0, html = '';
+  var html = '';
   order.forEach(function(g){
     html += '<h5 class="shop-group">' + escapeHtml(g) + '</h5><div class="shop-grid">';
     groups[g].forEach(function(it){
-      var prod = it.key ? store.items[it.key] : null;
-      var packs = prod ? Math.max(1, Math.ceil(it.needG / prod.packG)) : 0;
-      var price = prod && prod.price ? prod.price * packs : 0;
-      total += price;
-      html += '<label class="shop-item"><input type="checkbox" onchange="this.closest(\'.shop-item\').classList.toggle(\'done\',this.checked)">' +
-        '<span class="shop-emoji">' + (SHOP_EMOJI[it.key]||SHOP_EMOJI.other) + '</span><span>' +
-        '<span class="shop-name">' + escapeHtml(it.label) + ' · about ' + it.needG + 'g</span>' +
-        (prod ? '<div class="shop-meta">' + escapeHtml(prod.name) + (packs>1?' × '+packs:'') + '</div>' +
-          (price ? '<div class="shop-price">£' + price.toFixed(2) + '</div>' : '<div class="shop-meta">Price in store</div>') +
-          '<a class="shop-link" href="' + prod.url + '" target="_blank" rel="noopener">View at ' + store.label + ' →</a>'
-        : '<div class="shop-meta">Not confirmed at ' + store.label + ' - try another tab above</div>') +
-        '</span></label>';
+      var rows = [];
+      Object.keys(STORE_PRODUCTS).forEach(function(k){
+        var store = STORE_PRODUCTS[k], prod = it.key ? store.items[it.key] : null;
+        if (!prod) return;
+        var packs = Math.max(1, Math.ceil(it.needG / prod.packG));
+        rows.push({store:store.label, name:prod.name, packs:packs, price:prod.price?prod.price*packs:0, url:prod.url});
+      });
+      rows.sort(function(a,b){ return (a.price||999)-(b.price||999); });
+      var best = rows.length && rows[0].price ? rows[0] : null;
+      html += '<div class="shop-item"><input type="checkbox" onchange="this.closest(\'.shop-item\').classList.toggle(\'done\',this.checked)">' +
+        '<span class="shop-emoji">' + (SHOP_EMOJI[it.key]||SHOP_EMOJI.other) + '</span><span style="flex:1">' +
+        '<span class="shop-name">' + escapeHtml(it.label) + '</span>' +
+        '<div class="shop-meta">about ' + it.needG + 'g for the week' + (best ? ' · from £' + best.price.toFixed(2) + ' at ' + best.store : '') + '</div>' +
+        (rows.length ? '<details class="shop-where"><summary>Where to buy</summary>' + rows.map(function(r){
+          return '<div class="shop-row"><span><strong>' + r.store + '</strong> · ' + escapeHtml(r.name) + (r.packs>1?' × '+r.packs:'') + '</span><span>' + (r.price?'£'+r.price.toFixed(2):'in store') + ' <a class="shop-link" href="' + r.url + '" target="_blank" rel="noopener">View →</a></span></div>';
+        }).join('') + '</details>' : '<div class="shop-meta">Any supermarket fresh section</div>') +
+        '</span></div>';
     });
     html += '</div>';
   });
-  html += '<div class="shop-total"><strong>' + store.label + ' estimated total: £' + total.toFixed(2) + '</strong> for priced items. Pantry items last several weeks, so later weeks cost less.</div>';
   document.getElementById('shoppingList').innerHTML = html;
 }
 
