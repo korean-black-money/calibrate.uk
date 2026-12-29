@@ -285,10 +285,21 @@
     .calc-summary{margin:10px auto 0;max-width:560px;color:#6b5c54;font-size:14px;line-height:1.55}
     .email-consent{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:#6b5c54;margin-top:10px;cursor:pointer}
     .email-consent input{margin-top:2px}
-    .recipe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
-    .recipe-card{border:1px solid #f0e2d8;border-radius:14px;padding:14px;background:#fffaf5}
-    .recipe-card h4{margin:0 0 6px;font-size:16px}
-    .recipe-card p{margin:0;color:#6b5c54;font-size:14px;line-height:1.55}
+    .recipe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:14px}
+    .day-card{border:1px solid #f0e2d8;border-radius:18px;padding:16px;background:#fffaf5}
+    .day-card>h4{margin:0 0 12px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#b3402a}
+    .meal-card{background:#fff;border:1px solid #f0e2d8;border-radius:16px;overflow:hidden;margin-bottom:12px}
+    .meal-card img{width:100%;height:150px;object-fit:cover;display:block}
+    .meal-body{padding:14px}
+    .meal-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7a9b76}
+    .meal-body h5{margin:4px 0 10px;font-size:17px;line-height:1.3}
+    .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+    .chip{background:#fdf0e6;color:#8a5a3b;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600}
+    .meal-card details{border-top:1px solid #f5e8dc;padding-top:10px}
+    .meal-card summary{cursor:pointer;font-weight:700;color:#b3402a;font-size:14px}
+    .meal-detail{color:#6b5c54;font-size:14px;line-height:1.6;padding-top:8px}
+    .meal-detail p{margin:0 0 8px}
+    .meal-detail ol{margin:6px 0;padding-left:20px}
     .shopping-title{margin:20px 0 6px;font-size:17px}
     .recipe-browse{margin-top:16px;font-size:15px}
     .recipe-browse summary{cursor:pointer;font-weight:600}
@@ -1260,14 +1271,19 @@ function buildRecipePlan(plan, mealStyle, spice) {
     totals[item.protein] = (totals[item.protein] || 0) + grams;
     return grams + 'g ' + item.protein + (capped ? ' + 100g edamame or Greek yoghurt side' : '');
   }
+  function meal(label, item) {
+    return { label: label, item: item, idx: RECIPES50.indexOf(item), riceG: cookedRiceG, portionText: portion(item) };
+  }
   var days = menu.map(function(item, i) {
     var dinner = dinners[i % dinners.length];
+    var lunch = meal('Lunch', item), din = meal('Dinner', dinner);
     return {
       day: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i],
       name: item.name + ' / ' + dinner.name,
-      detail: 'Lunch: ' + cookedRiceG + 'g cooked rice · ' + portion(item) +
+      meals: [lunch, din],
+      detail: 'Lunch: ' + cookedRiceG + 'g cooked rice · ' + lunch.portionText +
               ' · 150g vegetables (' + item.veg + ') · sauce: ' + item.sauce + ' · about ' + item.minutes + ' min. ' +
-              'Dinner: ' + cookedRiceG + 'g cooked rice · ' + portion(dinner) +
+              'Dinner: ' + cookedRiceG + 'g cooked rice · ' + din.portionText +
               ' · 150g vegetables (' + dinner.veg + ') · sauce: ' + dinner.sauce + ' · about ' + dinner.minutes + ' min. ' + spiceNote
     };
   });
@@ -1310,8 +1326,21 @@ function renderRecipePlan(plan, mealStyle, spice) {
   document.getElementById('recipeBrowseList').innerHTML = RECIPES50.map(function(r) {
     return '<li>' + escapeHtml(r.name) + ' · ' + r.minutes + ' min</li>';
   }).join('');
+  var catImg = function(idx){ var k=idx<8?'chicken':idx<16?'pork':idx<23?'beef':idx<30?'seafood':idx<42?'tofu':'rice'; return (window.FOOD_IMAGES||{})[k]||''; };
   document.getElementById('recipeGrid').innerHTML = recipe.days.map(function(d) {
-    return '<div class="recipe-card"><h4>' + d.day + ' · ' + escapeHtml(d.name) + '</h4><p>' + escapeHtml(d.detail) + '</p></div>';
+    var meals = d.meals.map(function(m) {
+      var r = m.item;
+      return '<article class="meal-card"><img src="' + catImg(m.idx) + '" alt="' + escapeHtml(r.name) + '" loading="lazy">' +
+        '<div class="meal-body"><div class="meal-label">' + m.label + '</div><h5>' + escapeHtml(r.name) + '</h5>' +
+        '<div class="chips"><span class="chip">Rice ' + m.riceG + 'g</span><span class="chip">' + escapeHtml(m.portionText) + '</span><span class="chip">Veg 150g</span><span class="chip">' + r.minutes + ' min</span></div>' +
+        '<details><summary>View recipe</summary><div class="meal-detail">' +
+        '<p><strong>Ingredients:</strong> ' + m.riceG + 'g cooked rice, ' + escapeHtml(m.portionText) + ', 150g vegetables (' + escapeHtml(r.veg) + ')</p>' +
+        '<p><strong>Sauce:</strong> ' + escapeHtml(r.sauce) + '</p>' +
+        '<ol><li>Prepare the protein and vegetables.</li><li>Cook the protein first, then add vegetables and sauce.</li><li>Finish with sesame oil and spring onions.</li><li>Serve with the rice.</li></ol>' +
+        '<p><a href="recipes.html#recipe-' + (m.idx+1) + '">Full recipe with sauce ratios</a></p>' +
+        '</div></details></div></article>';
+    }).join('');
+    return '<section class="day-card"><h4>' + d.day + '</h4>' + meals + '</section>';
   }).join('');
   document.getElementById('shoppingList').innerHTML = recipe.shopping.map(function(i) {
     var label = escapeHtml(i.text || i);
@@ -1911,5 +1940,6 @@ function showToast(msg) {
   setTimeout(function(){ t.classList.remove('show'); }, 3200);
 }
 </script>
+<script src="food-images.js"></script>
 </body>
 </html>

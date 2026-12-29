@@ -11,7 +11,7 @@ body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#faf7f2;
 header,main,footer{max-width:1100px;margin:0 auto;padding:24px 20px}
 h1{font-size:2rem;margin:0 0 8px} h2{margin:36px 0 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #e7ded2;border-radius:14px;padding:18px}
+.card{background:#fff;border:1px solid #e7ded2;border-radius:18px;overflow:hidden} .card img{width:100%;height:190px;object-fit:cover;display:block} .card-body{padding:16px 18px 18px} .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px} .chip{background:#fdf0e6;color:#8a5a3b;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600} .card details{border-top:1px solid #f5e8dc;padding-top:10px} .card summary{cursor:pointer;font-weight:700;color:#b3402a}
 .card h3{margin:0 0 6px;font-size:1.05rem} .meta{color:#777;margin:0 0 10px;font-size:.9rem}
 .card ol{margin:10px 0 0;padding-left:20px} .card p{margin:8px 0}
 input{width:100%;max-width:420px;padding:12px 14px;border:1px solid #ccc;border-radius:10px;font-size:1rem}
@@ -36,310 +36,562 @@ a{color:#b3402a}
 <p><input id="search" type="search" placeholder="Search recipes, e.g. kimchi, tofu, chicken"></p>
 </header>
 <main>
-<h2>Chicken</h2><div class="grid"><article class="card" data-name="spicy chicken stir-fry (dak-galbi style) chicken thigh (skinless)">
-<h3>1. Spicy chicken stir-fry (dak-galbi style)</h3>
-<p class="meta">About 25 min</p>
+<h2>Chicken</h2><div class="grid"><article class="card" id="recipe-1" data-name="spicy chicken stir-fry (dak-galbi style) chicken thigh (skinless)">
+<img data-food="chicken" src="" alt="Spicy chicken stir-fry (dak-galbi style)" loading="lazy">
+<div class="card-body">
+<h3>Spicy chicken stir-fry (dak-galbi style)</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">chicken thigh (skinless)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken thigh (skinless) (grams adjusted to your protein target), 150g vegetables (cabbage, sweet potato, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="soy garlic chicken bowl chicken breast">
-<h3>2. Soy garlic chicken bowl</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-2" data-name="soy garlic chicken bowl chicken breast">
+<img data-food="chicken" src="" alt="Soy garlic chicken bowl" loading="lazy">
+<div class="card-body">
+<h3>Soy garlic chicken bowl</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">chicken breast</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken breast (grams adjusted to your protein target), 150g vegetables (broccoli, carrot, onion), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="chicken bibimbap bowl chicken breast">
-<h3>3. Chicken bibimbap bowl</h3>
-<p class="meta">About 25 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-3" data-name="chicken bibimbap bowl chicken breast">
+<img data-food="chicken" src="" alt="Chicken bibimbap bowl" loading="lazy">
+<div class="card-body">
+<h3>Chicken bibimbap bowl</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">chicken breast</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken breast (grams adjusted to your protein target), 150g vegetables (spinach, carrot, mushrooms, bean sprouts), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp gochujang, 1.5 tbsp vinegar, 1 tbsp sugar, 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article><article class="card" data-name="korean chicken curry rice chicken thigh (skinless)">
-<h3>4. Korean chicken curry rice</h3>
-<p class="meta">About 30 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-4" data-name="korean chicken curry rice chicken thigh (skinless)">
+<img data-food="chicken" src="" alt="Korean chicken curry rice" loading="lazy">
+<div class="card-body">
+<h3>Korean chicken curry rice</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">chicken thigh (skinless)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken thigh (skinless) (grams adjusted to your protein target), 150g vegetables (potato, carrot, onion), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 tbsp Korean curry powder, 250ml water, 0.5 tbsp minced garlic</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="braised chicken with vegetables (jjimdak style) chicken thigh (skinless)">
-<h3>5. Braised chicken with vegetables (jjimdak style)</h3>
-<p class="meta">About 35 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-5" data-name="braised chicken with vegetables (jjimdak style) chicken thigh (skinless)">
+<img data-food="chicken" src="" alt="Braised chicken with vegetables (jjimdak style)" loading="lazy">
+<div class="card-body">
+<h3>Braised chicken with vegetables (jjimdak style)</h3>
+<div class="chips"><span class="chip">35 min</span><span class="chip">chicken thigh (skinless)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken thigh (skinless) (grams adjusted to your protein target), 150g vegetables (potato, carrot, onion, mushrooms), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 tbsp soy sauce, 6 tbsp water, 1 tbsp sugar, 1 tbsp mirin, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Put the ingredients, sauce and water in a pan all at once.</li><li>Simmer over medium heat, turning occasionally.</li><li>When glossy, drizzle with sesame oil and serve with rice.</li></ol>
-</article><article class="card" data-name="spicy chicken stew with rice chicken thigh (skinless)">
-<h3>6. Spicy chicken stew with rice</h3>
-<p class="meta">About 35 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-6" data-name="spicy chicken stew with rice chicken thigh (skinless)">
+<img data-food="chicken" src="" alt="Spicy chicken stew with rice" loading="lazy">
+<div class="card-body">
+<h3>Spicy chicken stew with rice</h3>
+<div class="chips"><span class="chip">35 min</span><span class="chip">chicken thigh (skinless)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken thigh (skinless) (grams adjusted to your protein target), 150g vegetables (potato, carrot, onion, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochugaru, 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="chicken kimchi fried rice chicken breast">
-<h3>7. Chicken kimchi fried rice</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-7" data-name="chicken kimchi fried rice chicken breast">
+<img data-food="chicken" src="" alt="Chicken kimchi fried rice" loading="lazy">
+<div class="card-body">
+<h3>Chicken kimchi fried rice</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">chicken breast</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken breast (grams adjusted to your protein target), 150g vegetables (kimchi, spring onions, peas), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tsp sugar, 1 tsp sesame oil to finish</p>
 <ol><li>Chop the kimchi and vegetables finely.</li><li>Make spring-onion oil, then fry the main ingredients and kimchi until the moisture cooks off.</li><li>Add cold cooked rice and the seasoning and stir-fry.</li><li>Finish with sesame oil, seaweed flakes and egg.</li></ol>
-</article><article class="card" data-name="chicken seaweed soup with rice chicken breast">
-<h3>8. Chicken seaweed soup with rice</h3>
-<p class="meta">About 25 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-8" data-name="chicken seaweed soup with rice chicken breast">
+<img data-food="chicken" src="" alt="Chicken seaweed soup with rice" loading="lazy">
+<div class="card-body">
+<h3>Chicken seaweed soup with rice</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">chicken breast</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken breast (grams adjusted to your protein target), 150g vegetables (seaweed, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and soak anything dried.</li><li>Fry the main ingredients in sesame oil, then add the water.</li><li>Add the seasoning and simmer about 10 minutes, tasting as you go.</li><li>Add spring onions and serve with rice.</li></ol>
-</article></div><h2>Pork</h2><div class="grid"><article class="card" data-name="spicy pork stir-fry (jeyuk-bokkeum) lean pork loin">
-<h3>9. Spicy pork stir-fry (jeyuk-bokkeum)</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article></div><h2>Pork</h2><div class="grid"><article class="card" id="recipe-9" data-name="spicy pork stir-fry (jeyuk-bokkeum) lean pork loin">
+<img data-food="pork" src="" alt="Spicy pork stir-fry (jeyuk-bokkeum)" loading="lazy">
+<div class="card-body">
+<h3>Spicy pork stir-fry (jeyuk-bokkeum)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (onion, cabbage, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="pork kimchi stew with rice lean pork loin">
-<h3>10. Pork kimchi stew with rice</h3>
-<p class="meta">About 30 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-10" data-name="pork kimchi stew with rice lean pork loin">
+<img data-food="pork" src="" alt="Pork kimchi stew with rice" loading="lazy">
+<div class="card-body">
+<h3>Pork kimchi stew with rice</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (kimchi, onion, spring onions, tofu), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 350ml water, 2 tbsp kimchi juice, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, 0.5 tsp sugar</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="pork and kimchi stir-fry lean pork loin">
-<h3>11. Pork and kimchi stir-fry</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-11" data-name="pork and kimchi stir-fry lean pork loin">
+<img data-food="pork" src="" alt="Pork and kimchi stir-fry" loading="lazy">
+<div class="card-body">
+<h3>Pork and kimchi stir-fry</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (kimchi, onion, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochugaru, 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="soy pork bulgogi bowl lean pork loin">
-<h3>12. Soy pork bulgogi bowl</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-12" data-name="soy pork bulgogi bowl lean pork loin">
+<img data-food="pork" src="" alt="Soy pork bulgogi bowl" loading="lazy">
+<div class="card-body">
+<h3>Soy pork bulgogi bowl</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (onion, carrot, mushrooms, lettuce), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="pork soybean paste stew with rice lean pork loin">
-<h3>13. Pork soybean paste stew with rice</h3>
-<p class="meta">About 30 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-13" data-name="pork soybean paste stew with rice lean pork loin">
+<img data-food="pork" src="" alt="Pork soybean paste stew with rice" loading="lazy">
+<div class="card-body">
+<h3>Pork soybean paste stew with rice</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (courgette, potato, onion, mushrooms), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 300ml water, 1 tbsp doenjang, 0.5 tbsp ssamjang, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="boiled pork slices with kimchi (suyuk plate) pork belly">
-<h3>14. Boiled pork slices with kimchi (suyuk plate)</h3>
-<p class="meta">About 40 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-14" data-name="boiled pork slices with kimchi (suyuk plate) pork belly">
+<img data-food="pork" src="" alt="Boiled pork slices with kimchi (suyuk plate)" loading="lazy">
+<div class="card-body">
+<h3>Boiled pork slices with kimchi (suyuk plate)</h3>
+<div class="chips"><span class="chip">40 min</span><span class="chip">pork belly</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> pork belly (grams adjusted to your protein target), 150g vegetables (kimchi, lettuce, garlic, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> a pinch of salt, 1 tsp mirin, a squeeze of lemon</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Put the ingredients, sauce and water in a pan all at once.</li><li>Simmer over medium heat, turning occasionally.</li><li>When glossy, drizzle with sesame oil and serve with rice.</li></ol>
-</article><article class="card" data-name="pork and bean sprout stir-fry lean pork loin">
-<h3>15. Pork and bean sprout stir-fry</h3>
-<p class="meta">About 15 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-15" data-name="pork and bean sprout stir-fry lean pork loin">
+<img data-food="pork" src="" alt="Pork and bean sprout stir-fry" loading="lazy">
+<div class="card-body">
+<h3>Pork and bean sprout stir-fry</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (bean sprouts, onion, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="spicy pork and potato stew lean pork loin">
-<h3>16. Spicy pork and potato stew</h3>
-<p class="meta">About 30 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-16" data-name="spicy pork and potato stew lean pork loin">
+<img data-food="pork" src="" alt="Spicy pork and potato stew" loading="lazy">
+<div class="card-body">
+<h3>Spicy pork and potato stew</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">lean pork loin</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean pork loin (grams adjusted to your protein target), 150g vegetables (potato, onion, courgette, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochugaru, 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article></div><h2>Beef</h2><div class="grid"><article class="card" data-name="beef bulgogi bowl lean beef strips">
-<h3>17. Beef bulgogi bowl</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article></div><h2>Beef</h2><div class="grid"><article class="card" id="recipe-17" data-name="beef bulgogi bowl lean beef strips">
+<img data-food="beef" src="" alt="Beef bulgogi bowl" loading="lazy">
+<div class="card-body">
+<h3>Beef bulgogi bowl</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (onion, carrot, mushrooms, lettuce), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="beef seaweed soup with rice lean beef strips">
-<h3>18. Beef seaweed soup with rice</h3>
-<p class="meta">About 25 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-18" data-name="beef seaweed soup with rice lean beef strips">
+<img data-food="beef" src="" alt="Beef seaweed soup with rice" loading="lazy">
+<div class="card-body">
+<h3>Beef seaweed soup with rice</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (seaweed, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and soak anything dried.</li><li>Fry the main ingredients in sesame oil, then add the water.</li><li>Add the seasoning and simmer about 10 minutes, tasting as you go.</li><li>Add spring onions and serve with rice.</li></ol>
-</article><article class="card" data-name="beef radish soup with rice lean beef strips">
-<h3>19. Beef radish soup with rice</h3>
-<p class="meta">About 30 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-19" data-name="beef radish soup with rice lean beef strips">
+<img data-food="beef" src="" alt="Beef radish soup with rice" loading="lazy">
+<div class="card-body">
+<h3>Beef radish soup with rice</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (radish, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and soak anything dried.</li><li>Fry the main ingredients in sesame oil, then add the water.</li><li>Add the seasoning and simmer about 10 minutes, tasting as you go.</li><li>Add spring onions and serve with rice.</li></ol>
-</article><article class="card" data-name="spicy beef soup with rice (yukgaejang style) lean beef strips">
-<h3>20. Spicy beef soup with rice (yukgaejang style)</h3>
-<p class="meta">About 35 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-20" data-name="spicy beef soup with rice (yukgaejang style) lean beef strips">
+<img data-food="beef" src="" alt="Spicy beef soup with rice (yukgaejang style)" loading="lazy">
+<div class="card-body">
+<h3>Spicy beef soup with rice (yukgaejang style)</h3>
+<div class="chips"><span class="chip">35 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (bean sprouts, spring onions, mushrooms), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 450ml water, 1 tbsp gochugaru, 1 tbsp soup soy sauce, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Prepare the vegetables and soak anything dried.</li><li>Fry the main ingredients in sesame oil, then add the water.</li><li>Add the seasoning and simmer about 10 minutes, tasting as you go.</li><li>Add spring onions and serve with rice.</li></ol>
-</article><article class="card" data-name="soy braised beef plate (jangjorim style) lean beef strips">
-<h3>21. Soy braised beef plate (jangjorim style)</h3>
-<p class="meta">About 35 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-21" data-name="soy braised beef plate (jangjorim style) lean beef strips">
+<img data-food="beef" src="" alt="Soy braised beef plate (jangjorim style)" loading="lazy">
+<div class="card-body">
+<h3>Soy braised beef plate (jangjorim style)</h3>
+<div class="chips"><span class="chip">35 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (eggs, peppers, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 tbsp soy sauce, 6 tbsp water, 1 tbsp sugar, 1 tbsp mirin, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Put the ingredients, sauce and water in a pan all at once.</li><li>Simmer over medium heat, turning occasionally.</li><li>When glossy, drizzle with sesame oil and serve with rice.</li></ol>
-</article><article class="card" data-name="beef and mushroom stir-fry lean beef strips">
-<h3>22. Beef and mushroom stir-fry</h3>
-<p class="meta">About 15 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-22" data-name="beef and mushroom stir-fry lean beef strips">
+<img data-food="beef" src="" alt="Beef and mushroom stir-fry" loading="lazy">
+<div class="card-body">
+<h3>Beef and mushroom stir-fry</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (mushrooms, onion, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="beef bean sprout rice bowl lean beef strips">
-<h3>23. Beef bean sprout rice bowl</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-23" data-name="beef bean sprout rice bowl lean beef strips">
+<img data-food="beef" src="" alt="Beef bean sprout rice bowl" loading="lazy">
+<div class="card-body">
+<h3>Beef bean sprout rice bowl</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">lean beef strips</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> lean beef strips (grams adjusted to your protein target), 150g vegetables (bean sprouts, spring onions, carrot), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article></div><h2>Seafood</h2><div class="grid"><article class="card" data-name="grilled mackerel rice plate mackerel fillet">
-<h3>24. Grilled mackerel rice plate</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article></div><h2>Seafood</h2><div class="grid"><article class="card" id="recipe-24" data-name="grilled mackerel rice plate mackerel fillet">
+<img data-food="seafood" src="" alt="Grilled mackerel rice plate" loading="lazy">
+<div class="card-body">
+<h3>Grilled mackerel rice plate</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">mackerel fillet</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> mackerel fillet (grams adjusted to your protein target), 150g vegetables (spinach, kimchi, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> a pinch of salt, 1 tsp mirin, a squeeze of lemon</p>
 <ol><li>Pat the fish dry and season it.</li><li>Grill skin-side first in a pan or air fryer.</li><li>Flip once and finish cooking.</li><li>Serve with rice and vegetables.</li></ol>
-</article><article class="card" data-name="salmon seaweed rice bowl salmon fillet">
-<h3>25. Salmon seaweed rice bowl</h3>
-<p class="meta">About 15 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-25" data-name="salmon seaweed rice bowl salmon fillet">
+<img data-food="seafood" src="" alt="Salmon seaweed rice bowl" loading="lazy">
+<div class="card-body">
+<h3>Salmon seaweed rice bowl</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">salmon fillet</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> salmon fillet (grams adjusted to your protein target), 150g vegetables (cucumber, seaweed, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article><article class="card" data-name="tuna kimchi stew with rice canned tuna (drained)">
-<h3>26. Tuna kimchi stew with rice</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-26" data-name="tuna kimchi stew with rice canned tuna (drained)">
+<img data-food="seafood" src="" alt="Tuna kimchi stew with rice" loading="lazy">
+<div class="card-body">
+<h3>Tuna kimchi stew with rice</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">canned tuna (drained)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> canned tuna (drained) (grams adjusted to your protein target), 150g vegetables (kimchi, onion, spring onions, tofu), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 350ml water, 2 tbsp kimchi juice, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, 0.5 tsp sugar</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="spicy squid stir-fry squid">
-<h3>27. Spicy squid stir-fry</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-27" data-name="spicy squid stir-fry squid">
+<img data-food="seafood" src="" alt="Spicy squid stir-fry" loading="lazy">
+<div class="card-body">
+<h3>Spicy squid stir-fry</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">squid</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> squid (grams adjusted to your protein target), 150g vegetables (cabbage, onion, carrot, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="prawn fried rice prawns">
-<h3>28. Prawn fried rice</h3>
-<p class="meta">About 15 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-28" data-name="prawn fried rice prawns">
+<img data-food="seafood" src="" alt="Prawn fried rice" loading="lazy">
+<div class="card-body">
+<h3>Prawn fried rice</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">prawns</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> prawns (grams adjusted to your protein target), 150g vegetables (peas, carrot, spring onions, egg), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tsp sugar, 1 tsp sesame oil to finish</p>
 <ol><li>Chop the kimchi and vegetables finely.</li><li>Make spring-onion oil, then fry the main ingredients and kimchi until the moisture cooks off.</li><li>Add cold cooked rice and the seasoning and stir-fry.</li><li>Finish with sesame oil, seaweed flakes and egg.</li></ol>
-</article><article class="card" data-name="spicy pollock stew with rice pollock fillet">
-<h3>29. Spicy pollock stew with rice</h3>
-<p class="meta">About 25 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-29" data-name="spicy pollock stew with rice pollock fillet">
+<img data-food="seafood" src="" alt="Spicy pollock stew with rice" loading="lazy">
+<div class="card-body">
+<h3>Spicy pollock stew with rice</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">pollock fillet</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> pollock fillet (grams adjusted to your protein target), 150g vegetables (radish, courgette, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 450ml water, 1 tbsp gochugaru, 1 tbsp soup soy sauce, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Prepare the vegetables and soak anything dried.</li><li>Fry the main ingredients in sesame oil, then add the water.</li><li>Add the seasoning and simmer about 10 minutes, tasting as you go.</li><li>Add spring onions and serve with rice.</li></ol>
-</article><article class="card" data-name="tuna mayo rice bowl (light) canned tuna (drained)">
-<h3>30. Tuna mayo rice bowl (light)</h3>
-<p class="meta">About 10 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-30" data-name="tuna mayo rice bowl (light) canned tuna (drained)">
+<img data-food="seafood" src="" alt="Tuna mayo rice bowl (light)" loading="lazy">
+<div class="card-body">
+<h3>Tuna mayo rice bowl (light)</h3>
+<div class="chips"><span class="chip">10 min</span><span class="chip">canned tuna (drained)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> canned tuna (drained) (grams adjusted to your protein target), 150g vegetables (cucumber, seaweed, spring onions, egg), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp light mayonnaise, 0.5 tbsp soy sauce, 0.5 tsp sugar, black pepper</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article></div><h2>Tofu, egg & vegetarian</h2><div class="grid"><article class="card" data-name="tofu kimchi plate with rice firm tofu">
-<h3>31. Tofu kimchi plate with rice</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article></div><h2>Tofu, egg & vegetarian</h2><div class="grid"><article class="card" id="recipe-31" data-name="tofu kimchi plate with rice firm tofu">
+<img data-food="tofu" src="" alt="Tofu kimchi plate with rice" loading="lazy">
+<div class="card-body">
+<h3>Tofu kimchi plate with rice</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (kimchi, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, chopped spring onion, 0.5 tbsp sesame oil, sesame seeds</p>
 <ol><li>Prepare all the ingredients.</li><li>Blanch or grill the main ingredient.</li><li>Stir-fry or dress the vegetables to serve alongside.</li><li>Spoon over the sauce and serve with rice.</li></ol>
-</article><article class="card" data-name="braised tofu rice plate (dubu-jorim) firm tofu">
-<h3>32. Braised tofu rice plate (dubu-jorim)</h3>
-<p class="meta">About 20 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-32" data-name="braised tofu rice plate (dubu-jorim) firm tofu">
+<img data-food="tofu" src="" alt="Braised tofu rice plate (dubu-jorim)" loading="lazy">
+<div class="card-body">
+<h3>Braised tofu rice plate (dubu-jorim)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (spring onions, onion, peppers), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, chopped spring onion, 0.5 tbsp sesame oil, sesame seeds</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Put the ingredients, sauce and water in a pan all at once.</li><li>Simmer over medium heat, turning occasionally.</li><li>When glossy, drizzle with sesame oil and serve with rice.</li></ol>
-</article><article class="card" data-name="soft tofu stew with rice (sundubu style) firm tofu">
-<h3>33. Soft tofu stew with rice (sundubu style)</h3>
-<p class="meta">About 20 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-33" data-name="soft tofu stew with rice (sundubu style) firm tofu">
+<img data-food="tofu" src="" alt="Soft tofu stew with rice (sundubu style)" loading="lazy">
+<div class="card-body">
+<h3>Soft tofu stew with rice (sundubu style)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (courgette, mushrooms, spring onions, egg), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 450ml water, 1 tbsp gochugaru, 1 tbsp soup soy sauce, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="rolled omelette rice plate (gyeran-mari) eggs">
-<h3>34. Rolled omelette rice plate (gyeran-mari)</h3>
-<p class="meta">About 20 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-34" data-name="rolled omelette rice plate (gyeran-mari) eggs">
+<img data-food="tofu" src="" alt="Rolled omelette rice plate (gyeran-mari)" loading="lazy">
+<div class="card-body">
+<h3>Rolled omelette rice plate (gyeran-mari)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (carrot, spring onions, spinach, kimchi), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 pinches of salt, 0.5 tbsp tuna extract or tsuyu</p>
 <ol><li>Beat the eggs and chop the vegetables finely.</li><li>Pour the egg into an oiled pan over low heat.</li><li>Roll while still slightly runny, or cover and steam until set.</li><li>Serve with rice and kimchi.</li></ol>
-</article><article class="card" data-name="steamed egg rice plate (gyeran-jjim) eggs">
-<h3>35. Steamed egg rice plate (gyeran-jjim)</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-35" data-name="steamed egg rice plate (gyeran-jjim) eggs">
+<img data-food="tofu" src="" alt="Steamed egg rice plate (gyeran-jjim)" loading="lazy">
+<div class="card-body">
+<h3>Steamed egg rice plate (gyeran-jjim)</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (spring onions, kimchi, spinach), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 2 pinches of salt, 0.5 tbsp tuna extract or tsuyu</p>
 <ol><li>Beat the eggs and chop the vegetables finely.</li><li>Pour the egg into an oiled pan over low heat.</li><li>Roll while still slightly runny, or cover and steam until set.</li><li>Serve with rice and kimchi.</li></ol>
-</article><article class="card" data-name="egg kimchi fried rice eggs">
-<h3>36. Egg kimchi fried rice</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-36" data-name="egg kimchi fried rice eggs">
+<img data-food="tofu" src="" alt="Egg kimchi fried rice" loading="lazy">
+<div class="card-body">
+<h3>Egg kimchi fried rice</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (kimchi, spring onions, peas), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tsp sugar, 1 tsp sesame oil to finish</p>
 <ol><li>Chop the kimchi and vegetables finely.</li><li>Make spring-onion oil, then fry the main ingredients and kimchi until the moisture cooks off.</li><li>Add cold cooked rice and the seasoning and stir-fry.</li><li>Finish with sesame oil, seaweed flakes and egg.</li></ol>
-</article><article class="card" data-name="vegetable bibimbap bowl firm tofu">
-<h3>37. Vegetable bibimbap bowl</h3>
-<p class="meta">About 25 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-37" data-name="vegetable bibimbap bowl firm tofu">
+<img data-food="tofu" src="" alt="Vegetable bibimbap bowl" loading="lazy">
+<div class="card-body">
+<h3>Vegetable bibimbap bowl</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (spinach, carrot, mushrooms, bean sprouts, egg), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp gochujang, 1.5 tbsp vinegar, 1 tbsp sugar, 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article><article class="card" data-name="vegetable japchae with rice firm tofu">
-<h3>38. Vegetable japchae with rice</h3>
-<p class="meta">About 30 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-38" data-name="vegetable japchae with rice firm tofu">
+<img data-food="tofu" src="" alt="Vegetable japchae with rice" loading="lazy">
+<div class="card-body">
+<h3>Vegetable japchae with rice</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (spinach, carrot, onion, mushrooms, peppers), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="spicy rice cakes with egg (tteokbokki style) eggs">
-<h3>39. Spicy rice cakes with egg (tteokbokki style)</h3>
-<p class="meta">About 20 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-39" data-name="spicy rice cakes with egg (tteokbokki style) eggs">
+<img data-food="tofu" src="" alt="Spicy rice cakes with egg (tteokbokki style)" loading="lazy">
+<div class="card-body">
+<h3>Spicy rice cakes with egg (tteokbokki style)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (cabbage, spring onions, fish cake alternative tofu), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp gochujang, 1 tbsp gochugaru, 1 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="bean sprout soup rice bowl (kongnamul-gukbap) eggs">
-<h3>40. Bean sprout soup rice bowl (kongnamul-gukbap)</h3>
-<p class="meta">About 20 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-40" data-name="bean sprout soup rice bowl (kongnamul-gukbap) eggs">
+<img data-food="tofu" src="" alt="Bean sprout soup rice bowl (kongnamul-gukbap)" loading="lazy">
+<div class="card-body">
+<h3>Bean sprout soup rice bowl (kongnamul-gukbap)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (bean sprouts, spring onions, kimchi), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and soak anything dried.</li><li>Fry the main ingredients in sesame oil, then add the water.</li><li>Add the seasoning and simmer about 10 minutes, tasting as you go.</li><li>Add spring onions and serve with rice.</li></ol>
-</article><article class="card" data-name="soybean paste stew with rice (doenjang-jjigae) firm tofu">
-<h3>41. Soybean paste stew with rice (doenjang-jjigae)</h3>
-<p class="meta">About 25 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-41" data-name="soybean paste stew with rice (doenjang-jjigae) firm tofu">
+<img data-food="tofu" src="" alt="Soybean paste stew with rice (doenjang-jjigae)" loading="lazy">
+<div class="card-body">
+<h3>Soybean paste stew with rice (doenjang-jjigae)</h3>
+<div class="chips"><span class="chip">25 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (courgette, potato, onion, mushrooms), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 300ml water, 1 tbsp doenjang, 0.5 tbsp ssamjang, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic</p>
 <ol><li>Cut everything into bite-size pieces.</li><li>Heat 1 tsp oil in a pot and fry the main ingredients first for flavour.</li><li>Add the water and seasoning and simmer 10-15 minutes.</li><li>Add spring onions, cook 1 more minute and serve with rice.</li></ol>
-</article><article class="card" data-name="edamame seaweed rice bowl edamame (shelled)">
-<h3>42. Edamame seaweed rice bowl</h3>
-<p class="meta">About 10 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-42" data-name="edamame seaweed rice bowl edamame (shelled)">
+<img data-food="tofu" src="" alt="Edamame seaweed rice bowl" loading="lazy">
+<div class="card-body">
+<h3>Edamame seaweed rice bowl</h3>
+<div class="chips"><span class="chip">10 min</span><span class="chip">edamame (shelled)</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> edamame (shelled) (grams adjusted to your protein target), 150g vegetables (cucumber, seaweed, spring onions, carrot), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article></div><h2>Rice & noodles</h2><div class="grid"><article class="card" data-name="kimchi fried rice with egg eggs">
-<h3>43. Kimchi fried rice with egg</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article></div><h2>Rice & noodles</h2><div class="grid"><article class="card" id="recipe-43" data-name="kimchi fried rice with egg eggs">
+<img data-food="rice" src="" alt="Kimchi fried rice with egg" loading="lazy">
+<div class="card-body">
+<h3>Kimchi fried rice with egg</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (kimchi, spring onions, peas), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tsp sugar, 1 tsp sesame oil to finish</p>
 <ol><li>Chop the kimchi and vegetables finely.</li><li>Make spring-onion oil, then fry the main ingredients and kimchi until the moisture cooks off.</li><li>Add cold cooked rice and the seasoning and stir-fry.</li><li>Finish with sesame oil, seaweed flakes and egg.</li></ol>
-</article><article class="card" data-name="spicy cold noodles with egg (bibim-guksu) eggs">
-<h3>44. Spicy cold noodles with egg (bibim-guksu)</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-44" data-name="spicy cold noodles with egg (bibim-guksu) eggs">
+<img data-food="rice" src="" alt="Spicy cold noodles with egg (bibim-guksu)" loading="lazy">
+<div class="card-body">
+<h3>Spicy cold noodles with egg (bibim-guksu)</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">eggs</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (cucumber, kimchi, lettuce), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp gochujang, 1.5 tbsp vinegar, 1 tbsp sugar, 0.5 tbsp soy sauce, 0.5 tbsp gochugaru, 0.5 tbsp minced garlic, 1 tsp sesame oil</p>
 <ol><li>Prepare the vegetables and mix the sauce.</li><li>Cook the noodles and rinse in cold water, or cook them in the broth.</li><li>Top with the vegetables and protein.</li><li>Pour over or serve with the sauce.</li></ol>
-</article><article class="card" data-name="anchovy noodle soup with egg (janchi-guksu style) eggs">
-<h3>45. Anchovy noodle soup with egg (janchi-guksu style)</h3>
-<p class="meta">About 20 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-45" data-name="anchovy noodle soup with egg (janchi-guksu style) eggs">
+<img data-food="rice" src="" alt="Anchovy noodle soup with egg (janchi-guksu style)" loading="lazy">
+<div class="card-body">
+<h3>Anchovy noodle soup with egg (janchi-guksu style)</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">eggs</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> eggs (grams adjusted to your protein target), 150g vegetables (courgette, carrot, spring onions, seaweed), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and mix the sauce.</li><li>Cook the noodles and rinse in cold water, or cook them in the broth.</li><li>Top with the vegetables and protein.</li><li>Pour over or serve with the sauce.</li></ol>
-</article><article class="card" data-name="chicken noodle soup (kalguksu style) chicken breast">
-<h3>46. Chicken noodle soup (kalguksu style)</h3>
-<p class="meta">About 30 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-46" data-name="chicken noodle soup (kalguksu style) chicken breast">
+<img data-food="rice" src="" alt="Chicken noodle soup (kalguksu style)" loading="lazy">
+<div class="card-body">
+<h3>Chicken noodle soup (kalguksu style)</h3>
+<div class="chips"><span class="chip">30 min</span><span class="chip">chicken breast</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> chicken breast (grams adjusted to your protein target), 150g vegetables (courgette, carrot, spring onions, mushrooms), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and mix the sauce.</li><li>Cook the noodles and rinse in cold water, or cook them in the broth.</li><li>Top with the vegetables and protein.</li><li>Pour over or serve with the sauce.</li></ol>
-</article><article class="card" data-name="vegetable udon with tofu firm tofu">
-<h3>47. Vegetable udon with tofu</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-47" data-name="vegetable udon with tofu firm tofu">
+<img data-food="rice" src="" alt="Vegetable udon with tofu" loading="lazy">
+<div class="card-body">
+<h3>Vegetable udon with tofu</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (mushrooms, spring onions, spinach, carrot), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 550ml water, 1 tbsp soup soy sauce, 0.5 tsp minced garlic, 1 tsp sesame oil, salt to taste</p>
 <ol><li>Prepare the vegetables and mix the sauce.</li><li>Cook the noodles and rinse in cold water, or cook them in the broth.</li><li>Top with the vegetables and protein.</li><li>Pour over or serve with the sauce.</li></ol>
-</article><article class="card" data-name="tuna rice balls with kimchi (jumeokbap) canned tuna (drained)">
-<h3>48. Tuna rice balls with kimchi (jumeokbap)</h3>
-<p class="meta">About 15 min</p>
+</details>
+</div>
+</article><article class="card" id="recipe-48" data-name="tuna rice balls with kimchi (jumeokbap) canned tuna (drained)">
+<img data-food="rice" src="" alt="Tuna rice balls with kimchi (jumeokbap)" loading="lazy">
+<div class="card-body">
+<h3>Tuna rice balls with kimchi (jumeokbap)</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">canned tuna (drained)</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> canned tuna (drained) (grams adjusted to your protein target), 150g vegetables (kimchi, seaweed, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1 tbsp light mayonnaise, 0.5 tbsp soy sauce, 0.5 tsp sugar, black pepper</p>
 <ol><li>Slice the vegetables thinly and prepare the protein.</li><li>Grill or stir-fry the protein.</li><li>Arrange the vegetables and protein over rice.</li><li>Pour over the sauce and finish with sesame oil.</li></ol>
-</article><article class="card" data-name="mushroom bulgogi-style bowl firm tofu">
-<h3>49. Mushroom bulgogi-style bowl</h3>
-<p class="meta">About 20 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-49" data-name="mushroom bulgogi-style bowl firm tofu">
+<img data-food="rice" src="" alt="Mushroom bulgogi-style bowl" loading="lazy">
+<div class="card-body">
+<h3>Mushroom bulgogi-style bowl</h3>
+<div class="chips"><span class="chip">20 min</span><span class="chip">firm tofu</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> firm tofu (grams adjusted to your protein target), 150g vegetables (mushrooms, onion, carrot, lettuce), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
-</article><article class="card" data-name="tempeh and greens rice plate tempeh">
-<h3>50. Tempeh and greens rice plate</h3>
-<p class="meta">About 15 min · Vegetarian</p>
+</details>
+</div>
+</article><article class="card" id="recipe-50" data-name="tempeh and greens rice plate tempeh">
+<img data-food="rice" src="" alt="Tempeh and greens rice plate" loading="lazy">
+<div class="card-body">
+<h3>Tempeh and greens rice plate</h3>
+<div class="chips"><span class="chip">15 min</span><span class="chip">tempeh</span><span class='chip'>Vegetarian</span></div>
+<details><summary>View recipe</summary>
 <p><strong>Ingredients (1 serving):</strong> tempeh (grams adjusted to your protein target), 150g vegetables (spinach, kimchi, spring onions), cooked rice adjusted to your target</p>
 <p><strong>Sauce:</strong> 1.5 tbsp soy sauce, 0.5 tbsp sugar, 0.5 tbsp minced garlic, 1 tsp sesame oil to finish, black pepper</p>
 <ol><li>Cut the protein into bite-size pieces and prepare the vegetables.</li><li>Heat 1 tsp oil in a pan and stir-fry the protein over high heat.</li><li>Add the sauce and vegetables and stir-fry 3-4 more minutes.</li><li>Finish with sesame oil and spring onions, then serve with rice.</li></ol>
+</details>
+</div>
 </article></div>
 </main>
 <footer><p><a href="index.html">Get your personalised plan</a> · <a href="https://github.com/korean-black-money/calibrate.uk/blob/main/RECIPES.md">Recipe notes on GitHub</a></p></footer>
+<script src="food-images.js"></script>
 <script>
+document.querySelectorAll('img[data-food]').forEach(im=>{im.src=(window.FOOD_IMAGES||{})[im.dataset.food]||'';});
 const q=document.getElementById('search');
 q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.style.display=!v||c.dataset.name.includes(v)||c.textContent.toLowerCase().includes(v)?'':'none';});});
 </script>
