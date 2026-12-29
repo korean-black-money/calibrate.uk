@@ -693,15 +693,6 @@
       </div>
     </div>
 
-    <div class="card">
-      <div class="card-header">
-        <div class="card-icon">🥗</div>
-        <div><div class="card-title">Nutrition Recommendations</div><div class="card-subtitle">Foods aligned with your goal</div></div>
-      </div>
-      <div class="food-grid" id="foodGrid"></div>
-    </div>
-
-
     <div class="card" id="recipeSection">
       <div class="card-header">
         <div class="card-icon">🍚</div>
@@ -953,7 +944,7 @@ function getFoodRecs(goalValue) {
 }
 
 function renderFoodRecs(goal) {
-  document.getElementById('foodGrid').innerHTML = Object.entries(getFoodRecs(goal)).map(function(entry) {
+  var _fg=document.getElementById('foodGrid'); if(_fg) _fg.innerHTML = Object.entries(getFoodRecs(goal)).map(function(entry) {
     return '<div class="food-cat"><h4>' + entry[0] + '</h4><ul>' +
       entry[1].map(function(i){ return '<li>' + i + '</li>'; }).join('') + '</ul></div>';
   }).join('');
