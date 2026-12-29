@@ -410,15 +410,15 @@ Each recipe follows a popular YouTube or 10000recipe source. Ratios and order ar
   4. Garlic, gochugaru, spring onion, chilli, tofu, one boil
 - Tip: Sieved doenjang keeps broth clean
 
-## 42. Edamame seaweed rice bowl
-- Source: [Japanese cooking channel edamame rice (no Korean popular source found)](https://recicue.com/recipes/zBB9Zwo5kHU)
-- Sauce (source ratio): 1 tbsp sake, 1 tbsp mirin, 1 tbsp soy sauce, 1 tsp oyster sauce, 2 tsp sugar, 0.5 tsp kelp powder, 70g edamame mixed after cooking
+## 42. Soy sauce egg rice bowl
+- Source: [Baek Jong-won soy sauce egg rice (YouTube summary)](https://brave-nth.tistory.com/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EC%9A%94%EB%A6%84%EB%B9%84%EC%B1%85-%EA%B3%84%EB%9E%80%EB%B0%A5%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%88-%EC%B4%88%EA%B0%84%EB%8B%A8-%EB%A0%88%EC%8B%9C%ED%94%BC)
+- Sauce (source ratio): 1 serving: 1-2 tbsp oil, 1.5 tbsp soy sauce, 0.5 tsp sesame oil (optional)
 - Steps:
-  1. Season rice with sauce ingredients
-  2. Cook rice
-  3. Mix edamame through hot rice
-  4. Serve with seaweed flakes
-- Tip: Flagged: no Korean YouTube/10000recipe version found for this menu
+  1. Heat oil in pan until just before smoking
+  2. Fry egg, tilting pan so hot oil touches it
+  3. Heat off, pour soy sauce into hot pan to sizzle in residual heat
+  4. Egg and sizzled soy over rice, sesame oil, mix
+- Tip: Soy sauce only after heat off, or it burns
 
 ## 43. Kimchi fried rice with egg
 - Source: [Baek Jong-won kimchi fried rice (YouTube)](https://cook.summari.net/entry/%EB%B0%B1%EC%A2%86%EC%9B%90%EC%9D%98-%EA%B9%80%EC%B9%98%EB%B3%B6%EC%9D%8C%EB%B0%A5-%EB%A0%88%EC%8B%9C%ED%94%BC-%E2%80%94-%EC%9E%AC%EB%A3%8C%C2%B7%EC%96%91%EB%85%90%C2%B7%EC%88%9C%EC%84%9C)
@@ -490,12 +490,12 @@ Each recipe follows a popular YouTube or 10000recipe source. Ratios and order ar
   4. Heat off, sesame oil and sesame, over rice with fried egg
 - Tip: Sesame oil off the heat keeps its aroma
 
-## 50. Tempeh and greens rice plate
-- Source: [Korean-style gochujang tempeh bowls (no Korean popular source found)](https://veganrecipeoftheday.com/articles/korean-style-gochujang-tempeh-bowls/)
-- Sauce (source ratio): 454g tempeh (4 servings): 3 tbsp gochujang, 2 tbsp soy sauce, 2 tbsp maple syrup, 1 tbsp rice vinegar, 1 tbsp sesame oil, garlic, ginger
+## 50. Crumbled tofu rice bowl (Baek style)
+- Source: [10000recipe - Baek tofu rice bowl (97k views)](https://m.10000recipe.com/recipe/6870921)
+- Sauce (source ratio): 1 serving, half block tofu: 0.16 tbsp sugar, 1 tbsp fish sauce, 1 tbsp vinegar, 0.5 cup spring onion, dried shrimp, 1 hot chilli
 - Steps:
-  1. Simmer tempeh 10 minutes, pat dry
-  2. Mix sauce
-  3. Grill tempeh golden in oil
-  4. Low heat, sauce in, reduce 1-2 minutes to coat, over rice and vegetables
-- Tip: Gochujang sauce burns fast - low and short
+  1. Crumble tofu, chop chilli
+  2. Spring-onion oil, fry dried shrimp
+  3. Crumbled tofu in, fry until all moisture is gone
+  4. Sugar, fish sauce, chilli, vinegar last, over rice
+- Tip: Dry, fluffy tofu is the core; fish sauce plus vinegar is the flavour
