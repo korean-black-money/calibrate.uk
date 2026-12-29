@@ -332,6 +332,33 @@
     .site-nav a{color:var(--text-mid);text-decoration:none;font-weight:600;font-size:14px}
     .site-nav a:hover{color:var(--primary)}
     @media (max-width:820px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-photos{min-height:340px}.hero-photo-main{height:340px;width:82%}.hero-photo-small{height:180px}}
+
+    /* Less scrolling: sticky nav, accordions, show-more */
+    .bottom-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:60;display:flex;gap:4px;background:rgba(255,255,255,.96);border:1px solid #f0ddd0;border-radius:999px;padding:6px;box-shadow:0 14px 34px rgba(143,45,29,.20)}
+    .bottom-nav a{text-decoration:none;color:var(--text-mid);font-weight:700;font-size:13.5px;padding:9px 16px;border-radius:999px}
+    .bottom-nav a:hover,.bottom-nav a:focus{background:var(--primary);color:#fff}
+    .content-section .accordion-body{display:none}
+    .content-section.open .accordion-body{display:block}
+    .accordion-toggle{margin-left:auto;background:var(--primary-bg);border:1px solid #f0c9b8;color:var(--primary-dark);border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer;font-family:inherit}
+    .show-more-btn{display:block;margin:14px auto 4px;background:#fff;border:1.5px solid #f0c9b8;color:var(--primary-dark);border-radius:999px;padding:11px 22px;font-weight:700;cursor:pointer;font-family:inherit;font-size:14px}
+    .day-hidden{display:none}
+    body{padding-bottom:76px}
+
+    /* Shopping by store */
+    .store-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+    .store-tab{border:1.5px solid #f0c9b8;background:#fff;color:var(--primary-dark);border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;font-family:inherit;font-size:14px}
+    .store-tab.active{background:var(--primary);border-color:var(--primary);color:#fff}
+    .shop-group{margin:16px 0 8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#7a9b76}
+    .shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+    .shop-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #f0e2d8;border-radius:14px;padding:12px}
+    .shop-item input{width:20px;height:20px;margin-top:2px;accent-color:var(--primary);flex-shrink:0}
+    .shop-item.done{opacity:.45}.shop-item.done .shop-name{text-decoration:line-through}
+    .shop-emoji{width:44px;height:44px;border-radius:12px;background:#fdf0e6;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+    .shop-name{font-weight:700;font-size:14.5px;line-height:1.35}
+    .shop-meta{color:#6b5c54;font-size:13px;line-height:1.45;margin-top:2px}
+    .shop-price{font-weight:800;color:var(--primary-dark);font-size:14px;margin-top:4px}
+    .shop-link{font-size:13px;font-weight:700;color:var(--primary);text-decoration:none}
+    .shop-total{margin-top:14px;background:#fdf0e6;border:1px solid #f0ddd0;border-radius:14px;padding:14px 16px;font-size:14.5px}
   </style>
   <script type="application/ld+json">
   {
@@ -367,7 +394,7 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
 
 <nav class="nav">
   <a class="nav-brand" href="/">Calibrate</a>
@@ -627,10 +654,12 @@
         <div><div class="card-title">Your Korean Recipe Plan</div><div class="card-subtitle">Lunch &amp; dinner portions from 50 home-style recipes, matched to your targets, with a 7-day shopping list</div></div>
       </div>
       <div id="recipeGrid" class="recipe-grid"></div>
+      <button type="button" class="show-more-btn" id="showAllDays" onclick="document.querySelectorAll('.day-hidden').forEach(function(e){e.classList.remove('day-hidden')});this.remove();">Show all 7 days</button>
       <details class="recipe-browse"><summary>Browse all 50 home-style recipes</summary><ul id="recipeBrowseList"></ul><p><a href="recipes.html">Full recipes with sauce ratios and steps</a></p></details>
-      <h4 class="shopping-title">7-day shopping list</h4>
-      <p class="shopping-note">Real products and prices checked at H Mart and Korea Foods on 29 Dec 2026. Fresh protein and vegetables are not listed online at either store, so buy those locally. Prices and stock can change - nothing is charged here.</p>
-      <ul id="shoppingList" class="shopping-list"></ul>
+      <h4 class="shopping-title" id="shoppingSection">7-day shopping list</h4>
+      <p class="shopping-note">Pick the shop near you. Tesco and Waitrose now stock kimchi and gochujang too, so most weeks need no Korean mart trip. Prices checked 29 Dec 2026 and can change - nothing is charged here. Tick items off as you shop.</p>
+      <div class="store-tabs" id="storeTabs"></div>
+      <div id="shoppingList"></div>
       <div class="shopping-actions">
         <button type="button" class="btn-shop" onclick="copyShoppingList()">Copy shopping list</button>
         <button type="button" class="btn-shop secondary" onclick="copyPlan()">Copy my plan</button>
@@ -798,6 +827,7 @@
   </div>
   <div class="footer-copy">© 2026 Calibrate. This site provides general fitness and nutrition planning information for informational purposes only.</div>
 </div>
+<nav class="bottom-nav" aria-label="Quick"><a href="#calculator">Plan</a><a href="#recipeSection">Meals</a><a href="#shoppingSection">Shopping</a><a href="recipes.html">Recipes</a><a href="#top">Top</a></nav>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -1346,7 +1376,23 @@ function buildRecipePlan(plan, mealStyle, spice) {
   shopping.push(productLine('sesameOil', 320, ''));
   var pricedTotal = shopping.reduce(function(sum, i) { return sum + (i.price || 0); }, 0);
   shopping.push({ text: 'Estimated total for priced items: £' + pricedTotal.toFixed(2) + ' (prices checked 29 Dec 2026, delivery and fresh items not included)', url: '', price: 0 });
-  return { days: days, shopping: shopping, cookedRiceG: cookedRiceG };
+  var shopItems = [{key:'rice',label:'Sushi rice',needG:dryRiceG,group:'Rice & grains'}];
+  Object.keys(totals).forEach(function(k){
+    shopItems.push({key:ingredientKey(k),label:k.charAt(0).toUpperCase()+k.slice(1),needG:totals[k],group:'Fresh protein'});
+  });
+  shopItems.push({key:'kimchi',label:'Kimchi',needG:700,group:'Korean essentials'});
+  shopItems.push({key:'veg',label:'Mixed vegetables (spinach, carrots, cabbage, courgette, cucumber, spring onions, onions)',needG:2100,group:'Vegetables'});
+  shopItems.push({key:'spinach',label:'Spinach',needG:300,group:'Vegetables'});
+  shopItems.push({key:'beansprouts',label:'Bean sprouts',needG:300,group:'Vegetables'});
+  shopItems.push({key:'gochujang',label:'Gochujang',needG:170,group:'Korean essentials'});
+  shopItems.push({key:'gochugaru',label:'Gochugaru (Korean chilli flakes)',needG:227,group:'Korean essentials'});
+  shopItems.push({key:'soy',label:'Soy sauce',needG:250,group:'Pantry'});
+  shopItems.push({key:'sesame',label:'Sesame oil',needG:250,group:'Pantry'});
+  shopItems.push({key:'seaweed',label:'Seaweed',needG:100,group:'Korean essentials'});
+  shopItems.push({key:'radish',label:'Pickled radish',needG:500,group:'Korean essentials'});
+  shopItems.push({key:'edamame',label:'Edamame (protein top-ups)',needG:400,group:'Fresh protein'});
+  shopItems.push({key:'mushrooms',label:'Dried mushrooms',needG:100,group:'Pantry'});
+  return { days: days, shopping: shopping, cookedRiceG: cookedRiceG, shopItems: shopItems };
 }
 
 var _lastShoppingList = [];
@@ -1364,8 +1410,8 @@ function renderRecipePlan(plan, mealStyle, spice) {
   document.getElementById('recipeBrowseList').innerHTML = RECIPES50.map(function(r) {
     return '<li>' + escapeHtml(r.name) + ' · ' + r.minutes + ' min</li>';
   }).join('');
-  var catImg = function(idx){ var k=idx<8?'chicken':idx<16?'pork':idx<23?'beef':idx<30?'seafood':idx<42?'tofu':'rice'; return (window.FOOD_IMAGES||{})[k]||''; };
-  document.getElementById('recipeGrid').innerHTML = recipe.days.map(function(d) {
+  var catImg = function(idx){ if(window.DISH_IMAGES && window.DISH_IMAGES[idx]) return window.DISH_IMAGES[idx]; var k=idx<8?'chicken':idx<16?'pork':idx<23?'beef':idx<30?'seafood':idx<42?'tofu':'rice'; return (window.FOOD_IMAGES||{})[k]||''; };
+  document.getElementById('recipeGrid').innerHTML = recipe.days.map(function(d, di) {
     var meals = d.meals.map(function(m) {
       var r = m.item;
       return '<article class="meal-card"><img src="' + catImg(m.idx) + '" alt="' + escapeHtml(r.name) + '" loading="lazy">' +
@@ -1378,13 +1424,111 @@ function renderRecipePlan(plan, mealStyle, spice) {
         '<p><a href="recipes.html#recipe-' + (m.idx+1) + '">Full recipe with sauce ratios</a></p>' +
         '</div></details></div></article>';
     }).join('');
-    return '<section class="day-card"><h4>' + d.day + '</h4>' + meals + '</section>';
+    return '<section class="day-card' + (di>=3?' day-hidden':'') + '"><h4>' + d.day + '</h4>' + meals + '</section>';
   }).join('');
-  document.getElementById('shoppingList').innerHTML = recipe.shopping.map(function(i) {
-    var label = escapeHtml(i.text || i);
-    return '<li>' + (i.url ? '<a href="' + i.url + '" target="_blank" rel="noopener">' + label + '</a>' : label) + '</li>';
-  }).join('');
+  _shopItems = recipe.shopItems || [];
+  renderShopping(_shopStore);
   return recipe;
+}
+
+
+var STORE_PRODUCTS = {
+  tesco: { label:'Tesco', items:{
+    chicken:{name:'Tesco British Chicken Breast Fillets 650g',packG:650,price:4.95,url:'https://www.tesco.com/shop/en-GB/products/321109186'},
+    pork:{name:'Tesco Pork Loin Steaks 480g',packG:480,price:3.20,url:'https://www.tesco.com/shop/en-GB/products/321828832'},
+    beef:{name:'Tesco Beef Stir Fry Strips 357g',packG:357,price:6.40,url:'https://www.tesco.com/shop/en-GB/products/292310169'},
+    salmon:{name:'Tesco 2 Boneless Salmon Fillets 260g',packG:260,price:4.95,url:'https://www.tesco.com/shop/en-GB/products/296920944'},
+    mackerel:{name:'Tesco 2 Boneless Mackerel Fillets 160g',packG:160,price:3.50,url:'https://www.tesco.com/shop/en-GB/products/313746779'},
+    eggs:{name:'Happy Egg Free Range Eggs Large 10 Pack',packG:600,price:4.20,url:'https://www.tesco.com/shop/en-GB/products/274457564'},
+    tofu:{name:'Cauldron Extra Firm Tofu Block 200g',packG:200,price:1.75,url:'https://www.tesco.com/shop/en-GB/products/323489048'},
+    rice:{name:'Tesco Sushi Rice 500g',packG:500,price:2.25,url:'https://www.tesco.com/shop/en-GB/products/268585864'},
+    kimchi:{name:'Sun Hee Kimchi 190g',packG:190,price:2.00,url:'https://www.tesco.com/shop/en-GB/products/309163852'},
+    gochujang:{name:'Sun Hee Gochujang 170g',packG:170,price:2.25,url:'https://www.tesco.com/shop/en-GB/products/309203839'},
+    soy:{name:'Kikkoman Soy Sauce 250ml',packG:250,price:3.60,url:'https://www.tesco.com/shop/en-GB/products/254968773'},
+    sesame:{name:'Tesco Toasted Sesame Oil 250ml',packG:250,price:2.85,url:'https://www.tesco.com/shop/en-gb/products/259028703'},
+    spinach:{name:'Tesco Baby Spinach 220g',packG:220,price:1.65,url:'https://www.tesco.com/shop/en-GB/products/304401971'},
+    beansprouts:{name:'Tesco Beansprouts 300g',packG:300,price:0.85,url:'https://www.tesco.com/shop/en-GB/products/290981552'}
+  }},
+  waitrose: { label:'Waitrose', items:{
+    chicken:{name:'Waitrose Slower Reared 2 Chicken Breast Fillets 380g',packG:380,price:5.50,url:'https://www.waitrose.com/ecom/products/waitrose-slower-reared-2-chicken-breast-fillets/690849-260860-260861'},
+    salmon:{name:'Waitrose 2 Scottish Salmon Fillets 260g',packG:260,price:5.20,url:'https://www.waitrose.com/ecom/products/waitrose-2-scottish-salmon-fillets/046207-22751-22752'},
+    eggs:{name:'Essential Free Range White Eggs 6 pack',packG:360,price:1.50,url:'https://www.waitrose.com/ecom/products/essential-free-range-white-eggs/856706-653765-653766'},
+    tofu:{name:'Waitrose PlantLiving Organic Firm Tofu 300g',packG:300,price:1.95,url:'https://www.waitrose.com/ecom/products/waitrose-plantliving-organic-firm-tofu/745363-825205-825206'},
+    rice:{name:"Cooks' Ingredients Sushi Rice 500g",packG:500,price:2.60,url:'https://www.waitrose.com/ecom/products/cooks-ingredients-sushi-rice/413782-58226-58227'},
+    kimchi:{name:'Bibigo Sliced Kimchi 150g',packG:150,price:2.00,url:'https://www.waitrose.com/ecom/products/bibigo-sliced-kimchi/364406-1-2'},
+    gochujang:{name:"Cooks' Ingredients Gochujang Paste 105g",packG:105,price:2.10,url:'https://www.waitrose.com/ecom/products/cooks-ingredients-gochujang-paste/888413-457274-457275'},
+    soy:{name:'Kikkoman Soy Sauce 150ml',packG:150,price:3.25,url:'https://www.waitrose.com/ecom/products/kikkoman-soy-sauce/034687-17471-17472'},
+    spinach:{name:'Waitrose Baby Spinach 120g',packG:120,price:1.25,url:'https://www.waitrose.com/ecom/products/waitrose-baby-spinach/067520-34265-34266'}
+  }},
+  ms: { label:'M&S', items:{
+    chicken:{name:'M&S British Chicken Breast Fillets 300g',packG:300,price:0,url:'https://www.marksandspencer.com/food/chicken-breast-fillets/p/fdp60584875'},
+    salmon:{name:'M&S Two Caledonian Gold Scottish Salmon Fillets 260g',packG:260,price:0,url:'https://www.marksandspencer.com/food/products/p/fdp21105312'},
+    mackerel:{name:'M&S Mackerel Fillets 180g',packG:180,price:0,url:'https://www.marksandspencer.com/food/products/p/fdp60511004'},
+    eggs:{name:'M&S Free Range Large Eggs',packG:408,price:0,url:'https://www.marksandspencer.com/food/products/p/fdp20133231'},
+    tofu:{name:'M&S Plant Kitchen Organic Super Firm Tofu 300g',packG:300,price:0,url:'https://www.marksandspencer.com/food/products/p/fdp60157249'},
+    rice:{name:'M&S Sushi Rice 500g',packG:500,price:2.30,url:'https://www.marksandspencer.com/food/sushi-rice/p/fdp60468311'},
+    kimchi:{name:'M&S Naturally Fermented Classic Kimchi 275g',packG:275,price:4.15,url:'https://www.ocado.com/products/m-s-naturally-fermented-classic-kimchi/665925011'},
+    soy:{name:'M&S Light Soy Sauce 150ml',packG:150,price:1.35,url:'https://www.marksandspencer.com/food/products/p/fdp60468285'},
+    spinach:{name:'M&S Baby Spinach 320g',packG:320,price:2.60,url:'https://www.marksandspencer.com/food/products/p/fdp21003503'}
+  }},
+  korean: { label:'Korean mart', items:{
+    rice:{name:'Arirang Sushi Rice 1kg (Korea Foods)',packG:1000,price:2.59,url:'https://www.koreafoods.co.uk/product/arirang-sushi-rice-1kg/'},
+    kimchi:{name:'Blue Ville Kimchi 400g (Korea Foods)',packG:400,price:2.69,url:'https://www.koreafoods.co.uk/product/blue-ville-kimchi-400g/'},
+    tofu:{name:'Jongga Tofu for Stew 300g (H Mart)',packG:300,price:1.79,url:'https://hmart.co.uk/shop/ko/tofu-bean-curd-bean-sprouts/4698--300g-8801024957491.html'},
+    gochujang:{name:"O'Food Gochujang 500g (Korea Foods)",packG:500,price:3.29,url:'https://www.koreafoods.co.uk/product/ofood-gochujang-hot-pepper-paste-500g/'},
+    gochugaru:{name:'Wang Red Pepper Powder 227g (Korea Foods)',packG:227,price:3.99,url:'https://www.koreafoods.co.uk/product/wang-red-pepper-powder-coarse-pet-227g/'},
+    soy:{name:'Chung Jung One Soy Sauce 500ml (H Mart)',packG:500,price:1.59,url:'https://hmart.co.uk/shop/ko/soy-sauce/3630--500ml-8801052036106.html'},
+    sesame:{name:'Hansang Sesame Oil 320ml (H Mart)',packG:320,price:4.29,url:'https://hmart.co.uk/shop/ko/sesame-cooking-oil/7524--100-320ml.html'},
+    seaweed:{name:'Haepyo Seaweed 100g (Korea Foods)',packG:100,price:3.19,url:'https://www.koreafoods.co.uk/product/haepyo-general-seaweed-100g/'},
+    radish:{name:'Blue Ville Pickled Radish 500g (Korea Foods)',packG:500,price:2.19,url:'https://www.koreafoods.co.uk/product/blue-ville-whole-yellow-pickled-radish-500g/'},
+    beef:{name:'Korean Beef Bulgogi 400g (Korea Foods)',packG:400,price:6.99,url:'https://www.koreafoods.co.uk/product/korean-beef-bulgogi-400g/'},
+    edamame:{name:'Shirakiku Edamame 400g (Korea Foods)',packG:400,price:2.09,url:'https://www.koreafoods.co.uk/product/shirakiku-edamame-regular-400g/'},
+    mushrooms:{name:'LF Dried Pearl Mushroom 100g (Korea Foods)',packG:100,price:3.99,url:'https://www.koreafoods.co.uk/product/lf-dried-pearl-mushroom-100g/'}
+  }}
+};
+var _shopItems = [], _shopStore = 'tesco';
+function ingredientKey(proteinName){
+  var n = proteinName.toLowerCase();
+  if (n.indexOf('chicken')>=0) return 'chicken';
+  if (n.indexOf('pork')>=0) return 'pork';
+  if (n.indexOf('beef')>=0) return 'beef';
+  if (n.indexOf('salmon')>=0) return 'salmon';
+  if (n.indexOf('mackerel')>=0) return 'mackerel';
+  if (n.indexOf('tofu')>=0) return 'tofu';
+  if (n.indexOf('egg')>=0) return 'eggs';
+  if (n.indexOf('edamame')>=0) return 'edamame';
+  return null;
+}
+var SHOP_EMOJI = {chicken:'🍗',pork:'🥩',beef:'🥩',salmon:'🐟',mackerel:'🐟',eggs:'🥚',tofu:'⬜',rice:'🍚',kimchi:'🥬',gochujang:'🌶️',gochugaru:'🌶️',soy:'🍶',sesame:'🫗',spinach:'🥬',beansprouts:'🌱',veg:'🥕',seaweed:'🌿',radish:'🟡',edamame:'🫛',mushrooms:'🍄',other:'🛒'};
+function renderShopping(storeKey){
+  _shopStore = storeKey;
+  var store = STORE_PRODUCTS[storeKey];
+  document.getElementById('storeTabs').innerHTML = Object.keys(STORE_PRODUCTS).map(function(k){
+    return '<button type="button" class="store-tab' + (k===storeKey?' active':'') + '" onclick="renderShopping(\'' + k + '\')">' + STORE_PRODUCTS[k].label + '</button>';
+  }).join('');
+  var groups = {}, order = [];
+  _shopItems.forEach(function(it){ if(!groups[it.group]){groups[it.group]=[];order.push(it.group);} groups[it.group].push(it); });
+  var total = 0, html = '';
+  order.forEach(function(g){
+    html += '<h5 class="shop-group">' + escapeHtml(g) + '</h5><div class="shop-grid">';
+    groups[g].forEach(function(it){
+      var prod = it.key ? store.items[it.key] : null;
+      var packs = prod ? Math.max(1, Math.ceil(it.needG / prod.packG)) : 0;
+      var price = prod && prod.price ? prod.price * packs : 0;
+      total += price;
+      html += '<label class="shop-item"><input type="checkbox" onchange="this.closest(\'.shop-item\').classList.toggle(\'done\',this.checked)">' +
+        '<span class="shop-emoji">' + (SHOP_EMOJI[it.key]||SHOP_EMOJI.other) + '</span><span>' +
+        '<span class="shop-name">' + escapeHtml(it.label) + ' · about ' + it.needG + 'g</span>' +
+        (prod ? '<div class="shop-meta">' + escapeHtml(prod.name) + (packs>1?' × '+packs:'') + '</div>' +
+          (price ? '<div class="shop-price">£' + price.toFixed(2) + '</div>' : '<div class="shop-meta">Price in store</div>') +
+          '<a class="shop-link" href="' + prod.url + '" target="_blank" rel="noopener">View at ' + store.label + ' →</a>'
+        : '<div class="shop-meta">Not confirmed at ' + store.label + ' - try another tab above</div>') +
+        '</span></label>';
+    });
+    html += '</div>';
+  });
+  html += '<div class="shop-total"><strong>' + store.label + ' estimated total: £' + total.toFixed(2) + '</strong> for priced items. Pantry items last several weeks, so later weeks cost less.</div>';
+  document.getElementById('shoppingList').innerHTML = html;
 }
 
 function copyShoppingList() {
@@ -1979,6 +2123,22 @@ function showToast(msg) {
 }
 </script>
 <script src="food-images.js"></script>
+<script src="dish-images-1.js" defer></script>
+<script src="dish-images-2.js" defer></script>
+<script src="dish-images-3.js" defer></script>
 <script>document.querySelectorAll('img[data-food]').forEach(function(im){im.src=(window.FOOD_IMAGES||{})[im.dataset.food]||'';});</script>
+<script>
+(function(){
+  document.querySelectorAll('.content-section').forEach(function(sec){
+    var header=sec.querySelector('.card-header'); if(!header) return;
+    var body=document.createElement('div'); body.className='accordion-body';
+    while(header.nextSibling){ body.appendChild(header.nextSibling); }
+    sec.appendChild(body);
+    var btn=document.createElement('button'); btn.type='button'; btn.className='accordion-toggle'; btn.textContent='Open';
+    btn.addEventListener('click',function(){ var open=sec.classList.toggle('open'); btn.textContent=open?'Close':'Open'; });
+    header.appendChild(btn);
+  });
+})();
+</script>
 </body>
 </html>
