@@ -575,7 +575,7 @@
       </div>
       <div id="recipeGrid" class="recipe-grid"></div>
       <h4 class="shopping-title">7-day shopping list</h4>
-      <p class="shopping-note">Built around ingredients sold by H Mart and Korea Foods in the UK. Pack sizes, prices and stock are confirmed before any order is placed - nothing is charged here.</p>
+      <p class="shopping-note">Real products and prices checked at H Mart and Korea Foods on 29 Dec 2026. Fresh protein and vegetables are not listed online at either store, so buy those locally. Prices and stock can change - nothing is charged here.</p>
       <ul id="shoppingList" class="shopping-list"></ul>
       <div class="shopping-actions">
         <button type="button" class="btn-shop" onclick="copyShoppingList()">Copy shopping list</button>
@@ -1166,6 +1166,33 @@ var VEGETARIAN_MENU = [
   { name: 'Tempeh and greens rice plate', protein: 'tempeh', proteinPer100: 19, veg: 'spinach, kimchi, spring onions', sauce: 'soy sauce, sesame oil, lemon' }
 ];
 
+
+/* Real products checked 29 Dec 2026 at Korea Foods and H Mart UK.
+   Fresh protein and vegetables were not listed online at either store,
+   so those stay as gram targets to buy locally. */
+var PRODUCTS = {
+  rice:         { name: 'Arirang Sushi Rice 1kg', store: 'Korea Foods', packG: 1000, price: 2.59, url: 'https://www.koreafoods.co.uk/product/arirang-sushi-rice-1kg/' },
+  kimchi:       { name: 'Blue Ville Kimchi 400g', store: 'Korea Foods', packG: 400, price: 2.69, url: 'https://www.koreafoods.co.uk/product/blue-ville-kimchi-400g/' },
+  tofu:         { name: 'Jongga Tofu for Stew 300g', store: 'H Mart', packG: 300, price: 1.79, url: 'https://hmart.co.uk/shop/ko/tofu-bean-curd-bean-sprouts/4698--300g-8801024957491.html' },
+  gochujang:    { name: "O'Food Gochujang 500g", store: 'Korea Foods', packG: 500, price: 3.29, url: 'https://www.koreafoods.co.uk/product/ofood-gochujang-hot-pepper-paste-500g/' },
+  gochugaru:    { name: 'Wang Red Pepper Powder 227g', store: 'Korea Foods', packG: 227, price: 3.99, url: 'https://www.koreafoods.co.uk/product/wang-red-pepper-powder-coarse-pet-227g/' },
+  soySauce:     { name: 'Chung Jung One Soy Sauce 500ml', store: 'H Mart', packG: 500, price: 1.59, url: 'https://hmart.co.uk/shop/ko/soy-sauce/3630--500ml-8801052036106.html' },
+  sesameOil:    { name: 'Hansang Sesame Oil 320ml', store: 'H Mart', packG: 320, price: 4.29, url: 'https://hmart.co.uk/shop/ko/sesame-cooking-oil/7524--100-320ml.html' },
+  seaweed:      { name: 'Haepyo Seaweed 100g', store: 'Korea Foods', packG: 100, price: 3.19, url: 'https://www.koreafoods.co.uk/product/haepyo-general-seaweed-100g/' },
+  pickledRadish:{ name: 'Blue Ville Pickled Radish 500g', store: 'Korea Foods', packG: 500, price: 2.19, url: 'https://www.koreafoods.co.uk/product/blue-ville-whole-yellow-pickled-radish-500g/' },
+  beefBulgogi:  { name: 'Korean Beef Bulgogi 400g', store: 'Korea Foods', packG: 400, price: 6.99, url: 'https://www.koreafoods.co.uk/product/korean-beef-bulgogi-400g/' },
+  edamame:      { name: 'Shirakiku Edamame 400g', store: 'Korea Foods', packG: 400, price: 2.09, url: 'https://www.koreafoods.co.uk/product/shirakiku-edamame-regular-400g/' },
+  mushrooms:    { name: 'LF Dried Pearl Mushroom 100g', store: 'Korea Foods', packG: 100, price: 3.99, url: 'https://www.koreafoods.co.uk/product/lf-dried-pearl-mushroom-100g/' }
+};
+function productLine(key, gramsNeeded, note) {
+  var prod = PRODUCTS[key];
+  var packs = Math.max(1, Math.ceil(gramsNeeded / prod.packG));
+  return {
+    text: prod.name + ' × ' + packs + ' (' + prod.store + ') — £' + (prod.price * packs).toFixed(2) + (note ? ' · ' + note : ''),
+    url: prod.url, price: prod.price * packs
+  };
+}
+
 function buildRecipePlan(plan, mealStyle, spice) {
   var menu = mealStyle === 'vegetarian' ? VEGETARIAN_MENU : KOREAN_MENU;
   var mealProtein = plan.proteinG * 0.30;            // lunch and dinner, each
@@ -1192,13 +1219,26 @@ function buildRecipePlan(plan, mealStyle, spice) {
     };
   });
   var dryRiceG = Math.round(cookedRiceG * 2 * 7 / 2.6 / 50) * 50;
-  var shopping = ['Short-grain rice — about ' + dryRiceG + 'g dry weight for the week'];
-  Object.keys(totals).forEach(function(k) { shopping.push(k.charAt(0).toUpperCase() + k.slice(1) + ' — about ' + totals[k] + 'g'); });
-  shopping.push('Edamame (shelled) or Greek yoghurt — 1 pack, for protein top-ups');
-  shopping.push('Kimchi — 1 large tub (about 700g)');
-  shopping.push('Mixed vegetables — spinach, carrots, mushrooms, cabbage, courgette, cucumber, bean sprouts, spring onions, onions, lettuce (about 2.1kg total)');
-  shopping.push('Seaweed sheets and pickled radish — 1 pack each');
-  shopping.push('Pantry: gochujang, gochugaru, soy sauce, sesame oil, garlic, rice vinegar — check what you already have first');
+  var shopping = [productLine('rice', dryRiceG, 'about ' + dryRiceG + 'g dry weight for the week')];
+  Object.keys(totals).forEach(function(k) {
+    if (k === 'firm tofu') shopping.push(productLine('tofu', totals[k], 'about ' + totals[k] + 'g needed'));
+    else if (k === 'lean beef strips') shopping.push(productLine('beefBulgogi', totals[k], 'marinated, about ' + totals[k] + 'g needed'));
+    else if (k.indexOf('edamame') === 0) shopping.push(productLine('edamame', totals[k], 'about ' + totals[k] + 'g needed'));
+    else shopping.push({ text: k.charAt(0).toUpperCase() + k.slice(1) + ' — about ' + totals[k] + 'g (fresh, buy locally - not listed online at H Mart / Korea Foods)', url: '', price: 0 });
+  });
+  shopping.push(productLine('edamame', 400, 'for protein top-ups'));
+  shopping.push(productLine('kimchi', 700, 'about 700g for the week'));
+  shopping.push({ text: 'Mixed fresh vegetables — spinach, carrots, cabbage, courgette, cucumber, bean sprouts, spring onions, onions, lettuce (about 2.1kg, buy locally)', url: '', price: 0 });
+  shopping.push(productLine('mushrooms', 100, 'dried, rehydrate before cooking'));
+  shopping.push(productLine('seaweed', 100, ''));
+  shopping.push(productLine('pickledRadish', 500, ''));
+  shopping.push({ text: 'Pantry starter (skip what you already have):', url: '', price: 0 });
+  shopping.push(productLine('gochujang', 500, ''));
+  shopping.push(productLine('gochugaru', 227, ''));
+  shopping.push(productLine('soySauce', 500, ''));
+  shopping.push(productLine('sesameOil', 320, ''));
+  var pricedTotal = shopping.reduce(function(sum, i) { return sum + (i.price || 0); }, 0);
+  shopping.push({ text: 'Estimated total for priced items: £' + pricedTotal.toFixed(2) + ' (prices checked 29 Dec 2026, delivery and fresh items not included)', url: '', price: 0 });
   return { days: days, shopping: shopping, cookedRiceG: cookedRiceG };
 }
 
@@ -1218,13 +1258,14 @@ function renderRecipePlan(plan, mealStyle, spice) {
     return '<div class="recipe-card"><h4>' + d.day + ' · ' + escapeHtml(d.name) + '</h4><p>' + escapeHtml(d.detail) + '</p></div>';
   }).join('');
   document.getElementById('shoppingList').innerHTML = recipe.shopping.map(function(i) {
-    return '<li>' + escapeHtml(i) + '</li>';
+    var label = escapeHtml(i.text || i);
+    return '<li>' + (i.url ? '<a href="' + i.url + '" target="_blank" rel="noopener">' + label + '</a>' : label) + '</li>';
   }).join('');
   return recipe;
 }
 
 function copyShoppingList() {
-  var text = 'Calibrate 7-day Korean shopping list\n' + _lastShoppingList.map(function(i) { return '- ' + i; }).join('\n');
+  var text = 'Calibrate 7-day Korean shopping list\n' + _lastShoppingList.map(function(i) { return '- ' + (i.text || i) + (i.url ? ' ' + i.url : ''); }).join('\n');
   function done() { showToast('✓ Shopping list copied'); }
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(done).catch(function() { showToast('Copy failed - select the list manually'); });
@@ -1286,7 +1327,7 @@ function calculateAndShow() {
     Math.round(plan.maintenance) + ')\nProtein ' + Math.round(proteinG) + 'g, fats ' + Math.round(fatG) +
     'g, carbs ' + Math.round(carbG) + 'g\n\n' +
     recipe.days.map(function(d){ return d.day + ': ' + d.name + ' - ' + d.detail; }).join('\n') +
-    '\n\nShopping list\n' + recipe.shopping.map(function(i){ return '- ' + i; }).join('\n');
+    '\n\nShopping list\n' + recipe.shopping.map(function(i){ return '- ' + (i.text || i); }).join('\n');
 
   try {
     localStorage.setItem('calibrate_last_plan', JSON.stringify({
@@ -1323,7 +1364,7 @@ function calculateAndShow() {
       workout_types  : _rec ? _rec.workoutTypes.join(', ') : '',
       weekly_routine : _rec ? _rec.weeklyPlan.join('\n')   : '',
       recipe_summary : recipe.days.map(function(d) { return d.day + ': ' + d.name + ' - ' + d.detail; }).join('\n'),
-      shopping_list  : recipe.shopping.join('\n')
+      shopping_list  : recipe.shopping.map(function(i){ return i.text || i; }).join('\n')
     };
     clearTimeout(_emailFallbackTimer);
     _emailFallbackTimer = setTimeout(function() {
