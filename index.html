@@ -1562,6 +1562,35 @@ function buildRecipePlan(plan, mealStyle, spice, goal) {
   return { days: days, shopping: shopping, cookedRiceG: cookedRiceG, shopItems: shopItems };
 }
 
+
+function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function emailMealsHtml(recipe){
+  return recipe.days.map(function(d){
+    var meals = d.meals.map(function(m){
+      return '<tr><td style="padding:10px 12px;background:#fff8f0;border-radius:12px;">'
+        + '<div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#c2402a;font-weight:bold;">'+m.label+'</div>'
+        + '<div style="font-size:16px;font-weight:bold;margin:2px 0 6px;">'+escHtml(m.item.name)+'</div>'
+        + '<div style="font-size:13px;color:#6b5d54;line-height:1.6;">Rice '+m.riceG+'g · '+escHtml(m.portionText)+' · Veg 150g · '+m.item.minutes+' min</div>'
+        + '</td></tr><tr><td style="height:8px;"></td></tr>';
+    }).join('');
+    return '<div style="margin-bottom:16px;"><div style="font-size:15px;font-weight:bold;color:#8f2d1d;margin-bottom:8px;">'+d.day+'</div>'
+      + '<table width="100%" cellpadding="0" cellspacing="0">'+meals+'</table></div>';
+  }).join('');
+}
+function emailShoppingHtml(recipe){
+  var groups={}, order=[];
+  recipe.shopItems.forEach(function(it){ if(!groups[it.group]){groups[it.group]=[];order.push(it.group);} groups[it.group].push(it); });
+  return order.map(function(g){
+    var rows = groups[g].map(function(it){
+      return '<tr><td style="padding:10px 4px;border-bottom:1px solid #f0e2d4;font-size:15px;">☐ '+escHtml(it.label)
+        + (it.alt ? '<div style="font-size:12px;color:#2f7d4f;margin-top:2px;">↪ '+escHtml(it.alt)+'</div>' : '')
+        + '</td><td style="padding:10px 4px;border-bottom:1px solid #f0e2d4;font-size:15px;font-weight:bold;text-align:right;white-space:nowrap;">'+it.needG+'g</td></tr>';
+    }).join('');
+    return '<div style="margin-bottom:14px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#c2402a;font-weight:bold;margin-bottom:4px;">'+escHtml(g)+'</div>'
+      + '<table width="100%" cellpadding="0" cellspacing="0">'+rows+'</table></div>';
+  }).join('');
+}
+
 var _lastShoppingList = [];
 var _lastPlanText = '';
 function copyPlan() {
@@ -1808,7 +1837,9 @@ function calculateAndShow() {
       workout_types  : _rec ? _rec.workoutTypes.join(', ') : '',
       weekly_routine : _rec ? _rec.weeklyPlan.join('\n')   : '',
       recipe_summary : recipe.days.map(function(d) { return d.day + ': ' + d.name + ' - ' + d.detail; }).join('\n'),
-      shopping_list  : recipe.shopping.map(function(i){ return i.text || i; }).join('\n')
+      shopping_list  : recipe.shopping.map(function(i){ return i.text || i; }).join('\n'),
+      recipe_html    : emailMealsHtml(recipe),
+      shopping_html  : emailShoppingHtml(recipe)
     };
     clearTimeout(_emailFallbackTimer);
     _emailFallbackTimer = setTimeout(function() {
@@ -2245,6 +2276,8 @@ function _dispatchEmail(data, topVenues) {
       maintenance    : data.maintenance || '',
       recipe_summary : data.recipe_summary || '',
       shopping_list  : data.shopping_list || '',
+      recipe_html    : data.recipe_html || '',
+      shopping_html  : data.shopping_html || '',
   });
 }
 
@@ -2277,7 +2310,9 @@ async function sendEmail(email, data) {
         workout_types: data.workout_types || '',
         weekly_routine: data.weekly_routine || '',
         recipe_summary: data.recipe_summary || '',
-        shopping_list: data.shopping_list || ''
+        shopping_list: data.shopping_list || '',
+        recipe_html: data.recipe_html || '',
+        shopping_html: data.shopping_html || ''
     });
     if (!res || res.status !== 200) throw new Error('send failed');
     document.getElementById('emailBannerText').textContent = 'Your plan has been sent to ' + email;
