@@ -2248,15 +2248,24 @@ function _dispatchEmail(data, topVenues) {
   });
 }
 
+function loadEmailJs() {
+  if (window.emailjs) { emailjs.init({ publicKey: 'tc-AW0DXRU_Qd8oyw' }); return Promise.resolve(); }
+  return new Promise(function(resolve, reject) {
+    var s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
+    s.onload = function() { emailjs.init({ publicKey: 'tc-AW0DXRU_Qd8oyw' }); resolve(); };
+    s.onerror = reject;
+    document.head.appendChild(s);
+  });
+}
 async function sendEmail(email, data) {
   var btn = document.getElementById('calcBtn');
   btn.disabled = true;
   document.getElementById('btnText').innerHTML = '<span class="spinner"></span> Sending...';
   try {
-    var res = await fetch('/api/send-plan', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
+    await loadEmailJs();
+    var res = await emailjs.send('service_offb76e', 'template_86uskse', {
+        to_email: email,
         email: email,
         tdee: Math.round(data.tdee).toLocaleString('en-GB'),
         maintenance: data.maintenance || '',
@@ -2269,14 +2278,8 @@ async function sendEmail(email, data) {
         weekly_routine: data.weekly_routine || '',
         recipe_summary: data.recipe_summary || '',
         shopping_list: data.shopping_list || ''
-      })
     });
-    if (res.status === 501) {
-      showToast('Email is not switched on yet - use Copy my plan instead');
-      _emailSent = false;
-      return;
-    }
-    if (!res.ok) throw new Error('send failed');
+    if (!res || res.status !== 200) throw new Error('send failed');
     document.getElementById('emailBannerText').textContent = 'Your plan has been sent to ' + email;
     document.getElementById('emailBanner').style.display = 'flex';
   } catch(err) {
